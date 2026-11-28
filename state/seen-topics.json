@@ -2814,6 +2814,10 @@
         {
           "date": "2026-11-28",
           "grade": "must"
+        },
+        {
+          "date": "2026-11-28",
+          "grade": "must"
         }
       ],
       "review": {
@@ -3110,7 +3114,7 @@
     {
       "name": "黄仁勋复职",
       "first_seen": "2026-11-24",
-      "last_seen": "2026-11-27",
+      "last_seen": "2026-11-28",
       "sources": [
         "Hacker News",
         "CNBC",
@@ -3127,7 +3131,9 @@
         "The Guardian",
         "Associated Press",
         "BBC",
-        "The Washington Post"
+        "The Washington Post",
+        "Finnhub",
+        "Yahoo Finance"
       ],
       "history": [
         {
@@ -3152,6 +3158,10 @@
         },
         {
           "date": "2026-11-27",
+          "grade": "must"
+        },
+        {
+          "date": "2026-11-28",
           "grade": "must"
         }
       ],
@@ -3816,7 +3826,9 @@
         "The Decoder",
         "Lobsters",
         "The Independent",
-        "Financial Times"
+        "Financial Times",
+        "Axios",
+        "NPR"
       ],
       "history": [
         {
@@ -3837,6 +3849,10 @@
         },
         {
           "date": "2026-11-27",
+          "grade": "must"
+        },
+        {
+          "date": "2026-11-28",
           "grade": "must"
         },
         {
@@ -4350,12 +4366,18 @@
         "Hacker News",
         "alfw.ai",
         "Sulat",
-        "Medium"
+        "Medium",
+        "TechCrunch",
+        "Reddit"
       ],
       "history": [
         {
           "date": "2026-11-27",
           "grade": "watch"
+        },
+        {
+          "date": "2026-11-28",
+          "grade": "must"
         },
         {
           "date": "2026-11-28",
@@ -4445,6 +4467,10 @@
         {
           "date": "2026-11-28",
           "grade": "watch"
+        },
+        {
+          "date": "2026-11-28",
+          "grade": "watch"
         }
       ],
       "review": {
@@ -4479,7 +4505,114 @@
       "first_seen": "2026-11-28",
       "last_seen": "2026-11-28",
       "sources": [
-        "GitHub"
+        "GitHub",
+        "Reddit"
+      ],
+      "history": [
+        {
+          "date": "2026-11-28",
+          "grade": "echo"
+        },
+        {
+          "date": "2026-11-28",
+          "grade": "watch"
+        }
+      ],
+      "review": {
+        "due": null,
+        "result": null,
+        "checked_on": null,
+        "_first_seen": "2026-11-28"
+      }
+    },
+    {
+      "name": "Heretic 归档",
+      "first_seen": "2026-11-28",
+      "last_seen": "2026-11-28",
+      "sources": [
+        "Hacker News",
+        "Reddit"
+      ],
+      "history": [
+        {
+          "date": "2026-11-28",
+          "grade": "watch"
+        }
+      ],
+      "review": {
+        "due": null,
+        "result": null,
+        "checked_on": null,
+        "_first_seen": "2026-11-28"
+      }
+    },
+    {
+      "name": "GGUF 模型藏恶意软件",
+      "first_seen": "2026-11-28",
+      "last_seen": "2026-11-28",
+      "sources": [
+        "Hacker News",
+        "Reddit"
+      ],
+      "history": [
+        {
+          "date": "2026-11-28",
+          "grade": "watch"
+        }
+      ],
+      "review": {
+        "due": null,
+        "result": null,
+        "checked_on": null,
+        "_first_seen": "2026-11-28"
+      }
+    },
+    {
+      "name": "Audible 取消已购有声书下载选项",
+      "first_seen": "2026-11-28",
+      "last_seen": "2026-11-28",
+      "sources": [
+        "Hacker News"
+      ],
+      "history": [
+        {
+          "date": "2026-11-28",
+          "grade": "echo"
+        }
+      ],
+      "review": {
+        "due": null,
+        "result": null,
+        "checked_on": null,
+        "_first_seen": "2026-11-28"
+      }
+    },
+    {
+      "name": "WebRTC 信用卡盗刷脚本现身黑五购物网站",
+      "first_seen": "2026-11-28",
+      "last_seen": "2026-11-28",
+      "sources": [
+        "Hacker News"
+      ],
+      "history": [
+        {
+          "date": "2026-11-28",
+          "grade": "echo"
+        }
+      ],
+      "review": {
+        "due": null,
+        "result": null,
+        "checked_on": null,
+        "_first_seen": "2026-11-28"
+      }
+    },
+    {
+      "name": "英国议会要求 Anthropic 交出未删节 METR 安全报告",
+      "first_seen": "2026-11-28",
+      "last_seen": "2026-11-28",
+      "sources": [
+        "The Decoder"
       ],
       "history": [
         {
