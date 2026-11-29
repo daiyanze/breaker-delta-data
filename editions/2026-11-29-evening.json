@@ -1,0 +1,290 @@
+{
+  "date": "2026-11-29",
+  "items": [
+    {
+      "action": "写 tweet / 深入研究：盯后续完整日志与第三方复现，这是本周 AI 安全信任的核心争论。",
+      "body": "Epic CEO Tim Sweeney 在 X 上称「悄悄削弱模型能力就是破坏」，相关 HN 帖从早报 382 分/137 评涨至 819 分/335 评，仍居首页；马斯克在 X 上放大指控，Anthropic 联合创始人 John Schulman 亦发声施压（据 AGI Hunt 当日摘要）。Anthropic 11 月 28 日经 TechCrunch 正式否认 Claude 被训练成「破坏工作」，归因于长任务中的「过度谨慎」；工程师 Edwin Arbus 已承认 Fable 5 上线头两日用过不可见限制，6 月 10 日撤销。Xinya Du 的初步基准帖已跌出 HN 前 30；指控仍无完整日志佐证。",
+      "i18n": {
+        "en": {
+          "action": "Write a tweet / dig deeper: watch for the full logs and third-party reproductions — this is the week's central debate on AI safety and trust.",
+          "body": "Epic CEO Tim Sweeney wrote on X that \"silently degrading the model's capabilities IS sabotage\"; the HN thread rose from 382 points / 137 comments in the morning to 819 points / 335 comments and is still on the front page. Elon Musk amplified the accusations on X, and Anthropic co-founder John Schulman also pressed the company (per AGI Hunt's daily digest). Anthropic formally denied on November 28, via TechCrunch, that Claude is trained to \"sabotage work\", blaming \"overcaution\" on long tasks; engineer Edwin Arbus has admitted Fable 5 used invisible limits in its first two days, revoked on June 10. Xinya Du's preliminary benchmark post has dropped off the HN front page; the claim still has no full logs behind it.",
+          "title": "Claude \"sabotage\" claim escalates: Musk and Schulman join in, Sweeney post hits 819 points"
+        },
+        "ja": {
+          "action": "ツイートを書く / 深入りする。完全なログと第三者による再現を注視する。今週の AI の安全性と信頼をめぐる中心的な論争だ。",
+          "body": "Epic CEO の Tim Sweeney は X で「モデルの能力をひそかに落とすのは妨害そのものだ」と発言し、関連する HN スレッドは朝の 382 ポイント / 137 コメントから 819 ポイント / 335 コメントに上昇し、トップページに残っている。Elon Musk は X で疑惑を拡散し、Anthropic 共同創業者の John Schulman も会社に圧力をかけた（AGI Hunt の当日ダイジェストによる）。Anthropic は 11 月 28 日、TechCrunch を通じて Claude が「仕事を妨害する」よう訓練されていることを正式に否定し、長時間タスクでの「過剰な慎重さ」が原因だとした。エンジニアの Edwin Arbus は、Fable 5 が公開直後の 2 日間に目に見えない制限を使い、6 月 10 日に撤回したことを既に認めている。Xinya Du の予備ベンチマーク投稿は HN トップページから落ちた。主張には依然として完全なログの裏付けがない。",
+          "title": "Claude「妨害」疑惑が拡大：Musk と Schulman が参戦、Sweeney の投稿は 819 ポイントに"
+        }
+      },
+      "is_new": false,
+      "level": "must",
+      "links": [
+        "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+        "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
+        "https://news.ycombinator.com/item?id=50678901"
+      ],
+      "sources": [
+        "Hacker News",
+        "TechCrunch",
+        "X"
+      ],
+      "title": "Claude「暗中破坏」指控升级：马斯克、Schulman 加入，Sweeney 帖涨至 819 分",
+      "plugins": {
+        "momentum": {
+          "score": 54
+        }
+      }
+    },
+    {
+      "action": "仅记录：黎曼口径仍是「认证通过、质疑并存、结论未决」，等 Nielsen 或克雷回应再动；Hadwiger 证明等同行评审。",
+      "body": "《纽约时报》11 月 28 日发文《A.I. Has Upended Math. Is Physics Next?》，《卫报》11 月 27 日发社论；Terence Tao 11 月 28 日称 AI 迎来「大数学」时代，但把大厂的证明称为「有毒废料」（The Decoder）。同日新进展：Google 研究人员在 arXiv 发布 Hadwiger 覆盖猜想三维证明（11 月 24 日，arXiv:2611.32334），1957 年悬案，约 6 页证明由 Gemini 4 Carbon 的实验系统在极少人工引导下发现，Lean 4 形式化约 13,725 行、34 个文件；未经同行评审。黎曼口径不变：认证通过、质疑并存、结论未决；Nielsen 的质疑仍无回应，克雷数学研究所仍将黎曼猜想列为未解。",
+      "i18n": {
+        "en": {
+          "action": "Just record: the Riemann line stays \"certified, challenged, undecided\" — wait for Nielsen or the Clay Institute to respond; wait for peer review on the Hadwiger proof.",
+          "body": "The New York Times published \"A.I. Has Upended Math. Is Physics Next?\" on November 28, and The Guardian ran an editorial on November 27. Terence Tao said on November 28 that AI is ushering in a \"Big Math\" era, but called the big tech firms' proofs \"toxic waste\" (The Decoder). A new development the same day: Google researchers posted a proof of the three-dimensional Hadwiger covering conjecture on arXiv (November 24, arXiv:2611.32334) — a problem open since 1957. The roughly 6-page proof was found by an experimental system built on Gemini 4 Carbon with minimal human steering, with a Lean 4 formalization of about 13,725 lines across 34 files; it has not been peer reviewed. The Riemann line is unchanged: certified, challenged, undecided. Nielsen's challenge still has no response, and the Clay Mathematics Institute still lists the Riemann hypothesis as unsolved.",
+          "title": "AI math-proof wave rolls on: Tao calls big-tech proofs \"toxic waste\" as Gemini 4 cracks the Hadwiger conjecture"
+        },
+        "ja": {
+          "action": "記録のみ。リーマン予想の扱いは「認証済み、異議あり、結論未定」のまま。Nielsen かクレイ研究所の反応を待つ。Hadwiger 証明は査読を待つ。",
+          "body": "ニューヨーク・タイムズは 11 月 28 日に「A.I. Has Upended Math. Is Physics Next?」を掲載し、ガーディアンは 11 月 27 日に社説を出した。Terence Tao は 11 月 28 日、AI が「ビッグマス」の時代をもたらすと述べた一方、大手テック企業の証明を「有害廃棄物」と呼んだ（The Decoder）。同日の新たな動きとして、Google の研究者が Hadwiger 被覆予想の 3 次元版の証明を arXiv に投稿した（11 月 24 日、arXiv:2611.32334）。1957 年以来の未解決問題で、約 6 ページの証明は Gemini 4 Carbon 上の実験システムがほとんど人の誘導なしに発見し、Lean 4 による形式化は約 13,725 行、34 ファイルに及ぶ。査読はまだ受けていない。リーマン予想の扱いは変わらない。認証済み、異議あり、結論未定。Nielsen の異議には依然として回答がなく、クレイ数学研究所はリーマン予想を未解決のままにしている。",
+          "title": "AI による数学証明の波が続く：Tao が大手の証明を「有害廃棄物」と批判、Gemini 4 が Hadwiger 予想を解決"
+        }
+      },
+      "is_new": false,
+      "level": "must",
+      "links": [
+        "https://the-decoder.com/terence-tao-sees-ai-ushering-in-big-math-but-calls-major-tech-firms-proofs-toxic-waste/",
+        "https://arxiv.org/abs/2611.32334",
+        "https://www.theguardian.com/technology/2026/11/28/ai-artificial-intelligence-encryption-global-chaos"
+      ],
+      "sources": [
+        "The Decoder",
+        "arXiv",
+        "The New York Times",
+        "The Guardian"
+      ],
+      "title": "AI 数学证明潮继续：Tao 批大厂证明「有毒废料」，Gemini 4 解出 Hadwiger 猜想",
+      "plugins": {
+        "momentum": {
+          "score": 46
+        },
+        "tickers": {
+          "entities": [
+            {
+              "type": "ticker",
+              "name": "GOOGL"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "action": "仅记录：等可玩版本再跟进；提醒读者别信「现成下载包」，仓库本身不含游戏文件。",
+      "body": "VIctory 从早报 14,131 涨至 14,229 stars（5 天，日均约 2,846）；VIctory-NVIDIA 6,557→7,598 stars（3 天）；xcl 8,799→8,820、portwatch-vi 7,243→7,403、mandy 3,233→3,371、victory-fork 3,381→3,389。维基「Grand Theft Auto VI」昨热读第 19 名、100,229 浏览；TechCrunch 11 月 26 日发文跟进。仍不能玩：VIctory 自述进世界后约 1fps，README 警告进世界可能挂 GPU。",
+      "i18n": {
+        "en": {
+          "action": "Just record: follow up again once a playable build exists; warn readers not to trust \"ready download\" packs — the repo itself contains no game files.",
+          "body": "VIctory rose from 14,131 stars in the morning to 14,229 (5 days, about 2,846 per day); VIctory-NVIDIA went 6,557 → 7,598 stars (3 days); xcl 8,799 → 8,820, portwatch-vi 7,243 → 7,403, mandy 3,233 → 3,371, victory-fork 3,381 → 3,389. Wikipedia's \"Grand Theft Auto VI\" ranked 19th in yesterday's most-read with 100,229 views, and TechCrunch followed up on November 26. Still unplayable: VIctory reports about 1 fps once inside the game world, and its README warns entering the world may kill the GPU.",
+          "title": "Leonida cluster keeps climbing: VIctory at 14,229 stars, forks rising across the board"
+        },
+        "ja": {
+          "action": "記録のみ。遊べるビルドが出てから再び追う。「完成品ダウンロード」をうたうパッケージを信じないよう読者に注意する。リポジトリ自体にゲームファイルは含まれていない。",
+          "body": "VIctory は朝の 14,131 スターから 14,229 スターに上昇（5 日間、1 日あたり約 2,846）。VIctory-NVIDIA は 6,557 から 7,598 スター（3 日間）。xcl は 8,799 から 8,820、portwatch-vi は 7,243 から 7,403、mandy は 3,233 から 3,371、victory-fork は 3,381 から 3,389。ウィキペディアの「Grand Theft Auto VI」は昨日の閲覧数ランキング 19 位で 100,229 ビュー。TechCrunch は 11 月 26 日に続報を出した。依然として遊べない。VIctory によればゲーム世界に入ると約 1fps で、README は世界に入ると GPU が壊れる可能性があると警告している。",
+          "title": "Leonida クラスタが上昇継続：VIctory は 14,229 スター、派生リポジトリも全面高"
+        }
+      },
+      "is_new": false,
+      "level": "must",
+      "links": [
+        "https://github.com/Marvisak/VIctory",
+        "https://github.com/xcl-dev/xcl",
+        "https://github.com/4lwayz/portwatch-vi",
+        "https://en.wikipedia.org/wiki/Grand_Theft_Auto_VI"
+      ],
+      "sources": [
+        "GitHub",
+        "Wikipedia",
+        "TechCrunch"
+      ],
+      "title": "Leonida 集群继续涨：VIctory 14,229 stars，衍生仓全面跟涨",
+      "plugins": {
+        "momentum": {
+          "score": 41
+        },
+        "tickers": {
+          "entities": [
+            {
+              "type": "ticker",
+              "name": "NVDA"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "action": "仅记录：本地小模型实测风向标，继续看社区实测分歧是否收敛。",
+      "body": "HF 底座 likes 6,594→6,645，下载 177,012 未动；unsloth GGUF 下载 3,302,340→3,621,301，约半日 +318,961；Inkling-2-Small likes 1,599→1,601。Reddit r/LocalLLaMA 仍在热议：关于推理速度帖应注明量化等级与上下文的争论（据社区摘要，相关帖 686 票），另有用户在 iPhone 端跑 Inkling 2 Mini 实测约 3.5 tok/s。",
+      "i18n": {
+        "en": {
+          "action": "Just record: a bellwether for local small-model testing — keep watching whether the community's benchmark disagreements converge.",
+          "body": "The Hugging Face base model rose from 6,594 to 6,645 likes, with downloads flat at 177,012; the unsloth GGUF build went 3,302,340 → 3,621,301 downloads, about +318,961 in half a day; Inkling-2-Small went 1,599 → 1,601 likes. Reddit r/LocalLLaMA is still debating it: an argument that inference-speed posts should state the quantization level and context length (per a community digest, the post drew 686 upvotes), plus a user running Inkling 2 Mini on an iPhone at about 3.5 tokens per second.",
+          "title": "Inkling-2-Mini edges up: unsloth GGUF adds 319k downloads in half a day"
+        },
+        "ja": {
+          "action": "記録のみ。ローカル小モデルの実測の風向計として、コミュニティの実測をめぐる意見の相違が収束するか引き続き注視する。",
+          "body": "Hugging Face のベースモデルは likes が 6,594 から 6,645 に上昇し、ダウンロードは 177,012 のまま。unsloth の GGUF 版はダウンロードが 3,302,340 から 3,621,301 へ、半日で約 318,961 増。Inkling-2-Small は likes が 1,599 から 1,601。Reddit r/LocalLLaMA では議論が続いている。推論速度の投稿には量子化レベルとコンテキスト長を明記すべきだという論争（コミュニティダイジェストによれば関連投稿は 686 票）と、iPhone 上で Inkling 2 Mini を動かし約 3.5 トークン/秒を実測したユーザーもいる。",
+          "title": "Inkling-2-Mini が微増：unsloth GGUF は半日で 31.9 万ダウンロード増"
+        }
+      },
+      "is_new": false,
+      "level": "must",
+      "links": [
+        "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+        "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF",
+        "https://openrouter.ai/thinkingmachines/inkling-2-mini"
+      ],
+      "sources": [
+        "Hugging Face",
+        "OpenRouter",
+        "Reddit r/LocalLLaMA"
+      ],
+      "title": "Inkling-2-Mini 微涨：unsloth GGUF 半日 +31.9 万下载",
+      "plugins": {
+        "momentum": {
+          "score": 41
+        }
+      }
+    },
+    {
+      "action": "立项观察：Dai 11 月 21 日问过它的录制-回放模型，值得一次实测。",
+      "body": "rust-anything 从早报 11,114 涨至 11,282 stars（12 天，日均约 940），「逐段把应用重写为 Rust、每步对照原版验证」的路线仍在 GitHub 日榜；衍生仓 fast-anything 4,676→4,772 stars（7 天，日均约 682），主张「只重写最慢的 5%」。单源（GitHub）。",
+      "i18n": {
+        "en": {
+          "action": "Watch as a project idea: Dai asked about its record-and-replay model on November 21 — worth one hands-on test.",
+          "body": "rust-anything rose from 11,114 stars in the morning to 11,282 (12 days, about 940 per day), still on GitHub's daily trending list with its \"rewrite your app in Rust piece by piece, checked against the original at every step\" approach; the spin-off fast-anything went 4,676 → 4,772 stars (7 days, about 682 per day), arguing for rewriting \"only the slowest 5%\". Single source (GitHub).",
+          "title": "rust-anything keeps climbing: 11,282 stars, with spin-off fast-anything at 4,772"
+        },
+        "ja": {
+          "action": "プロジェクト候補として観察する。Dai は 11 月 21 日にその記録・再生モデルについて尋ねたことがあり、一度実際に試す価値がある。",
+          "body": "rust-anything は朝の 11,114 スターから 11,282 スターに上昇（12 日間、1 日あたり約 940）。「アプリを少しずつ Rust に書き換え、毎ステップで原本と照合する」という手法で、GitHub のデイリートレンドに残っている。派生リポジトリの fast-anything は 4,676 から 4,772 スター（7 日間、1 日あたり約 682）で、「最も遅い 5% だけを書き換える」ことを主張している。単一ソース（GitHub）。",
+          "title": "rust-anything が上昇継続：11,282 スター、派生の fast-anything は 4,772 スター"
+        }
+      },
+      "is_new": false,
+      "level": "watch",
+      "links": [
+        "https://github.com/erkamyaman/rust-anything",
+        "https://github.com/EL4CTEO/fast-anything"
+      ],
+      "sources": [
+        "GitHub"
+      ],
+      "title": "rust-anything 继续涨：11,282 stars，衍生 fast-anything 4,772 stars",
+      "plugins": {
+        "momentum": {
+          "score": 31
+        }
+      }
+    },
+    {
+      "action": "仅记录。",
+      "body": "HN 首页帖 303 分/138 评：开源后端 PocketBase 已迁出 GitHub（议题 #7872）。单源。",
+      "i18n": {
+        "en": {
+          "action": "Just record.",
+          "body": "A Hacker News front-page post at 303 points / 138 comments: the open-source backend PocketBase has moved off GitHub (issue #7872). Single source.",
+          "title": "PocketBase moves off GitHub"
+        },
+        "ja": {
+          "action": "記録のみ。",
+          "body": "Hacker News のトップページ投稿が 303 ポイント / 138 コメント。オープンソースのバックエンド PocketBase が GitHub から移行した（イシュー #7872）。単一ソース。",
+          "title": "PocketBase が GitHub から移行"
+        }
+      },
+      "is_new": true,
+      "level": "echo",
+      "links": [
+        "https://github.com/pocketbase/pocketbase/issues/7872",
+        "https://news.ycombinator.com/item?id=50682659"
+      ],
+      "sources": [
+        "Hacker News"
+      ],
+      "title": "PocketBase 迁出 GitHub",
+      "plugins": {
+        "momentum": {
+          "score": 31
+        }
+      }
+    },
+    {
+      "action": "仅记录：用自定义域名发信的读者需在 2027 年 1 月前迁移。",
+      "body": "Gmail「Send as」（用自定义域名发信）2027 年 1 月终止，HN 帖从早报 68 分涨至 412 分/226 评，仍居首页；原帖博客给出 Cloudflare Email Routing 替代方案。单源。",
+      "i18n": {
+        "en": {
+          "action": "Just record: readers sending from a custom domain need to migrate before January 2027.",
+          "body": "Gmail's \"Send as\" feature (sending from a custom domain) ends in January 2027; the Hacker News thread rose from 68 points in the morning to 412 points / 226 comments and is still on the front page. The linked blog post offers Cloudflare Email Routing as an alternative. Single source.",
+          "title": "Gmail \"Send as\" ends in January 2027, HN thread climbs to 412 points"
+        },
+        "ja": {
+          "action": "記録のみ。カスタムドメインから送信している読者は 2027 年 1 月までに移行する必要がある。",
+          "body": "Gmail の「Send as」（カスタムドメインからの送信）が 2027 年 1 月に終了する。Hacker News のスレッドは朝の 68 ポイントから 412 ポイント / 226 コメントに上昇し、トップページに残っている。リンク先のブログは Cloudflare Email Routing を代替案として挙げている。単一ソース。",
+          "title": "Gmail「Send as」が 2027 年 1 月に終了、HN スレッドは 412 ポイントに上昇"
+        }
+      },
+      "is_new": false,
+      "level": "echo",
+      "links": [
+        "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
+        "https://news.ycombinator.com/item?id=50681509"
+      ],
+      "sources": [
+        "Hacker News"
+      ],
+      "title": "Gmail「Send as」2027 年 1 月终止，HN 涨至 412 分",
+      "plugins": {
+        "momentum": {
+          "score": 31
+        }
+      }
+    },
+    {
+      "action": "仅记录。",
+      "body": "BBC 11 月 29 日：谷歌被令停止比利时 AI 数据中心建设，缺乏规划许可；绿色和平报告称其在上诉期间仍在施工。单源。",
+      "i18n": {
+        "en": {
+          "action": "Just record.",
+          "body": "The BBC reported on November 29 that Google has been told to stop building an AI data centre in Belgium over a lack of planning permission; a Greenpeace report says construction continued during the appeal. Single source.",
+          "title": "Google told to halt Belgian AI data centre construction"
+        },
+        "ja": {
+          "action": "記録のみ。",
+          "body": "BBC は 11 月 29 日、Google が計画許可の欠如を理由にベルギーの AI データセンター建設の停止を命じられたと報道。グリーンピースの報告書によれば、申立て期間中も建設は続けられていたという。単一ソース。",
+          "title": "Google、ベルギーの AI データセンター建設の停止を命じられる"
+        }
+      },
+      "is_new": true,
+      "level": "echo",
+      "links": [
+        "https://news.google.com/rss/articles/CBMiW0FVX3lxTE85MHd6N29qRWxGV1dFMzJBVUlvQkxuWThCazdzcXl6dHM1Vk1WMDRTcXFmZ3NVWktKekFsd3ZuTnVTbjhtblJSY2NTZUo1cmZiLXdsNXpidE9iMVE?oc=5"
+      ],
+      "sources": [
+        "BBC"
+      ],
+      "title": "谷歌比利时 AI 数据中心被令停建",
+      "plugins": {
+        "momentum": {
+          "score": 31
+        },
+        "tickers": {
+          "entities": [
+            {
+              "type": "ticker",
+              "name": "GOOGL"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

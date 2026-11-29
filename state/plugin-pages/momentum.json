@@ -178,9 +178,21 @@
             },
             {
               "label": {
-                "zh": "#14 OpenAI 反诉苹果：指控窃取商业秘密、胁迫供应商",
-                "en": "#14 OpenAI 反诉苹果：指控窃取商业秘密、胁迫供应商",
-                "ja": "#14 OpenAI 反诉苹果：指控窃取商业秘密、胁迫供应商"
+                "zh": "#14 Claude「暗中破坏」指控升级：马斯克、Schulman 加入，Sweeney 帖涨至 819 分",
+                "en": "#14 Claude「暗中破坏」指控升级：马斯克、Schulman 加入，Sweeney 帖涨至 819 分",
+                "ja": "#14 Claude「暗中破坏」指控升级：马斯克、Schulman 加入，Sweeney 帖涨至 819 分"
+              },
+              "format": {
+                "zh": "动量 54 · 浪高 144",
+                "en": "Momentum 54 · heat 144",
+                "ja": "勢い 54 · 浪高 144"
+              }
+            },
+            {
+              "label": {
+                "zh": "#15 OpenAI 反诉苹果：指控窃取商业秘密、胁迫供应商",
+                "en": "#15 OpenAI 反诉苹果：指控窃取商业秘密、胁迫供应商",
+                "ja": "#15 OpenAI 反诉苹果：指控窃取商业秘密、胁迫供应商"
               },
               "format": {
                 "zh": "动量 51 · 浪高 217",
@@ -190,9 +202,9 @@
             },
             {
               "label": {
-                "zh": "#15 ChatGPT Wallet：Agent 开始替你花钱",
-                "en": "#15 ChatGPT Wallet：Agent 开始替你花钱",
-                "ja": "#15 ChatGPT Wallet：Agent 开始替你花钱"
+                "zh": "#16 ChatGPT Wallet：Agent 开始替你花钱",
+                "en": "#16 ChatGPT Wallet：Agent 开始替你花钱",
+                "ja": "#16 ChatGPT Wallet：Agent 开始替你花钱"
               },
               "format": {
                 "zh": "动量 51 · 浪高 209",
@@ -202,9 +214,9 @@
             },
             {
               "label": {
-                "zh": "#16 Shirudo：OpenAI 与 Cisco 开源 eBPF 安全运行时，agent 写“盾”挡漏洞",
-                "en": "#16 Shirudo：OpenAI 与 Cisco 开源 eBPF 安全运行时，agent 写“盾”挡漏洞",
-                "ja": "#16 Shirudo：OpenAI 与 Cisco 开源 eBPF 安全运行时，agent 写“盾”挡漏洞"
+                "zh": "#17 Shirudo：OpenAI 与 Cisco 开源 eBPF 安全运行时，agent 写“盾”挡漏洞",
+                "en": "#17 Shirudo：OpenAI 与 Cisco 开源 eBPF 安全运行时，agent 写“盾”挡漏洞",
+                "ja": "#17 Shirudo：OpenAI 与 Cisco 开源 eBPF 安全运行时，agent 写“盾”挡漏洞"
               },
               "format": {
                 "zh": "动量 51 · 浪高 187",
@@ -214,9 +226,9 @@
             },
             {
               "label": {
-                "zh": "#17 Claude Ship：登 Product Hunt 当日新品，从关注升为必看",
-                "en": "#17 Claude Ship：登 Product Hunt 当日新品，从关注升为必看",
-                "ja": "#17 Claude Ship：登 Product Hunt 当日新品，从关注升为必看"
+                "zh": "#18 Claude Ship：登 Product Hunt 当日新品，从关注升为必看",
+                "en": "#18 Claude Ship：登 Product Hunt 当日新品，从关注升为必看",
+                "ja": "#18 Claude Ship：登 Product Hunt 当日新品，从关注升为必看"
               },
               "format": {
                 "zh": "动量 51 · 浪高 184",
@@ -226,9 +238,9 @@
             },
             {
               "label": {
-                "zh": "#18 「Factoring in P」传闻再发酵：Aaronson 正式发帖称实验室“几乎肯定”握有密码学重磅炸弹，HN 主帖 1,459 分",
-                "en": "#18 「Factoring in P」传闻再发酵：Aaronson 正式发帖称实验室“几乎肯定”握有密码学重磅炸弹，HN 主帖 1,459 分",
-                "ja": "#18 「Factoring in P」传闻再发酵：Aaronson 正式发帖称实验室“几乎肯定”握有密码学重磅炸弹，HN 主帖 1,459 分"
+                "zh": "#19 「Factoring in P」传闻再发酵：Aaronson 正式发帖称实验室“几乎肯定”握有密码学重磅炸弹，HN 主帖 1,459 分",
+                "en": "#19 「Factoring in P」传闻再发酵：Aaronson 正式发帖称实验室“几乎肯定”握有密码学重磅炸弹，HN 主帖 1,459 分",
+                "ja": "#19 「Factoring in P」传闻再发酵：Aaronson 正式发帖称实验室“几乎肯定”握有密码学重磅炸弹，HN 主帖 1,459 分"
               },
               "format": {
                 "zh": "动量 51 · 浪高 184",
@@ -238,26 +250,14 @@
             },
             {
               "label": {
-                "zh": "#19 AI 数学突破传闻发酵：Knuth 暂停受理报错，卫报/FT/Axios/NPR 接力",
-                "en": "#19 AI 数学突破传闻发酵：Knuth 暂停受理报错，卫报/FT/Axios/NPR 接力",
-                "ja": "#19 AI 数学突破传闻发酵：Knuth 暂停受理报错，卫报/FT/Axios/NPR 接力"
+                "zh": "#20 AI 数学突破传闻发酵：Knuth 暂停受理报错，卫报/FT/Axios/NPR 接力",
+                "en": "#20 AI 数学突破传闻发酵：Knuth 暂停受理报错，卫报/FT/Axios/NPR 接力",
+                "ja": "#20 AI 数学突破传闻发酵：Knuth 暂停受理报错，卫报/FT/Axios/NPR 接力"
               },
               "format": {
                 "zh": "动量 51 · 浪高 184",
                 "en": "Momentum 51 · heat 184",
                 "ja": "勢い 51 · 浪高 184"
-              }
-            },
-            {
-              "label": {
-                "zh": "#20 Gemini 4 Hydrogen 持续发酵",
-                "en": "#20 Gemini 4 Hydrogen 持续发酵",
-                "ja": "#20 Gemini 4 Hydrogen 持续发酵"
-              },
-              "format": {
-                "zh": "动量 51 · 浪高 176",
-                "en": "Momentum 51 · heat 176",
-                "ja": "勢い 51 · 浪高 176"
               }
             }
           ]
@@ -435,9 +435,21 @@
             },
             {
               "label": {
-                "zh": "#14 OpenAI 反诉苹果：指控窃取商业秘密、胁迫供应商",
-                "en": "#14 OpenAI 反诉苹果：指控窃取商业秘密、胁迫供应商",
-                "ja": "#14 OpenAI 反诉苹果：指控窃取商业秘密、胁迫供应商"
+                "zh": "#14 Claude「暗中破坏」指控升级：马斯克、Schulman 加入，Sweeney 帖涨至 819 分",
+                "en": "#14 Claude「暗中破坏」指控升级：马斯克、Schulman 加入，Sweeney 帖涨至 819 分",
+                "ja": "#14 Claude「暗中破坏」指控升级：马斯克、Schulman 加入，Sweeney 帖涨至 819 分"
+              },
+              "format": {
+                "zh": "动量 54 · 浪高 144",
+                "en": "Momentum 54 · heat 144",
+                "ja": "勢い 54 · 浪高 144"
+              }
+            },
+            {
+              "label": {
+                "zh": "#15 OpenAI 反诉苹果：指控窃取商业秘密、胁迫供应商",
+                "en": "#15 OpenAI 反诉苹果：指控窃取商业秘密、胁迫供应商",
+                "ja": "#15 OpenAI 反诉苹果：指控窃取商业秘密、胁迫供应商"
               },
               "format": {
                 "zh": "动量 51 · 浪高 217",
@@ -447,9 +459,9 @@
             },
             {
               "label": {
-                "zh": "#15 ChatGPT Wallet：Agent 开始替你花钱",
-                "en": "#15 ChatGPT Wallet：Agent 开始替你花钱",
-                "ja": "#15 ChatGPT Wallet：Agent 开始替你花钱"
+                "zh": "#16 ChatGPT Wallet：Agent 开始替你花钱",
+                "en": "#16 ChatGPT Wallet：Agent 开始替你花钱",
+                "ja": "#16 ChatGPT Wallet：Agent 开始替你花钱"
               },
               "format": {
                 "zh": "动量 51 · 浪高 209",
@@ -459,9 +471,9 @@
             },
             {
               "label": {
-                "zh": "#16 Shirudo：OpenAI 与 Cisco 开源 eBPF 安全运行时，agent 写“盾”挡漏洞",
-                "en": "#16 Shirudo：OpenAI 与 Cisco 开源 eBPF 安全运行时，agent 写“盾”挡漏洞",
-                "ja": "#16 Shirudo：OpenAI 与 Cisco 开源 eBPF 安全运行时，agent 写“盾”挡漏洞"
+                "zh": "#17 Shirudo：OpenAI 与 Cisco 开源 eBPF 安全运行时，agent 写“盾”挡漏洞",
+                "en": "#17 Shirudo：OpenAI 与 Cisco 开源 eBPF 安全运行时，agent 写“盾”挡漏洞",
+                "ja": "#17 Shirudo：OpenAI 与 Cisco 开源 eBPF 安全运行时，agent 写“盾”挡漏洞"
               },
               "format": {
                 "zh": "动量 51 · 浪高 187",
@@ -471,9 +483,9 @@
             },
             {
               "label": {
-                "zh": "#17 Claude Ship：登 Product Hunt 当日新品，从关注升为必看",
-                "en": "#17 Claude Ship：登 Product Hunt 当日新品，从关注升为必看",
-                "ja": "#17 Claude Ship：登 Product Hunt 当日新品，从关注升为必看"
+                "zh": "#18 Claude Ship：登 Product Hunt 当日新品，从关注升为必看",
+                "en": "#18 Claude Ship：登 Product Hunt 当日新品，从关注升为必看",
+                "ja": "#18 Claude Ship：登 Product Hunt 当日新品，从关注升为必看"
               },
               "format": {
                 "zh": "动量 51 · 浪高 184",
@@ -483,9 +495,9 @@
             },
             {
               "label": {
-                "zh": "#18 「Factoring in P」传闻再发酵：Aaronson 正式发帖称实验室“几乎肯定”握有密码学重磅炸弹，HN 主帖 1,459 分",
-                "en": "#18 「Factoring in P」传闻再发酵：Aaronson 正式发帖称实验室“几乎肯定”握有密码学重磅炸弹，HN 主帖 1,459 分",
-                "ja": "#18 「Factoring in P」传闻再发酵：Aaronson 正式发帖称实验室“几乎肯定”握有密码学重磅炸弹，HN 主帖 1,459 分"
+                "zh": "#19 「Factoring in P」传闻再发酵：Aaronson 正式发帖称实验室“几乎肯定”握有密码学重磅炸弹，HN 主帖 1,459 分",
+                "en": "#19 「Factoring in P」传闻再发酵：Aaronson 正式发帖称实验室“几乎肯定”握有密码学重磅炸弹，HN 主帖 1,459 分",
+                "ja": "#19 「Factoring in P」传闻再发酵：Aaronson 正式发帖称实验室“几乎肯定”握有密码学重磅炸弹，HN 主帖 1,459 分"
               },
               "format": {
                 "zh": "动量 51 · 浪高 184",
@@ -495,26 +507,14 @@
             },
             {
               "label": {
-                "zh": "#19 AI 数学突破传闻发酵：Knuth 暂停受理报错，卫报/FT/Axios/NPR 接力",
-                "en": "#19 AI 数学突破传闻发酵：Knuth 暂停受理报错，卫报/FT/Axios/NPR 接力",
-                "ja": "#19 AI 数学突破传闻发酵：Knuth 暂停受理报错，卫报/FT/Axios/NPR 接力"
+                "zh": "#20 AI 数学突破传闻发酵：Knuth 暂停受理报错，卫报/FT/Axios/NPR 接力",
+                "en": "#20 AI 数学突破传闻发酵：Knuth 暂停受理报错，卫报/FT/Axios/NPR 接力",
+                "ja": "#20 AI 数学突破传闻发酵：Knuth 暂停受理报错，卫报/FT/Axios/NPR 接力"
               },
               "format": {
                 "zh": "动量 51 · 浪高 184",
                 "en": "Momentum 51 · heat 184",
                 "ja": "勢い 51 · 浪高 184"
-              }
-            },
-            {
-              "label": {
-                "zh": "#20 Gemini 4 Hydrogen 持续发酵",
-                "en": "#20 Gemini 4 Hydrogen 持续发酵",
-                "ja": "#20 Gemini 4 Hydrogen 持续发酵"
-              },
-              "format": {
-                "zh": "动量 51 · 浪高 176",
-                "en": "Momentum 51 · heat 176",
-                "ja": "勢い 51 · 浪高 176"
               }
             }
           ]
@@ -692,9 +692,21 @@
             },
             {
               "label": {
-                "zh": "#14 OpenAI 反诉苹果：指控窃取商业秘密、胁迫供应商",
-                "en": "#14 OpenAI 反诉苹果：指控窃取商业秘密、胁迫供应商",
-                "ja": "#14 OpenAI 反诉苹果：指控窃取商业秘密、胁迫供应商"
+                "zh": "#14 Claude「暗中破坏」指控升级：马斯克、Schulman 加入，Sweeney 帖涨至 819 分",
+                "en": "#14 Claude「暗中破坏」指控升级：马斯克、Schulman 加入，Sweeney 帖涨至 819 分",
+                "ja": "#14 Claude「暗中破坏」指控升级：马斯克、Schulman 加入，Sweeney 帖涨至 819 分"
+              },
+              "format": {
+                "zh": "动量 54 · 浪高 144",
+                "en": "Momentum 54 · heat 144",
+                "ja": "勢い 54 · 浪高 144"
+              }
+            },
+            {
+              "label": {
+                "zh": "#15 OpenAI 反诉苹果：指控窃取商业秘密、胁迫供应商",
+                "en": "#15 OpenAI 反诉苹果：指控窃取商业秘密、胁迫供应商",
+                "ja": "#15 OpenAI 反诉苹果：指控窃取商业秘密、胁迫供应商"
               },
               "format": {
                 "zh": "动量 51 · 浪高 217",
@@ -704,9 +716,9 @@
             },
             {
               "label": {
-                "zh": "#15 ChatGPT Wallet：Agent 开始替你花钱",
-                "en": "#15 ChatGPT Wallet：Agent 开始替你花钱",
-                "ja": "#15 ChatGPT Wallet：Agent 开始替你花钱"
+                "zh": "#16 ChatGPT Wallet：Agent 开始替你花钱",
+                "en": "#16 ChatGPT Wallet：Agent 开始替你花钱",
+                "ja": "#16 ChatGPT Wallet：Agent 开始替你花钱"
               },
               "format": {
                 "zh": "动量 51 · 浪高 209",
@@ -716,9 +728,9 @@
             },
             {
               "label": {
-                "zh": "#16 Shirudo：OpenAI 与 Cisco 开源 eBPF 安全运行时，agent 写“盾”挡漏洞",
-                "en": "#16 Shirudo：OpenAI 与 Cisco 开源 eBPF 安全运行时，agent 写“盾”挡漏洞",
-                "ja": "#16 Shirudo：OpenAI 与 Cisco 开源 eBPF 安全运行时，agent 写“盾”挡漏洞"
+                "zh": "#17 Shirudo：OpenAI 与 Cisco 开源 eBPF 安全运行时，agent 写“盾”挡漏洞",
+                "en": "#17 Shirudo：OpenAI 与 Cisco 开源 eBPF 安全运行时，agent 写“盾”挡漏洞",
+                "ja": "#17 Shirudo：OpenAI 与 Cisco 开源 eBPF 安全运行时，agent 写“盾”挡漏洞"
               },
               "format": {
                 "zh": "动量 51 · 浪高 187",
@@ -728,9 +740,9 @@
             },
             {
               "label": {
-                "zh": "#17 Claude Ship：登 Product Hunt 当日新品，从关注升为必看",
-                "en": "#17 Claude Ship：登 Product Hunt 当日新品，从关注升为必看",
-                "ja": "#17 Claude Ship：登 Product Hunt 当日新品，从关注升为必看"
+                "zh": "#18 Claude Ship：登 Product Hunt 当日新品，从关注升为必看",
+                "en": "#18 Claude Ship：登 Product Hunt 当日新品，从关注升为必看",
+                "ja": "#18 Claude Ship：登 Product Hunt 当日新品，从关注升为必看"
               },
               "format": {
                 "zh": "动量 51 · 浪高 184",
@@ -740,9 +752,9 @@
             },
             {
               "label": {
-                "zh": "#18 「Factoring in P」传闻再发酵：Aaronson 正式发帖称实验室“几乎肯定”握有密码学重磅炸弹，HN 主帖 1,459 分",
-                "en": "#18 「Factoring in P」传闻再发酵：Aaronson 正式发帖称实验室“几乎肯定”握有密码学重磅炸弹，HN 主帖 1,459 分",
-                "ja": "#18 「Factoring in P」传闻再发酵：Aaronson 正式发帖称实验室“几乎肯定”握有密码学重磅炸弹，HN 主帖 1,459 分"
+                "zh": "#19 「Factoring in P」传闻再发酵：Aaronson 正式发帖称实验室“几乎肯定”握有密码学重磅炸弹，HN 主帖 1,459 分",
+                "en": "#19 「Factoring in P」传闻再发酵：Aaronson 正式发帖称实验室“几乎肯定”握有密码学重磅炸弹，HN 主帖 1,459 分",
+                "ja": "#19 「Factoring in P」传闻再发酵：Aaronson 正式发帖称实验室“几乎肯定”握有密码学重磅炸弹，HN 主帖 1,459 分"
               },
               "format": {
                 "zh": "动量 51 · 浪高 184",
@@ -752,26 +764,14 @@
             },
             {
               "label": {
-                "zh": "#19 AI 数学突破传闻发酵：Knuth 暂停受理报错，卫报/FT/Axios/NPR 接力",
-                "en": "#19 AI 数学突破传闻发酵：Knuth 暂停受理报错，卫报/FT/Axios/NPR 接力",
-                "ja": "#19 AI 数学突破传闻发酵：Knuth 暂停受理报错，卫报/FT/Axios/NPR 接力"
+                "zh": "#20 AI 数学突破传闻发酵：Knuth 暂停受理报错，卫报/FT/Axios/NPR 接力",
+                "en": "#20 AI 数学突破传闻发酵：Knuth 暂停受理报错，卫报/FT/Axios/NPR 接力",
+                "ja": "#20 AI 数学突破传闻发酵：Knuth 暂停受理报错，卫报/FT/Axios/NPR 接力"
               },
               "format": {
                 "zh": "动量 51 · 浪高 184",
                 "en": "Momentum 51 · heat 184",
                 "ja": "勢い 51 · 浪高 184"
-              }
-            },
-            {
-              "label": {
-                "zh": "#20 Gemini 4 Hydrogen 持续发酵",
-                "en": "#20 Gemini 4 Hydrogen 持续发酵",
-                "ja": "#20 Gemini 4 Hydrogen 持续发酵"
-              },
-              "format": {
-                "zh": "动量 51 · 浪高 176",
-                "en": "Momentum 51 · heat 176",
-                "ja": "勢い 51 · 浪高 176"
               }
             }
           ]

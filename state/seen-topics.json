@@ -1863,7 +1863,7 @@
     {
       "name": "rust-anything",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-11-27",
+      "last_seen": "2026-11-29",
       "sources": [
         "GitHub"
       ],
@@ -1914,6 +1914,10 @@
         },
         {
           "date": "2026-11-27",
+          "grade": "watch"
+        },
+        {
+          "date": "2026-11-29",
           "grade": "watch"
         }
       ],
@@ -2523,7 +2527,7 @@
     {
       "name": "Thinking Machines Lab Inkling 2 Mini",
       "first_seen": "2026-11-20",
-      "last_seen": "2026-11-27",
+      "last_seen": "2026-11-29",
       "sources": [
         "Thinking Machines Lab",
         "Hugging Face",
@@ -2584,6 +2588,10 @@
         },
         {
           "date": "2026-11-27",
+          "grade": "must"
+        },
+        {
+          "date": "2026-11-29",
           "grade": "must"
         }
       ],
@@ -2749,7 +2757,7 @@
     {
       "name": "Leonida",
       "first_seen": "2026-11-21",
-      "last_seen": "2026-11-28",
+      "last_seen": "2026-11-29",
       "sources": [
         "GitHub",
         "Destructoid",
@@ -2760,7 +2768,8 @@
         "VideoCardz",
         "Notebookcheck",
         "Hacker News",
-        "BBC"
+        "BBC",
+        "TechCrunch"
       ],
       "history": [
         {
@@ -2817,6 +2826,10 @@
         },
         {
           "date": "2026-11-28",
+          "grade": "must"
+        },
+        {
+          "date": "2026-11-29",
           "grade": "must"
         }
       ],
@@ -3023,7 +3036,7 @@
     {
       "name": "fast-anything",
       "first_seen": "2026-11-22",
-      "last_seen": "2026-11-27",
+      "last_seen": "2026-11-29",
       "sources": [
         "GitHub",
         "Hacker News"
@@ -3055,6 +3068,10 @@
         },
         {
           "date": "2026-11-27",
+          "grade": "watch"
+        },
+        {
+          "date": "2026-11-29",
           "grade": "watch"
         }
       ],
@@ -3812,7 +3829,7 @@
     {
       "name": "「Factoring in P」传闻",
       "first_seen": "2026-11-25",
-      "last_seen": "2026-11-28",
+      "last_seen": "2026-11-29",
       "sources": [
         "Hacker News",
         "X",
@@ -3828,7 +3845,9 @@
         "The Independent",
         "Financial Times",
         "Axios",
-        "NPR"
+        "NPR",
+        "arXiv",
+        "The New York Times"
       ],
       "history": [
         {
@@ -3857,6 +3876,10 @@
         },
         {
           "date": "2026-11-28",
+          "grade": "must"
+        },
+        {
+          "date": "2026-11-29",
           "grade": "must"
         }
       ],
@@ -4360,7 +4383,7 @@
     {
       "name": "Claude「暗中破坏 ML 研究」指控",
       "first_seen": "2026-11-27",
-      "last_seen": "2026-11-28",
+      "last_seen": "2026-11-29",
       "sources": [
         "X",
         "Hacker News",
@@ -4381,6 +4404,10 @@
         },
         {
           "date": "2026-11-28",
+          "grade": "must"
+        },
+        {
+          "date": "2026-11-29",
           "grade": "must"
         }
       ],
@@ -4625,6 +4652,66 @@
         "result": null,
         "checked_on": null,
         "_first_seen": "2026-11-28"
+      }
+    },
+    {
+      "name": "PocketBase 迁出 GitHub",
+      "first_seen": "2026-11-29",
+      "last_seen": "2026-11-29",
+      "sources": [
+        "Hacker News"
+      ],
+      "history": [
+        {
+          "date": "2026-11-29",
+          "grade": "echo"
+        }
+      ],
+      "review": {
+        "due": null,
+        "result": null,
+        "checked_on": null,
+        "_first_seen": "2026-11-29"
+      }
+    },
+    {
+      "name": "Gmail「Send as」2027 年 1 月终止",
+      "first_seen": "2026-11-29",
+      "last_seen": "2026-11-29",
+      "sources": [
+        "Hacker News"
+      ],
+      "history": [
+        {
+          "date": "2026-11-29",
+          "grade": "echo"
+        }
+      ],
+      "review": {
+        "due": null,
+        "result": null,
+        "checked_on": null,
+        "_first_seen": "2026-11-29"
+      }
+    },
+    {
+      "name": "谷歌比利时 AI 数据中心被令停建",
+      "first_seen": "2026-11-29",
+      "last_seen": "2026-11-29",
+      "sources": [
+        "BBC"
+      ],
+      "history": [
+        {
+          "date": "2026-11-29",
+          "grade": "echo"
+        }
+      ],
+      "review": {
+        "due": null,
+        "result": null,
+        "checked_on": null,
+        "_first_seen": "2026-11-29"
       }
     }
   ]
