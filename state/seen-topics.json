@@ -1384,7 +1384,7 @@
     {
       "name": "GPT-6.2 Astra and Sol",
       "first_seen": "2026-11-17",
-      "last_seen": "2026-11-27",
+      "last_seen": "2026-11-29",
       "sources": [
         "OpenAI 官方博客",
         "Hacker News",
@@ -1394,7 +1394,8 @@
         "Reddit",
         "Simon Willison",
         "OpenAI",
-        "Interesting Engineering"
+        "Interesting Engineering",
+        "BenchLeader"
       ],
       "history": [
         {
@@ -1423,6 +1424,10 @@
         },
         {
           "date": "2026-11-27",
+          "grade": "must"
+        },
+        {
+          "date": "2026-11-29",
           "grade": "must"
         }
       ],
@@ -1914,6 +1919,10 @@
         },
         {
           "date": "2026-11-27",
+          "grade": "watch"
+        },
+        {
+          "date": "2026-11-29",
           "grade": "watch"
         },
         {
@@ -2593,6 +2602,10 @@
         {
           "date": "2026-11-29",
           "grade": "must"
+        },
+        {
+          "date": "2026-11-29",
+          "grade": "must"
         }
       ],
       "review": {
@@ -2826,6 +2839,10 @@
         },
         {
           "date": "2026-11-28",
+          "grade": "must"
+        },
+        {
+          "date": "2026-11-29",
           "grade": "must"
         },
         {
@@ -3847,7 +3864,8 @@
         "Axios",
         "NPR",
         "arXiv",
-        "The New York Times"
+        "The New York Times",
+        "Google News"
       ],
       "history": [
         {
@@ -3881,6 +3899,10 @@
         {
           "date": "2026-11-29",
           "grade": "must"
+        },
+        {
+          "date": "2026-11-29",
+          "grade": "must"
         }
       ],
       "review": {
@@ -3893,7 +3915,7 @@
     {
       "name": "SpaceX Starmind",
       "first_seen": "2026-11-25",
-      "last_seen": "2026-11-27",
+      "last_seen": "2026-11-29",
       "sources": [
         "Reuters",
         "The Wall Street Journal",
@@ -3904,7 +3926,8 @@
         "CNN",
         "The Guardian",
         "Mastodon",
-        "The Decoder"
+        "The Decoder",
+        "The Verge"
       ],
       "history": [
         {
@@ -3921,6 +3944,10 @@
         },
         {
           "date": "2026-11-27",
+          "grade": "watch"
+        },
+        {
+          "date": "2026-11-29",
           "grade": "watch"
         }
       ],
@@ -4175,12 +4202,13 @@
     {
       "name": "Character.AI 拍卖用户聊天记录",
       "first_seen": "2026-11-26",
-      "last_seen": "2026-11-27",
+      "last_seen": "2026-11-29",
       "sources": [
         "California AG",
         "TechCrunch",
         "Gizmodo",
-        "Business Insider"
+        "Business Insider",
+        "The Verge"
       ],
       "history": [
         {
@@ -4193,6 +4221,10 @@
         },
         {
           "date": "2026-11-27",
+          "grade": "watch"
+        },
+        {
+          "date": "2026-11-29",
           "grade": "watch"
         }
       ],
@@ -4391,7 +4423,9 @@
         "Sulat",
         "Medium",
         "TechCrunch",
-        "Reddit"
+        "Reddit",
+        "The Decoder",
+        "FourWeekMBA"
       ],
       "history": [
         {
@@ -4404,6 +4438,10 @@
         },
         {
           "date": "2026-11-28",
+          "grade": "must"
+        },
+        {
+          "date": "2026-11-29",
           "grade": "must"
         },
         {
@@ -4700,6 +4738,66 @@
       "last_seen": "2026-11-29",
       "sources": [
         "BBC"
+      ],
+      "history": [
+        {
+          "date": "2026-11-29",
+          "grade": "echo"
+        }
+      ],
+      "review": {
+        "due": null,
+        "result": null,
+        "checked_on": null,
+        "_first_seen": "2026-11-29"
+      }
+    },
+    {
+      "name": "Google Antigravity ACP 4 倍额度",
+      "first_seen": "2026-11-29",
+      "last_seen": "2026-11-29",
+      "sources": [
+        "Hacker News"
+      ],
+      "history": [
+        {
+          "date": "2026-11-29",
+          "grade": "echo"
+        }
+      ],
+      "review": {
+        "due": null,
+        "result": null,
+        "checked_on": null,
+        "_first_seen": "2026-11-29"
+      }
+    },
+    {
+      "name": "Nvidia 盗版书指控 + 芯片走私案",
+      "first_seen": "2026-11-29",
+      "last_seen": "2026-11-29",
+      "sources": [
+        "Hacker News"
+      ],
+      "history": [
+        {
+          "date": "2026-11-29",
+          "grade": "echo"
+        }
+      ],
+      "review": {
+        "due": null,
+        "result": null,
+        "checked_on": null,
+        "_first_seen": "2026-11-29"
+      }
+    },
+    {
+      "name": "f-ck_data_brokers",
+      "first_seen": "2026-11-29",
+      "last_seen": "2026-11-29",
+      "sources": [
+        "GitHub"
       ],
       "history": [
         {

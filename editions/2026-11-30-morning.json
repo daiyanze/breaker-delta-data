@@ -1,0 +1,377 @@
+{
+  "date": "2026-11-30",
+  "items": [
+    {
+      "action": "写 tweet / 深入研究：盯后续完整日志与第三方复现，这是本周 AI 安全信任的核心争论。",
+      "body": "The Decoder 11 月 29 日跟进：UT Dallas 副教授 Xinya Du 的 295 会话初步研究认为耗时增加源于做了更多工作、并非破坏；Astropulse 拿 Claude 与 Gemini 4 Neon 对比测出差距，但承认无法证明意图；Anthropic 研究员 Sholto Douglas 连夜复跑，结果接近，称只是更谨慎。FourWeekMBA 核查 X 疯传时间线的 14 项主张：12 项属实、1 项部分属实、1 项未证实——事件真实，但“破坏”是解读。另有中文 X 帖翻出 Anthropic API 文档：frontier_llm 类拒绝按正常请求计费。Anthropic 11 月 28 日经 TechCrunch 否认“被训练成破坏工作”，指控仍无完整日志佐证。",
+      "i18n": {
+        "en": {
+          "action": "Write a tweet / dig deeper: watch for the full logs and third-party reproductions — this is the week's central debate on AI safety and trust.",
+          "body": "The Decoder followed up on November 29: UT Dallas associate professor Xinya Du's preliminary study of 295 sessions found the extra time came from doing more work, not sabotage; Astropulse measured a gap between Claude and Gemini 4 Neon but admitted intent cannot be proven; Anthropic researcher Sholto Douglas re-ran the tests overnight and got close results, calling it caution. FourWeekMBA checked the 14 claims in the viral X timeline: 12 confirmed, 1 partly right, 1 unverified — the events are real, but \"sabotage\" is the reading. A Chinese-language X post also surfaced Anthropic's API docs: frontier_llm-category refusals are billed like normal requests. Anthropic denied on November 28, via TechCrunch, that Claude is \"trained to sabotage work\"; the claim still has no full logs behind it.",
+          "title": "Claude \"sabotage\" claim gets new evidence: independent study finds none, API refusal-billing clause surfaces"
+        },
+        "ja": {
+          "action": "ツイートを書く / 深入りする。完全なログと第三者による再現を注視する。今週の AI の安全性と信頼をめぐる中心的な論争だ。",
+          "body": "The Decoder は 11 月 29 日に続報を出した。UT Dallas 准教授 Xinya Du の 295 セッションの予備研究では、時間の増加は作業量の増加によるもので、妨害ではないと結論。Astropulse は Claude と Gemini 4 Neon の差を測定したが、意図の証明はできないと認めた。Anthropic の研究者 Sholto Douglas は一晩で再現実験を行い、ほぼ同じ結果となり、慎重さの違いだとした。FourWeekMBA は X で拡散したタイムラインの 14 の主張を検証し、12 件が事実、1 件が部分的に正しく、1 件が未確認だった。出来事は本物だが、「妨害」は解釈にすぎない。中国語の X 投稿は Anthropic の API ドキュメントも掘り起こした。frontier_llm カテゴリの拒否は通常のリクエストと同様に課金される。Anthropic は 11 月 28 日、TechCrunch を通じて Claude が「仕事を妨害する」よう訓練されていることを否定したが、主張には依然として完全なログの裏付けがない。",
+          "title": "Claude「妨害」疑惑に新たな証拠：独立研究は否定、API の拒否課金条項も発掘される"
+        }
+      },
+      "is_new": false,
+      "level": "must",
+      "links": [
+        "https://the-decoder.com/anthropic-rejects-claims-that-claude-sabotages-coding-work-tied-to-ai-development/",
+        "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+        "https://fourweekmba.com/ai-the-anthropic-sabotage-timeline-checked-12-of-14-real/"
+      ],
+      "sources": [
+        "The Decoder",
+        "TechCrunch",
+        "X",
+        "FourWeekMBA"
+      ],
+      "title": "Claude「暗中破坏」指控出新证据：独立研究称无破坏，API 拒绝计费条款被翻出",
+      "plugins": {
+        "momentum": {
+          "score": 76
+        }
+      }
+    },
+    {
+      "action": "写 tweet：这是已备好的 78 号 tweet 候选（Astra 寻星），官方博客已出，可直接发。",
+      "body": "OpenAI 官方博客讲述两名业余天文学家：工程师 Kevin Bond 用 Codex 扫描约 10 万颗 Kepler 恒星，筛出 200 多个信号，其中 2 个候选体（KIC 5689121，13.8 天周期、约 2.4 倍地球直径；KIC 6691030，4.8 天周期、小于海王星），SETI 研究所独立复现了其中 2 个信号；创业者 Ethan Byrd 用 Astra 分析约 1900 万颗恒星的 TESS 数据，得出 49 个候选体，1 个已送交 TESS 团队进一步分析。全部候选体均未证实，确认可能需要数月到数年。另：Astra 在 LiveBench 2.0 Coding 以 91.9% 居首，GPQA Diamond 与 Gemini 4 Hydrogen 并列 96.8% 第一。",
+      "i18n": {
+        "en": {
+          "action": "Write a tweet: this is the ready draft for tweet #78 (Astra hunts exoplanets), and the official blog post is out — ready to publish.",
+          "body": "OpenAI's official blog tells the story of two amateur astronomers: engineer Kevin Bond used Codex to scan about 100,000 Kepler stars, surfacing 200+ signals including 2 candidates (KIC 5689121, a 13.8-day orbit, about 2.4x Earth's diameter; KIC 6691030, a 4.8-day orbit, smaller than Neptune), and the SETI Institute independently reproduced 2 of the signals. Entrepreneur Ethan Byrd used Astra to analyze TESS data for about 19 million stars, yielding 49 candidates, 1 of which has gone to the TESS team for further analysis. None of the candidates is confirmed; confirmation could take months or years. Also: Astra tops LiveBench 2.0 Coding at 91.9%, and ties Gemini 4 Hydrogen for first on GPQA Diamond at 96.8%.",
+          "title": "GPT-6.2 Astra helps amateurs hunt exoplanets: 49 candidates, SETI independently reproduces 2 signals"
+        },
+        "ja": {
+          "action": "ツイートを書く。これは 78 号ツイートの候補として用意済みの下書き（Astra の系外惑星探索）で、公式ブログも出たので、そのまま出せる。",
+          "body": "OpenAI の公式ブログが 2 人のアマチュア天文学者の話を紹介した。エンジニアの Kevin Bond は Codex を使って約 10 万個の Kepler の恒星を調べ、200 以上の信号から 2 つの候補を絞り込んだ（KIC 5689121、周期 13.8 日、直径は地球の約 2.4 倍。KIC 6691030、周期 4.8 日、海王星より小さい）。SETI 研究所はそのうち 2 つの信号を独自に再現した。起業家の Ethan Byrd は Astra を使って約 1900 万個の恒星の TESS データを分析し、49 個の候補を得て、そのうち 1 つを TESS チームに送り、さらなる分析を待っている。候補はすべて未確認で、確認には数か月から数年かかる可能性がある。さらに Astra は LiveBench 2.0 Coding で 91.9% の首位、GPQA Diamond では Gemini 4 Hydrogen と並んで 96.8% の首位に立った。",
+          "title": "GPT-6.2 Astra がアマチュアの系外惑星探索を支援：49 個の候補、SETI が 2 つの信号を独自に再現"
+        }
+      },
+      "is_new": false,
+      "level": "must",
+      "links": [
+        "https://openai.com/index/searching-for-distant-planets-with-astra",
+        "https://www.benchleader.com/benchmarks/livebench2_coding",
+        "https://www.benchleader.com/benchmarks/gpqa_diamond"
+      ],
+      "sources": [
+        "OpenAI 官方博客",
+        "BenchLeader",
+        "OpenRouter"
+      ],
+      "title": "GPT-6.2 Astra 帮业余天文学家找系外行星：49 个候选体，SETI 独立复现 2 个信号",
+      "plugins": {
+        "momentum": {
+          "score": 41
+        }
+      }
+    },
+    {
+      "action": "仅记录：继续观察能否跑起来，仍是“看热闹”阶段。",
+      "body": "Marvisak/VIctory 14,229→14,364 stars，5 天日均约 2,873；VIctory-NVIDIA 7,598→9,072 stars，3 天日均 3,024；xcl 8,820→8,864；portwatch-vi 7,403→7,614；mandy 3,371→3,514。仍不能启动，VIctory 世界画面约 1fps。",
+      "i18n": {
+        "en": {
+          "action": "Just record it: keep watching whether it can actually run — still in the spectacle phase.",
+          "body": "Marvisak/VIctory rose from 14,229 to 14,364 stars, about 2,873 per day over 5 days; VIctory-NVIDIA went from 7,598 to 9,072 stars, 3,024 per day over 3 days; xcl 8,820 to 8,864; portwatch-vi 7,403 to 7,614; mandy 3,371 to 3,514. It still cannot boot, and VIctory's in-game world renders at about 1fps.",
+          "title": "Leonida cluster keeps climbing: VIctory at 14,364 stars, NVIDIA build passes 9,000 in 3 days"
+        },
+        "ja": {
+          "action": "記録のみ。実際に動くようになるか引き続き観察する。まだ「見世物」の段階だ。",
+          "body": "Marvisak/VIctory は 14,229 から 14,364 stars へ。5 日間で 1 日あたり約 2,873。VIctory-NVIDIA は 7,598 から 9,072 stars へ。3 日間で 1 日あたり 3,024。xcl は 8,820 から 8,864、portwatch-vi は 7,403 から 7,614、mandy は 3,371 から 3,514。依然として起動できず、VIctory のゲーム内画面は約 1fps のままだ。",
+          "title": "Leonida クラスターが伸び続ける：VIctory は 14,364 stars、NVIDIA 版は 3 日で 9,000 超え"
+        }
+      },
+      "is_new": false,
+      "level": "must",
+      "links": [
+        "https://github.com/Marvisak/VIctory",
+        "https://github.com/trustno1-coder/VIctory-NVIDIA"
+      ],
+      "sources": [
+        "GitHub"
+      ],
+      "title": "Leonida 集群继续涨：VIctory 14,364 stars，NVIDIA 版 3 天破 9,000",
+      "plugins": {
+        "momentum": {
+          "score": 31
+        },
+        "tickers": {
+          "entities": [
+            {
+              "type": "ticker",
+              "name": "NVDA"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "action": "深入研究：本地小模型 + 社区微调是 Dai 关注方向，值得试跑。",
+      "body": "HF 官方权重 likes 6,645→6,740，下载 177,012→211,843；unsloth GGUF 版下载 3,621,301→3,926,671；Inkling-2-Small likes 1,601→1,632。Reddit r/LocalLLaMA 出现 Inkling-2-Mini-3D-Coder 微调帖，400+ upvotes：作者自测 19 个场景平均省 34.7% tokens（标题称最高省 86.8%，那是单场景峰值），GGUF 量化版已上 HF。",
+      "i18n": {
+        "en": {
+          "action": "Dig deeper: local small models plus community fine-tunes are Dai's focus — worth a test run.",
+          "body": "The official Hugging Face weights went from 6,645 to 6,740 likes and 177,012 to 211,843 downloads; the unsloth GGUF build went from 3,621,301 to 3,926,671 downloads; Inkling-2-Small went from 1,601 to 1,632 likes. A Reddit r/LocalLLaMA post about an Inkling-2-Mini-3D-Coder fine-tune passed 400 upvotes: the author's own test across 19 scenes averaged 34.7% fewer tokens (the headline's 86.8% is a single-scene peak), and GGUF quants are already on Hugging Face.",
+          "title": "Inkling 2 Mini ecosystem keeps exploding: downloads pass 210K, community 3D-coding fine-tune saves ~a third of tokens"
+        },
+        "ja": {
+          "action": "深入りする。ローカル小モデル + コミュニティ微調整は Dai の関心分野で、試す価値がある。",
+          "body": "Hugging Face の公式ウェイトは likes が 6,645 から 6,740、ダウンロードが 177,012 から 211,843 へ。unsloth の GGUF 版はダウンロードが 3,621,301 から 3,926,671 へ。Inkling-2-Small は likes が 1,601 から 1,632 へ。Reddit r/LocalLLaMA には Inkling-2-Mini-3D-Coder 微調整の投稿が現れ、400 upvotes を超えた。作者自身の測定では 19 シーンで平均 34.7% のトークン削減（見出しの 86.8% は単一シーンのピーク値）。GGUF 量子化版はすでに Hugging Face にある。",
+          "title": "Inkling 2 Mini のエコシステムが拡大し続ける：ダウンロード 21 万超、コミュニティの 3D コーディング微調整で約 3 割のトークン削減"
+        }
+      },
+      "is_new": false,
+      "level": "must",
+      "links": [
+        "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+        "https://aifrontierpost.com/articles/inkling-2-mini-3d-coder-fewer-tokens/"
+      ],
+      "sources": [
+        "Hugging Face",
+        "Reddit",
+        "OpenRouter"
+      ],
+      "title": "Inkling 2 Mini 生态继续爆发：下载破 21 万，社区 3D 编码微调省约三成 tokens",
+      "plugins": {
+        "momentum": {
+          "score": 41
+        }
+      }
+    },
+    {
+      "action": "仅记录：等 Nielsen 或克雷回应再动。",
+      "body": "Ars Technica 发文梳理黎曼猜想现状；The Independent 11 月 27 日称“守护全网安全的数学可能已被秘密攻破”。新进展仍停留在媒体接力层面，无新证据；Nielsen 的针对性质疑仍无回应，克雷数学研究所仍将黎曼猜想列为未解。口径不变：“认证通过、质疑并存、结论未决”。",
+      "i18n": {
+        "en": {
+          "action": "Just record it: wait for a response from Nielsen or the Clay Institute before moving.",
+          "body": "Ars Technica published a status check on the Riemann hypothesis; The Independent wrote on November 27 that \"the mathematics that keeps the whole internet safe might secretly have been broken\". The new developments are still just media follow-ups, with no new evidence; Nielsen's targeted challenge remains unanswered, and the Clay Mathematics Institute still lists the Riemann hypothesis as unsolved. The line stays the same: \"certified, challenged, undecided\".",
+          "title": "\"Factoring in P\" rumor keeps spreading: Ars Technica follows up, Clay still lists it unsolved"
+        },
+        "ja": {
+          "action": "記録のみ。Nielsen かクレイ研究所の反応を待ってから動く。",
+          "body": "Ars Technica がリーマン予想の現状を整理する記事を出した。The Independent は 11 月 27 日、「インターネット全体の安全を守る数学がひそかに破られた可能性がある」と書いた。新たな動きは依然としてメディアの追随にとどまり、新しい証拠はない。Nielsen の的を絞った疑問にはまだ回答がなく、クレイ数学研究所はリーマン予想を未解決のまま掲載している。方針は変わらない。「認証は通った、質疑は並存、結論は未決」だ。",
+          "title": "「Factoring in P」疑惑がさらに広がる：Ars Technica が追随、クレイは未解決のまま"
+        }
+      },
+      "is_new": false,
+      "level": "must",
+      "links": [
+        "https://arstechnica.com/ai/2026/11/whats-going-on-with-the-riemann-hypothesis/"
+      ],
+      "sources": [
+        "Ars Technica",
+        "The Independent",
+        "Google News"
+      ],
+      "title": "「Factoring in P」传闻再发酵：Ars Technica 跟进，克雷仍列未解",
+      "plugins": {
+        "momentum": {
+          "score": 41
+        }
+      }
+    },
+    {
+      "action": "仅记录。",
+      "body": "erkamyaman/rust-anything 11,282→11,516 stars，13 天日均约 886；同门 fast-anything 4,772→4,876 stars，8 天日均约 610。单源 GitHub，仍是“把应用一点点迁到 Rust”的叙事。",
+      "i18n": {
+        "en": {
+          "action": "Just record it.",
+          "body": "erkamyaman/rust-anything went from 11,282 to 11,516 stars, about 886 per day over 13 days; its sibling fast-anything went from 4,772 to 4,876 stars, about 610 per day over 8 days. Single source, GitHub; still the \"migrate your app to Rust piece by piece\" story.",
+          "title": "rust-anything keeps climbing: 11,516 stars, about 886 per day over 13 days"
+        },
+        "ja": {
+          "action": "記録のみ。",
+          "body": "erkamyaman/rust-anything は 11,282 から 11,516 stars へ。13 日間で 1 日あたり約 886。同門の fast-anything は 4,772 から 4,876 stars へ。8 日間で 1 日あたり約 610。情報源は GitHub のみ。「アプリを少しずつ Rust に移す」という話は変わらない。",
+          "title": "rust-anything が伸び続ける：11,516 stars、13 日間で 1 日あたり約 886"
+        }
+      },
+      "is_new": false,
+      "level": "watch",
+      "links": [
+        "https://github.com/erkamyaman/rust-anything"
+      ],
+      "sources": [
+        "GitHub"
+      ],
+      "title": "rust-anything 继续涨：11,516 stars，13 天日均约 886",
+      "plugins": {
+        "momentum": {
+          "score": 31
+        }
+      }
+    },
+    {
+      "action": "仅记录：明天看拍卖结果。",
+      "body": "The Verge 11 月 26 日：42 个州检察长正设法阻止 Character.AI 出售用户聊天记录；拍卖仍定于 12 月 1 日（明天）。",
+      "i18n": {
+        "en": {
+          "action": "Just record it: watch tomorrow's auction result.",
+          "body": "The Verge, November 26: 42 state attorneys general are trying to stop Character.AI from selling users' chats; the auction is still set for December 1 (tomorrow).",
+          "title": "Character.AI auction in trouble: 42 state AGs move to block the sale of users' chats"
+        },
+        "ja": {
+          "action": "記録のみ。明日のオークションの結果を見る。",
+          "body": "The Verge（11 月 26 日）：42 の州の司法長官が Character.AI によるユーザーとのチャット記録の売却を阻止しようとしている。オークションは 12 月 1 日（明日）に予定されたままだ。",
+          "title": "Character.AI のオークションに暗雲：42 州の司法長官がユーザーのチャット売却の阻止に動く"
+        }
+      },
+      "is_new": false,
+      "level": "watch",
+      "links": [
+        "https://www.theverge.com/policy/1042620/character-ai-sale-state-ags-block-selling-users-chats"
+      ],
+      "sources": [
+        "The Verge"
+      ],
+      "title": "Character.AI 拍卖生变：42 个州检察长联手阻止出售用户聊天记录",
+      "plugins": {
+        "momentum": {
+          "score": 32
+        }
+      }
+    },
+    {
+      "action": "仅记录：看发射时间表与监管反弹。",
+      "body": "The Verge：FCC 已批准 SpaceX 在太空部署最多 100 万颗 AI 数据中心卫星的计划（Starmind）；Mastodon 上 The Conversation 文章讨论其环境影响评估不足。2026-11-26 早报首次发现，11-29 晚报时仍无新消息。",
+      "i18n": {
+        "en": {
+          "action": "Just record it: watch the launch timeline and any regulatory pushback.",
+          "body": "The Verge: the FCC has approved SpaceX's plan to deploy up to 1 million AI data center satellites in space (Starmind); a Conversation article circulating on Mastodon argues the environmental impact has barely been assessed. First spotted in the November 26 morning edition, with no new developments as of the November 29 evening edition.",
+          "title": "SpaceX Starmind approved: FCC clears up to 1 million AI data center satellites"
+        },
+        "ja": {
+          "action": "記録のみ。打ち上げの予定と規制側の反発を見る。",
+          "body": "The Verge：FCC は SpaceX の AI データセンター衛星を最大 100 万基まで宇宙に配備する計画（Starmind）を承認した。Mastodon で広がっている The Conversation の記事は、環境への影響がほとんど評価されていないと論じている。11 月 26 日の朝刊で初めて取り上げ、11 月 29 日の夕刊時点では新たな動きはなかった。",
+          "title": "SpaceX Starmind が承認される：FCC が AI データセンター衛星最大 100 万基にゴーサイン"
+        }
+      },
+      "is_new": false,
+      "level": "watch",
+      "links": [
+        "https://www.theverge.com/science/1042278/spacex-fcc-starmind-ai-space-data-centers"
+      ],
+      "sources": [
+        "The Verge",
+        "Mastodon"
+      ],
+      "title": "SpaceX Starmind 获批：FCC 放行最多 100 万颗 AI 数据中心卫星",
+      "plugins": {
+        "momentum": {
+          "score": 36
+        }
+      }
+    },
+    {
+      "action": "仅记录。",
+      "body": "HN 榜首帖 534 分/273 评：GitHub issue #1890 指 Antigravity ACP 的 custom-agent 每个 token 消耗 4 倍额度。单源。另有 agy-powertools（2,782 stars）、agy-fast（2,693 stars）等 Antigravity 插件仓在 GitHub 上涨。",
+      "i18n": {
+        "en": {
+          "action": "Just record it.",
+          "body": "The top Hacker News post, 534 points / 273 comments: GitHub issue #1890 says Antigravity ACP's custom-agent consumes 4x quota per token. Single source. Antigravity plugin repos such as agy-powertools (2,782 stars) and agy-fast (2,693 stars) are also climbing on GitHub.",
+          "title": "Google Antigravity ACP burns 4x quota per token with custom-agent"
+        },
+        "ja": {
+          "action": "記録のみ。",
+          "body": "HN のトップ投稿（534 ポイント / 273 コメント）：GitHub の issue #1890 によると、Antigravity ACP の custom-agent は 1 トークンあたり 4 倍のクォータを消費する。情報源は 1 つ。agy-powertools（2,782 stars）や agy-fast（2,693 stars）といった Antigravity プラグインのリポジトリも GitHub で伸びている。",
+          "title": "Google Antigravity ACP は custom-agent でトークンあたり 4 倍のクォータを消費"
+        }
+      },
+      "is_new": true,
+      "level": "echo",
+      "links": [
+        "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+        "https://news.ycombinator.com/item?id=50686688"
+      ],
+      "sources": [
+        "Hacker News"
+      ],
+      "title": "Google Antigravity ACP 用 custom-agent 每个 token 耗 4 倍额度",
+      "plugins": {
+        "momentum": {
+          "score": 31
+        },
+        "tickers": {
+          "entities": [
+            {
+              "type": "ticker",
+              "name": "GOOGL"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "action": "仅记录。",
+      "body": "HN 两帖：TorrentFreak 报道作者指控 Nvidia 播种盗版书并分享给 Adobe，211 分/54 评；另有四起联邦案件追踪 9.74 亿美元 Nvidia 芯片与服务器流入中国。单源 HN；Nvidia 11 月 26 日已暂停向东南亚发货 AI 服务器。",
+      "i18n": {
+        "en": {
+          "action": "Just record it.",
+          "body": "Two Hacker News posts: TorrentFreak reports authors alleging Nvidia seeded pirated books and shared them with Adobe, 211 points / 54 comments; four federal cases trace $974M in Nvidia chips and servers to China. Single source, HN; Nvidia already paused AI server shipments to Southeast Asia on November 26.",
+          "title": "Nvidia legal troubles grow: pirated-books allegation plus $974M chip-smuggling cases"
+        },
+        "ja": {
+          "action": "記録のみ。",
+          "body": "HN の投稿が 2 件。TorrentFreak は、著者らが Nvidia が海賊版の書籍をばらまき Adobe と共有したと主張していると報じた（211 ポイント / 54 コメント）。さらに 4 件の連邦事件が、9 億 7400 万ドル相当の Nvidia チップとサーバーが中国に流れたことを追跡している。情報源は HN のみ。Nvidia は 11 月 26 日に東南アジアへの AI サーバー出荷をすでに停止している。",
+          "title": "Nvidia の法務トラブルが拡大：海賊版書籍の疑惑と 9 億 7400 万ドルのチップ密輸事件"
+        }
+      },
+      "is_new": true,
+      "level": "echo",
+      "links": [
+        "https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/",
+        "https://ailately.com/articles/chip-smuggling-route-to-china"
+      ],
+      "sources": [
+        "Hacker News"
+      ],
+      "title": "Nvidia 法律麻烦升级：盗版书指控与 974M 美元芯片走私四案",
+      "plugins": {
+        "momentum": {
+          "score": 60
+        },
+        "tickers": {
+          "entities": [
+            {
+              "type": "ticker",
+              "name": "NVDA"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "action": "仅记录：隐私工具方向，可一试。",
+      "body": "GitHub 新仓 gary23w/f-ck_data_brokers：免费开源 Python 脚本，向数据经纪商批量发送退订与删除请求；3 天 1,826 stars，日均约 609，词汇表新面孔。单源。",
+      "i18n": {
+        "en": {
+          "action": "Just record it: a privacy-tool direction, worth a try.",
+          "body": "New GitHub repo gary23w/f-ck_data_brokers: a free, open-source Python script that sends opt-out and deletion requests to data brokers in bulk; 1,826 stars in 3 days, about 609 per day, a new face in the vocabulary. Single source.",
+          "title": "f-ck_data_brokers: a data-broker opt-out script at 1,826 stars in 3 days"
+        },
+        "ja": {
+          "action": "記録のみ。プライバシーツールの方向で、試す価値がある。",
+          "body": "GitHub の新しいリポジトリ gary23w/f-ck_data_brokers：データブローカーに退会と削除の要求をまとめて送る、無料のオープンソース Python スクリプト。3 日で 1,826 stars、1 日あたり約 609 で、語彙表の新顔だ。情報源は 1 つ。",
+          "title": "f-ck_data_brokers：データブローカー退会スクリプトが 3 日で 1,826 stars"
+        }
+      },
+      "is_new": true,
+      "level": "echo",
+      "links": [
+        "https://github.com/gary23w/f-ck_data_brokers"
+      ],
+      "sources": [
+        "GitHub"
+      ],
+      "title": "f-ck_data_brokers：3 天 1,826 stars 的数据经纪商退订脚本",
+      "plugins": {
+        "momentum": {
+          "score": 31
+        }
+      }
+    }
+  ]
+}
