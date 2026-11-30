@@ -1,0 +1,268 @@
+{
+  "date": "2026-11-30",
+  "items": [
+    {
+      "action": "写 tweet / 深入研究：盯周一（11 月 30 日）是否真有公告，以及 CIRG 的声明；传闻未证实，不要当作既定事实写。",
+      "body": "X 评论员 Andrew Curran 11 月 29 日发帖称 Anthropic 在 MIT 闭门 Lattice Frontier 研讨会（11 月 16–17 日）上展示了理论密码学重大突破，预计最早周一有公告；研讨会第二天面板原题「Understanding the Anthropic results」11 月 29 日被改成「Discussion」。21 名密码学家组成的 Cryptography Incident Review Group（CIRG）已成立并准备就声明；Scott Aaronson 11 月 27 日称实验室将发布理论密码学突破，但不危及已部署系统；马斯克放大了 RSA-2048 被破解的版本传闻；CIRG 成员 Vinod Vaikuntanathan 称传闻被夸大。Anthropic 未确认，无论文、无代码。相关 HN 帖 422 分/369 评；The Decoder 11 月 29 日跟进；《卫报》11 月 28 日称 AI 实验室藏着可能引发全球混乱的重磅发现。",
+      "i18n": {
+        "en": {
+          "action": "Write a tweet / dig deeper: watch whether an announcement really lands on Monday (Nov 30), and what CIRG says; the rumor is unconfirmed — do not present it as fact.",
+          "body": "X commentator Andrew Curran posted on November 29 that Anthropic presented a major theoretical cryptanalysis breakthrough at MIT's closed-door Lattice Frontier workshop (Nov 16–17), with an announcement expected as early as Monday; the Day 2 panel, originally titled \"Understanding the Anthropic results,\" was renamed \"Discussion\" on November 29. A 21-member Cryptography Incident Review Group (CIRG) has formed and is preparing a statement; Scott Aaronson wrote on November 27 that labs will release a theoretical cryptanalysis breakthrough that poses no danger to deployed systems; Elon Musk amplified a version claiming RSA-2048 was broken; CIRG member Vinod Vaikuntanathan says the rumors are blown up. Anthropic has not confirmed anything — no paper, no code. The HN thread has 422 points / 369 comments; The Decoder followed up on November 29; The Guardian wrote on November 28 that AI labs are sitting on revelations that could cause global chaos.",
+          "title": "Anthropic lattice-cryptanalysis rumor flares: MIT panel renamed, 21-member review group forms, announcement expected Monday — still unconfirmed"
+        },
+        "ja": {
+          "action": "ツイートを書く / 深入りする。月曜日（11 月 30 日）に本当に発表があるか、CIRG の声明を注視する。噂は未確認であり、既成事実として書いてはいけない。",
+          "body": "X のコメンテーター Andrew Curran は 11 月 29 日、Anthropic が MIT の非公開 Lattice Frontier ワークショップ（11 月 16〜17 日）で理論暗号解読の大きな進展を示し、早ければ月曜日に発表があると投稿した。2 日目のパネルはもともと「Understanding the Anthropic results」という題だったが、11 月 29 日に「Discussion」に改題された。21 人の暗号学者による Cryptography Incident Review Group（CIRG）が結成され、声明を準備中。Scott Aaronson は 11 月 27 日、研究所が理論暗号解読の進展を発表するが、既存のシステムに危険はないと述べた。イーロン・マスクは RSA-2048 が破られたという説を拡散した。CIRG のメンバー Vinod Vaikuntanathan は噂は誇張されているという。Anthropic は確認しておらず、論文もコードもない。関連する HN の投稿は 422 ポイント / 369 コメント。The Decoder は 11 月 29 日に続報を出し、The Guardian は 11 月 28 日、AI 研究所が世界的な混乱を引き起こしかねない重大な発見を抱えていると報じた。",
+          "title": "Anthropic の格子暗号解読の噂が拡大：MIT のパネル改題、21 人の検証グループ結成、月曜日の発表予想も——未確認"
+        }
+      },
+      "is_new": true,
+      "level": "must",
+      "links": [
+        "https://news.ycombinator.com/item?id=50691466",
+        "https://twitter.com/AndrewCurran_/status/2127127873802911864",
+        "https://the-decoder.com/a-21-member-cryptography-panel-is-preparing-a-statement-as-signs-mount-that-ai-labs-cr",
+        "https://piszczek.pl/blog/did-ai-break-rsa-2048"
+      ],
+      "sources": [
+        "Hacker News",
+        "X",
+        "The Decoder",
+        "Google News"
+      ],
+      "title": "Anthropic 理论密码学突破传闻发酵：MIT 面板改名、21 人密码学审查组成立、预计周一有公告——仍未证实",
+      "plugins": {
+        "momentum": {
+          "score": 100
+        }
+      }
+    },
+    {
+      "action": "写 tweet：AI 帮业余爱好者做科学发现的又一个好例子，与 Astra 寻系外行星呼应。",
+      "body": "《科学美国人》11 月 29 日报道：软件工程师 Joshua Wolk、Luke Farritor 与 AI 研究员 Will DePue 用 Claude 在 Vera C. Rubin 天文台公开数据中找到一颗矮行星候选体，约 590 公里宽（估计 462–707 公里），轨道 32–79 天文单位、周期 410 年，目前距太阳约冥王星两倍远。关键转折是分析中途发布的 Claude Fable 5.2 发现了他们轨道代码里的 bug；修正后对约 500 亿条轨道做比对，在 2013–2019 年的 13 张历史图像中找到同一目标，12 年基线吻合到 0.08 角秒。已提交小行星中心，IAU 尚未正式承认；Rubin 太阳系团队负责人 Mario Jurić 已核实。HN 338 分/139 评。",
+      "i18n": {
+        "en": {
+          "action": "Write a tweet: another good example of AI helping amateurs make a real scientific find — a companion piece to Astra's exoplanet hunt.",
+          "body": "Scientific American reported on November 29: software engineers Joshua Wolk and Luke Farritor, with AI researcher Will DePue, used Claude to find a dwarf planet candidate in public Vera C. Rubin Observatory data — about 590 km across (estimated 462–707 km), on an orbit of 32–79 astronomical units with a 410-year period, currently about twice as far from the Sun as Pluto. The turning point was Claude Fable 5.2, released mid-analysis, spotting a bug in their orbit code; after the fix they tested about 50 billion orbits and matched the object in 13 archival images from 2013–2019, a 12-year baseline fitting to within 0.08 arcseconds. Filed with the Minor Planet Center; the IAU has not formally recognized it yet; Rubin's Solar System lead Mario Jurić has verified the find. HN: 338 points / 139 comments.",
+          "title": "Claude helps amateurs find a dwarf planet candidate: ~590 km, 50 billion orbits tested, 12-year baseline — IAU recognition still pending"
+        },
+        "ja": {
+          "action": "ツイートを書く。AI がアマチュアの科学的発見を助けたもう一つの好例で、Astra の系外惑星探索と対になる話だ。",
+          "body": "Scientific American は 11 月 29 日、ソフトウェアエンジニアの Joshua Wolk、Luke Farritor と AI 研究者の Will DePue が Claude を使って Vera C. Rubin 天文台の公開データから準惑星候補を見つけたと報じた。直径は約 590 km（推定 462〜707 km）、軌道は 32〜79 天文単位、周期 410 年で、現在は太陽から冥王星の約 2 倍の距離にある。転機は分析の途中で公開された Claude Fable 5.2 が彼らの軌道計算コードのバグを見つけたことだった。修正後、約 500 億の軌道を照合し、2013〜2019 年の 13 枚の過去画像で同じ天体を確認、12 年の基線が 0.08 角秒以内で一致した。小惑星センターに提出済みで、IAU の正式認定はまだ。Rubin の太陽系チーム責任者 Mario Jurić が確認した。HN は 338 ポイント / 139 コメント。",
+          "title": "Claude がアマチュアの準惑星候補発見を支援：約 590 km、500 億の軌道を照合、12 年の基線——IAU の認定はまだ"
+        }
+      },
+      "is_new": true,
+      "level": "must",
+      "links": [
+        "https://www.scientificamerican.com/article/amateur-astronomers-and-ai-spot-a-potential-dwarf-planet/",
+        "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate"
+      ],
+      "sources": [
+        "Hacker News",
+        "Scientific American",
+        "作者博客"
+      ],
+      "title": "Claude 帮业余天文学家找到矮行星候选：约 590 公里、500 亿条轨道比对、12 年基线，待 IAU 承认",
+      "plugins": {
+        "momentum": {
+          "score": 41
+        }
+      }
+    },
+    {
+      "action": "仅记录：继续观察能否跑起来，仍是“看热闹”阶段。",
+      "body": "VIctory 14,364→14,489 stars；VIctory-NVIDIA 9,072→9,966 stars，4 天日均约 2,492；xcl 8,864→8,897；portwatch-vi 7,614→7,774；mandy 3,514→3,621；opengame 3,481→3,884 stars，4 天日均约 971；llm.asm 3,629→3,863 stars。仍不能启动，VIctory 世界画面约 1fps。",
+      "i18n": {
+        "en": {
+          "action": "Just record it: keep watching whether it can actually run — still in the spectacle phase.",
+          "body": "VIctory rose from 14,364 to 14,489 stars; VIctory-NVIDIA from 9,072 to 9,966 stars, about 2,492 per day over 4 days; xcl 8,864 to 8,897; portwatch-vi 7,614 to 7,774; mandy 3,514 to 3,621; opengame 3,481 to 3,884 stars, about 971 per day over 4 days; llm.asm 3,629 to 3,863 stars. It still cannot boot, and VIctory's in-game world renders at about 1fps.",
+          "title": "Leonida cluster keeps climbing: VIctory at 14,489 stars, NVIDIA build at 9,966"
+        },
+        "ja": {
+          "action": "記録のみ。実際に動くようになるか引き続き観察する。まだ「見世物」の段階だ。",
+          "body": "VIctory は 14,364 から 14,489 stars へ。VIctory-NVIDIA は 9,072 から 9,966 stars、4 日間で 1 日あたり約 2,492。xcl は 8,864 から 8,897、portwatch-vi は 7,614 から 7,774、mandy は 3,514 から 3,621、opengame は 3,481 から 3,884 stars、4 日間で 1 日あたり約 971、llm.asm は 3,629 から 3,863 stars。依然として起動できず、VIctory のゲーム内画面は約 1fps のままだ。",
+          "title": "Leonida クラスタは上昇継続：VIctory は 14,489 stars、NVIDIA 版は 9,966"
+        }
+      },
+      "is_new": false,
+      "level": "must",
+      "links": [
+        "https://github.com/Marvisak/VIctory",
+        "https://github.com/trustno1-coder/VIctory-NVIDIA"
+      ],
+      "sources": [
+        "GitHub"
+      ],
+      "title": "Leonida 集群继续涨：VIctory 14,489 stars，NVIDIA 版 9,966",
+      "plugins": {
+        "momentum": {
+          "score": 31
+        },
+        "tickers": {
+          "entities": [
+            {
+              "type": "ticker",
+              "name": "NVDA"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "action": "写 tweet / 深入研究：本地跑模型 + 3D 生成是本周最实在的开发者动向。",
+      "body": "HF likes 6,740→6,813，下载 211,843 未动；unsloth GGUF 下载 3,926,671 未动。Reddit r/LocalLLaMA 新帖：Inkling-2-Mini-3D-Coder 微调，3D 场景生成比同类方法省最多 86.8% tokens，390 票/50 评；Betelgeuse v0.8 在 RTX 3060 12GB 上跑 Inkling 2 Mini NVFP4，解码 50.4 tok/s、预填充 1,200+ tok/s。另：同版 Reddit 热帖「79% 的 AI GPU 处于空闲」396 票，讨论算力浪费。",
+      "i18n": {
+        "en": {
+          "action": "Write a tweet / dig deeper: local model runs plus 3D generation are the most concrete developer trend this week.",
+          "body": "HF likes rose from 6,740 to 6,813; downloads flat at 211,843; the unsloth GGUF downloads flat at 3,926,671. New on Reddit r/LocalLLaMA: Inkling-2-Mini-3D-Coder, a fine-tune for 3D scene generation that uses up to 86.8% fewer tokens than comparable approaches (390 upvotes / 50 comments); Betelgeuse v0.8 runs Inkling 2 Mini NVFP4 on an RTX 3060 12GB at 50.4 tok/s decode and 1,200+ tok/s prefill. Also on the same board: \"79% of AI GPUs are idle\" (396 upvotes), a discussion of wasted compute.",
+          "title": "Inkling 2 Mini keeps fermenting: 3D-Coder fine-tune saves up to 86.8% of tokens, NVFP4 hits 50.4 tok/s on an RTX 3060"
+        },
+        "ja": {
+          "action": "ツイートを書く / 深入りする。ローカルでのモデル実行と 3D 生成は今週最も具体的な開発者向けの動きだ。",
+          "body": "HF の likes は 6,740 から 6,813 へ。ダウンロードは 211,843 のまま。unsloth の GGUF ダウンロードも 3,926,671 のまま。Reddit r/LocalLLaMA の新投稿：Inkling-2-Mini-3D-Coder は 3D シーン生成のファインチューンで、同等の手法より最大 86.8% 少ないトークンで済む（390 票 / 50 コメント）。Betelgeuse v0.8 は RTX 3060 12GB で Inkling 2 Mini NVFP4 を動かし、デコード 50.4 tok/s、プリフィル 1,200+ tok/s。同じ板では「AI GPU の 79% が遊んでいる」（396 票）という投稿もあり、計算資源の無駄が議論されている。",
+          "title": "Inkling 2 Mini の広がりが続く：3D-Coder は最大 86.8% のトークン削減、NVFP4 は RTX 3060 で 50.4 tok/s"
+        }
+      },
+      "is_new": false,
+      "level": "must",
+      "links": [
+        "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+        "https://www.reddit.com/comments/1y82vb1"
+      ],
+      "sources": [
+        "Hugging Face",
+        "Reddit"
+      ],
+      "title": "Inkling 2 Mini 继续发酵：3D-Coder 微调省最多 86.8% tokens，NVFP4 在 RTX 3060 上 50.4 tok/s",
+      "plugins": {
+        "momentum": {
+          "score": 36
+        }
+      }
+    },
+    {
+      "action": "仅记录：等 12 月 1 日拍卖与 12 月 3 日出售听证会的结果。",
+      "body": "拍卖定于 12 月 1 日（周一）美国东部时间上午 10 点，出售听证会在 12 月 3 日。42 个州检察长已要求法院否决出售条款；唯一披露的竞标方 Smirks and Pangs Acquisition LLC 出价 1,000 万美元，背后是 Octave Fund I，另要 35 万美元分手费；法院已任命独立消费者隐私监察员，在资产易手前审查涉及用户账户与聊天数据的出售。拍卖标的包括 2,100 多万美国账户的聊天记录，其中 210 多万注册为未成年人。",
+      "i18n": {
+        "en": {
+          "action": "Just record it: wait for the December 1 auction and the December 3 sale hearing.",
+          "body": "The auction is set for Monday, December 1, at 10:00 a.m. Eastern, with the sale hearing on December 3. Forty-two state attorneys general have asked the court to reject the sale terms; the only disclosed bidder, Smirks and Pangs Acquisition LLC, bid $10 million, backed by Octave Fund I, plus a $350,000 break-up fee; the court has appointed an independent Consumer Privacy Ombudsman to review any sale involving user accounts and chat data before assets change hands. The sale covers chat histories from more than 21 million US accounts, over 2.1 million of them registered to minors.",
+          "title": "Character.AI auction lands tomorrow: Dec 1, 10 a.m. ET — 42 AGs object, $10M lead bid, privacy ombudsman appointed"
+        },
+        "ja": {
+          "action": "記録のみ。12 月 1 日のオークションと 12 月 3 日の売却審問の結果を待つ。",
+          "body": "オークションは 12 月 1 日（月）米国東部時間午前 10 時、売却審問は 12 月 3 日に決まった。42 の州の司法長官が売却条件の却下を裁判所に求めている。唯一公表された入札者 Smirks and Pangs Acquisition LLC は 1,000 万ドルで入札し、背後には Octave Fund I があり、35 万ドルの違約金も求めている。裁判所は独立した消費者プライバシー・オンブズマンを任命し、資産が移る前にユーザーアカウントとチャットデータに関わる売却を審査させる。売却対象には 2,100 万を超える米国アカウントのチャット履歴が含まれ、そのうち 210 万以上が未成年者として登録されている。",
+          "title": "Character.AI のオークションは明日：12 月 1 日午前 10 時（米東部時間）——42 州が反対、1,000 万ドルの筆頭入札、プライバシー・オンブズマン任命"
+        }
+      },
+      "is_new": false,
+      "level": "watch",
+      "links": [
+        "https://www.theverge.com/policy/1042620/character-ai-sale-state-ags-block-selling-users-chats",
+        "https://i10x.ai/news/character-ai-auction-december-1-delete-export-chats"
+      ],
+      "sources": [
+        "The Verge",
+        "i10X News"
+      ],
+      "title": "Character.AI 拍卖就在明天：12 月 1 日美东上午 10 点，42 州反对、1,000 万美元牵头出价、已任命隐私监察员",
+      "plugins": {
+        "momentum": {
+          "score": 36
+        }
+      }
+    },
+    {
+      "action": "仅记录。",
+      "body": "GitHub 1,826→2,574 stars，3 天日均约 858。单源。",
+      "i18n": {
+        "en": {
+          "action": "Just record it.",
+          "body": "GitHub: 1,826 to 2,574 stars, about 858 per day over 3 days. Single source.",
+          "title": "f-ck_data_brokers keeps climbing: 2,574 stars in 3 days"
+        },
+        "ja": {
+          "action": "記録のみ。",
+          "body": "GitHub：1,826 から 2,574 stars、3 日間で 1 日あたり約 858。単一ソース。",
+          "title": "f-ck_data_brokers は上昇継続：3 日で 2,574 stars"
+        }
+      },
+      "is_new": false,
+      "level": "echo",
+      "links": [
+        "https://github.com/gary23w/f-ck_data_brokers"
+      ],
+      "sources": [
+        "GitHub"
+      ],
+      "title": "f-ck_data_brokers 继续涨：3 天 2,574 stars",
+      "plugins": {
+        "momentum": {
+          "score": 31
+        }
+      }
+    },
+    {
+      "action": "仅记录：独立开发者定价的好素材。",
+      "body": "HN 816 分/350 评居首，作者算账说明 1 欧元邮箱卖不动：合规、滥用与支持成本吃掉全部 margin。单源。",
+      "i18n": {
+        "en": {
+          "action": "Just record it: good material on indie-developer pricing.",
+          "body": "HN: 816 points / 350 comments, top of the front page. The author shows the math on why a €1 email inbox cannot work: compliance, abuse, and support costs eat the entire margin. Single source.",
+          "title": "\"Why I can't sell you a €1 email inbox\" tops HN at 816 points"
+        },
+        "ja": {
+          "action": "記録のみ。個人開発者の価格設定の好素材。",
+          "body": "HN：816 ポイント / 350 コメントでトップ。著者は 1 ユーロのメールボックスが成り立たない理由を計算で示す。コンプライアンス、悪用、サポートのコストが利益をすべて食い潰す。単一ソース。",
+          "title": "「なぜ 1 ユーロのメールボックスを売れないのか」が HN で 816 ポイントを獲得"
+        }
+      },
+      "is_new": true,
+      "level": "echo",
+      "links": [
+        "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
+        "https://news.ycombinator.com/item?id=50690685"
+      ],
+      "sources": [
+        "Hacker News"
+      ],
+      "title": "「Why I can't sell you a €1 email inbox」登 HN 榜首：816 分",
+      "plugins": {
+        "momentum": {
+          "score": 31
+        }
+      }
+    },
+    {
+      "action": "仅记录：AI agent 真花钱的早期信号。",
+      "body": "The Decoder 11 月 29 日引 Stripe 数据：黑五期间部分购物者让 AI agent 代为消费超过 1 万美元。单源。",
+      "i18n": {
+        "en": {
+          "action": "Just record it: an early signal that AI agents really spend money.",
+          "body": "The Decoder reported on November 29, citing Stripe data: during Black Friday, some shoppers let AI agents spend more than $10,000 on their behalf. Single source.",
+          "title": "Some shoppers let AI agents spend over $10,000 on Black Friday, Stripe data shows"
+        },
+        "ja": {
+          "action": "記録のみ。AI エージェントが実際にお金を使う初期の兆候。",
+          "body": "The Decoder は 11 月 29 日、Stripe のデータを引き、ブラックフライデーに一部の買い物客が AI エージェントに 1 万ドル以上の買い物を任せたと報じた。単一ソース。",
+          "title": "ブラックフライデーに AI エージェントに 1 万ドル以上使わせた買い物客も、Stripe のデータが示す"
+        }
+      },
+      "is_new": true,
+      "level": "echo",
+      "links": [
+        "https://the-decoder.com/some-shoppers-let-ai-agents-spend-more-than-10000-on-black-friday-stripe-data-shows/"
+      ],
+      "sources": [
+        "The Decoder"
+      ],
+      "title": "黑五有人让 AI agent 代花超 1 万美元（Stripe 数据）",
+      "plugins": {
+        "momentum": {
+          "score": 31
+        }
+      }
+    }
+  ]
+}
