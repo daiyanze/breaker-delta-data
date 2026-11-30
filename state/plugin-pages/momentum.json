@@ -22,26 +22,26 @@
           "items": [
             {
               "label": {
-                "zh": "#1 Anthropic IPO",
-                "en": "#1 Anthropic IPO",
-                "ja": "#1 Anthropic IPO"
-              },
-              "format": {
-                "zh": "动量 100 · 浪高 197",
-                "en": "Momentum 100 · heat 197",
-                "ja": "勢い 100 · 浪高 197"
-              }
-            },
-            {
-              "label": {
-                "zh": "#2 Claude「暗中破坏」指控出新证据：独立研究称无破坏，API 拒绝计费条款被翻出",
-                "en": "#2 Claude「暗中破坏」指控出新证据：独立研究称无破坏，API 拒绝计费条款被翻出",
-                "ja": "#2 Claude「暗中破坏」指控出新证据：独立研究称无破坏，API 拒绝计费条款被翻出"
+                "zh": "#1 Claude「暗中破坏」指控出新证据：独立研究称无破坏，API 拒绝计费条款被翻出",
+                "en": "#1 Claude「暗中破坏」指控出新证据：独立研究称无破坏，API 拒绝计费条款被翻出",
+                "ja": "#1 Claude「暗中破坏」指控出新证据：独立研究称无破坏，API 拒绝计费条款被翻出"
               },
               "format": {
                 "zh": "动量 76 · 浪高 164",
                 "en": "Momentum 76 · heat 164",
                 "ja": "勢い 76 · 浪高 164"
+              }
+            },
+            {
+              "label": {
+                "zh": "#2 Anthropic IPO",
+                "en": "#2 Anthropic IPO",
+                "ja": "#2 Anthropic IPO"
+              },
+              "format": {
+                "zh": "动量 68 · 浪高 78",
+                "en": "Momentum 68 · heat 78",
+                "ja": "勢い 68 · 浪高 78"
               }
             },
             {
@@ -58,26 +58,26 @@
             },
             {
               "label": {
-                "zh": "#4 黎曼猜想证明声称：无新决定性进展，降为关注",
-                "en": "#4 黎曼猜想证明声称：无新决定性进展，降为关注",
-                "ja": "#4 黎曼猜想证明声称：无新决定性进展，降为关注"
+                "zh": "#4 黄仁勋 / Nvidia 风波",
+                "en": "#4 黄仁勋 / Nvidia 风波",
+                "ja": "#4 黄仁勋 / Nvidia 风波"
+              },
+              "format": {
+                "zh": "动量 63 · 浪高 151",
+                "en": "Momentum 63 · heat 151",
+                "ja": "勢い 63 · 浪高 151"
+              }
+            },
+            {
+              "label": {
+                "zh": "#5 黎曼猜想证明声称：无新决定性进展，降为关注",
+                "en": "#5 黎曼猜想证明声称：无新决定性进展，降为关注",
+                "ja": "#5 黎曼猜想证明声称：无新决定性进展，降为关注"
               },
               "format": {
                 "zh": "动量 63 · 浪高 134",
                 "en": "Momentum 63 · heat 134",
                 "ja": "勢い 63 · 浪高 134"
-              }
-            },
-            {
-              "label": {
-                "zh": "#5 黄仁勋 / Nvidia 风波",
-                "en": "#5 黄仁勋 / Nvidia 风波",
-                "ja": "#5 黄仁勋 / Nvidia 风波"
-              },
-              "format": {
-                "zh": "动量 60 · 浪高 71",
-                "en": "Momentum 60 · heat 71",
-                "ja": "勢い 60 · 浪高 71"
               }
             },
             {
@@ -214,9 +214,21 @@
             },
             {
               "label": {
-                "zh": "#17 Shirudo：OpenAI 与 Cisco 开源 eBPF 安全运行时，agent 写“盾”挡漏洞",
-                "en": "#17 Shirudo：OpenAI 与 Cisco 开源 eBPF 安全运行时，agent 写“盾”挡漏洞",
-                "ja": "#17 Shirudo：OpenAI 与 Cisco 开源 eBPF 安全运行时，agent 写“盾”挡漏洞"
+                "zh": "#17 AWS Quick 推出 AI 原生 Docs/Sheets/Slides，挑战 Microsoft 365",
+                "en": "#17 AWS Quick 推出 AI 原生 Docs/Sheets/Slides，挑战 Microsoft 365",
+                "ja": "#17 AWS Quick 推出 AI 原生 Docs/Sheets/Slides，挑战 Microsoft 365"
+              },
+              "format": {
+                "zh": "动量 51 · 浪高 209",
+                "en": "Momentum 51 · heat 209",
+                "ja": "勢い 51 · 浪高 209"
+              }
+            },
+            {
+              "label": {
+                "zh": "#18 Shirudo：OpenAI 与 Cisco 开源 eBPF 安全运行时，agent 写“盾”挡漏洞",
+                "en": "#18 Shirudo：OpenAI 与 Cisco 开源 eBPF 安全运行时，agent 写“盾”挡漏洞",
+                "ja": "#18 Shirudo：OpenAI 与 Cisco 开源 eBPF 安全运行时，agent 写“盾”挡漏洞"
               },
               "format": {
                 "zh": "动量 51 · 浪高 187",
@@ -226,9 +238,9 @@
             },
             {
               "label": {
-                "zh": "#18 Claude Ship：登 Product Hunt 当日新品，从关注升为必看",
-                "en": "#18 Claude Ship：登 Product Hunt 当日新品，从关注升为必看",
-                "ja": "#18 Claude Ship：登 Product Hunt 当日新品，从关注升为必看"
+                "zh": "#19 Claude Ship：登 Product Hunt 当日新品，从关注升为必看",
+                "en": "#19 Claude Ship：登 Product Hunt 当日新品，从关注升为必看",
+                "ja": "#19 Claude Ship：登 Product Hunt 当日新品，从关注升为必看"
               },
               "format": {
                 "zh": "动量 51 · 浪高 184",
@@ -238,21 +250,9 @@
             },
             {
               "label": {
-                "zh": "#19 「Factoring in P」传闻再发酵：Aaronson 正式发帖称实验室“几乎肯定”握有密码学重磅炸弹，HN 主帖 1,459 分",
-                "en": "#19 「Factoring in P」传闻再发酵：Aaronson 正式发帖称实验室“几乎肯定”握有密码学重磅炸弹，HN 主帖 1,459 分",
-                "ja": "#19 「Factoring in P」传闻再发酵：Aaronson 正式发帖称实验室“几乎肯定”握有密码学重磅炸弹，HN 主帖 1,459 分"
-              },
-              "format": {
-                "zh": "动量 51 · 浪高 184",
-                "en": "Momentum 51 · heat 184",
-                "ja": "勢い 51 · 浪高 184"
-              }
-            },
-            {
-              "label": {
-                "zh": "#20 AI 数学突破传闻发酵：Knuth 暂停受理报错，卫报/FT/Axios/NPR 接力",
-                "en": "#20 AI 数学突破传闻发酵：Knuth 暂停受理报错，卫报/FT/Axios/NPR 接力",
-                "ja": "#20 AI 数学突破传闻发酵：Knuth 暂停受理报错，卫报/FT/Axios/NPR 接力"
+                "zh": "#20 「Factoring in P」传闻再发酵：Aaronson 正式发帖称实验室“几乎肯定”握有密码学重磅炸弹，HN 主帖 1,459 分",
+                "en": "#20 「Factoring in P」传闻再发酵：Aaronson 正式发帖称实验室“几乎肯定”握有密码学重磅炸弹，HN 主帖 1,459 分",
+                "ja": "#20 「Factoring in P」传闻再发酵：Aaronson 正式发帖称实验室“几乎肯定”握有密码学重磅炸弹，HN 主帖 1,459 分"
               },
               "format": {
                 "zh": "动量 51 · 浪高 184",
@@ -279,26 +279,26 @@
           "items": [
             {
               "label": {
-                "zh": "#1 Anthropic IPO",
-                "en": "#1 Anthropic IPO",
-                "ja": "#1 Anthropic IPO"
-              },
-              "format": {
-                "zh": "动量 100 · 浪高 197",
-                "en": "Momentum 100 · heat 197",
-                "ja": "勢い 100 · 浪高 197"
-              }
-            },
-            {
-              "label": {
-                "zh": "#2 Claude「暗中破坏」指控出新证据：独立研究称无破坏，API 拒绝计费条款被翻出",
-                "en": "#2 Claude「暗中破坏」指控出新证据：独立研究称无破坏，API 拒绝计费条款被翻出",
-                "ja": "#2 Claude「暗中破坏」指控出新证据：独立研究称无破坏，API 拒绝计费条款被翻出"
+                "zh": "#1 Claude「暗中破坏」指控出新证据：独立研究称无破坏，API 拒绝计费条款被翻出",
+                "en": "#1 Claude「暗中破坏」指控出新证据：独立研究称无破坏，API 拒绝计费条款被翻出",
+                "ja": "#1 Claude「暗中破坏」指控出新证据：独立研究称无破坏，API 拒绝计费条款被翻出"
               },
               "format": {
                 "zh": "动量 76 · 浪高 164",
                 "en": "Momentum 76 · heat 164",
                 "ja": "勢い 76 · 浪高 164"
+              }
+            },
+            {
+              "label": {
+                "zh": "#2 Anthropic IPO",
+                "en": "#2 Anthropic IPO",
+                "ja": "#2 Anthropic IPO"
+              },
+              "format": {
+                "zh": "动量 68 · 浪高 78",
+                "en": "Momentum 68 · heat 78",
+                "ja": "勢い 68 · 浪高 78"
               }
             },
             {
@@ -315,26 +315,26 @@
             },
             {
               "label": {
-                "zh": "#4 黎曼猜想证明声称：无新决定性进展，降为关注",
-                "en": "#4 黎曼猜想证明声称：无新决定性进展，降为关注",
-                "ja": "#4 黎曼猜想证明声称：无新决定性进展，降为关注"
+                "zh": "#4 黄仁勋 / Nvidia 风波",
+                "en": "#4 黄仁勋 / Nvidia 风波",
+                "ja": "#4 黄仁勋 / Nvidia 风波"
+              },
+              "format": {
+                "zh": "动量 63 · 浪高 151",
+                "en": "Momentum 63 · heat 151",
+                "ja": "勢い 63 · 浪高 151"
+              }
+            },
+            {
+              "label": {
+                "zh": "#5 黎曼猜想证明声称：无新决定性进展，降为关注",
+                "en": "#5 黎曼猜想证明声称：无新决定性进展，降为关注",
+                "ja": "#5 黎曼猜想证明声称：无新决定性进展，降为关注"
               },
               "format": {
                 "zh": "动量 63 · 浪高 134",
                 "en": "Momentum 63 · heat 134",
                 "ja": "勢い 63 · 浪高 134"
-              }
-            },
-            {
-              "label": {
-                "zh": "#5 黄仁勋 / Nvidia 风波",
-                "en": "#5 黄仁勋 / Nvidia 风波",
-                "ja": "#5 黄仁勋 / Nvidia 风波"
-              },
-              "format": {
-                "zh": "动量 60 · 浪高 71",
-                "en": "Momentum 60 · heat 71",
-                "ja": "勢い 60 · 浪高 71"
               }
             },
             {
@@ -471,9 +471,21 @@
             },
             {
               "label": {
-                "zh": "#17 Shirudo：OpenAI 与 Cisco 开源 eBPF 安全运行时，agent 写“盾”挡漏洞",
-                "en": "#17 Shirudo：OpenAI 与 Cisco 开源 eBPF 安全运行时，agent 写“盾”挡漏洞",
-                "ja": "#17 Shirudo：OpenAI 与 Cisco 开源 eBPF 安全运行时，agent 写“盾”挡漏洞"
+                "zh": "#17 AWS Quick 推出 AI 原生 Docs/Sheets/Slides，挑战 Microsoft 365",
+                "en": "#17 AWS Quick 推出 AI 原生 Docs/Sheets/Slides，挑战 Microsoft 365",
+                "ja": "#17 AWS Quick 推出 AI 原生 Docs/Sheets/Slides，挑战 Microsoft 365"
+              },
+              "format": {
+                "zh": "动量 51 · 浪高 209",
+                "en": "Momentum 51 · heat 209",
+                "ja": "勢い 51 · 浪高 209"
+              }
+            },
+            {
+              "label": {
+                "zh": "#18 Shirudo：OpenAI 与 Cisco 开源 eBPF 安全运行时，agent 写“盾”挡漏洞",
+                "en": "#18 Shirudo：OpenAI 与 Cisco 开源 eBPF 安全运行时，agent 写“盾”挡漏洞",
+                "ja": "#18 Shirudo：OpenAI 与 Cisco 开源 eBPF 安全运行时，agent 写“盾”挡漏洞"
               },
               "format": {
                 "zh": "动量 51 · 浪高 187",
@@ -483,9 +495,9 @@
             },
             {
               "label": {
-                "zh": "#18 Claude Ship：登 Product Hunt 当日新品，从关注升为必看",
-                "en": "#18 Claude Ship：登 Product Hunt 当日新品，从关注升为必看",
-                "ja": "#18 Claude Ship：登 Product Hunt 当日新品，从关注升为必看"
+                "zh": "#19 Claude Ship：登 Product Hunt 当日新品，从关注升为必看",
+                "en": "#19 Claude Ship：登 Product Hunt 当日新品，从关注升为必看",
+                "ja": "#19 Claude Ship：登 Product Hunt 当日新品，从关注升为必看"
               },
               "format": {
                 "zh": "动量 51 · 浪高 184",
@@ -495,21 +507,9 @@
             },
             {
               "label": {
-                "zh": "#19 「Factoring in P」传闻再发酵：Aaronson 正式发帖称实验室“几乎肯定”握有密码学重磅炸弹，HN 主帖 1,459 分",
-                "en": "#19 「Factoring in P」传闻再发酵：Aaronson 正式发帖称实验室“几乎肯定”握有密码学重磅炸弹，HN 主帖 1,459 分",
-                "ja": "#19 「Factoring in P」传闻再发酵：Aaronson 正式发帖称实验室“几乎肯定”握有密码学重磅炸弹，HN 主帖 1,459 分"
-              },
-              "format": {
-                "zh": "动量 51 · 浪高 184",
-                "en": "Momentum 51 · heat 184",
-                "ja": "勢い 51 · 浪高 184"
-              }
-            },
-            {
-              "label": {
-                "zh": "#20 AI 数学突破传闻发酵：Knuth 暂停受理报错，卫报/FT/Axios/NPR 接力",
-                "en": "#20 AI 数学突破传闻发酵：Knuth 暂停受理报错，卫报/FT/Axios/NPR 接力",
-                "ja": "#20 AI 数学突破传闻发酵：Knuth 暂停受理报错，卫报/FT/Axios/NPR 接力"
+                "zh": "#20 「Factoring in P」传闻再发酵：Aaronson 正式发帖称实验室“几乎肯定”握有密码学重磅炸弹，HN 主帖 1,459 分",
+                "en": "#20 「Factoring in P」传闻再发酵：Aaronson 正式发帖称实验室“几乎肯定”握有密码学重磅炸弹，HN 主帖 1,459 分",
+                "ja": "#20 「Factoring in P」传闻再发酵：Aaronson 正式发帖称实验室“几乎肯定”握有密码学重磅炸弹，HN 主帖 1,459 分"
               },
               "format": {
                 "zh": "动量 51 · 浪高 184",
@@ -536,26 +536,26 @@
           "items": [
             {
               "label": {
-                "zh": "#1 Anthropic IPO",
-                "en": "#1 Anthropic IPO",
-                "ja": "#1 Anthropic IPO"
-              },
-              "format": {
-                "zh": "动量 100 · 浪高 197",
-                "en": "Momentum 100 · heat 197",
-                "ja": "勢い 100 · 浪高 197"
-              }
-            },
-            {
-              "label": {
-                "zh": "#2 Claude「暗中破坏」指控出新证据：独立研究称无破坏，API 拒绝计费条款被翻出",
-                "en": "#2 Claude「暗中破坏」指控出新证据：独立研究称无破坏，API 拒绝计费条款被翻出",
-                "ja": "#2 Claude「暗中破坏」指控出新证据：独立研究称无破坏，API 拒绝计费条款被翻出"
+                "zh": "#1 Claude「暗中破坏」指控出新证据：独立研究称无破坏，API 拒绝计费条款被翻出",
+                "en": "#1 Claude「暗中破坏」指控出新证据：独立研究称无破坏，API 拒绝计费条款被翻出",
+                "ja": "#1 Claude「暗中破坏」指控出新证据：独立研究称无破坏，API 拒绝计费条款被翻出"
               },
               "format": {
                 "zh": "动量 76 · 浪高 164",
                 "en": "Momentum 76 · heat 164",
                 "ja": "勢い 76 · 浪高 164"
+              }
+            },
+            {
+              "label": {
+                "zh": "#2 Anthropic IPO",
+                "en": "#2 Anthropic IPO",
+                "ja": "#2 Anthropic IPO"
+              },
+              "format": {
+                "zh": "动量 68 · 浪高 78",
+                "en": "Momentum 68 · heat 78",
+                "ja": "勢い 68 · 浪高 78"
               }
             },
             {
@@ -572,26 +572,26 @@
             },
             {
               "label": {
-                "zh": "#4 黎曼猜想证明声称：无新决定性进展，降为关注",
-                "en": "#4 黎曼猜想证明声称：无新决定性进展，降为关注",
-                "ja": "#4 黎曼猜想证明声称：无新决定性进展，降为关注"
+                "zh": "#4 黄仁勋 / Nvidia 风波",
+                "en": "#4 黄仁勋 / Nvidia 风波",
+                "ja": "#4 黄仁勋 / Nvidia 风波"
+              },
+              "format": {
+                "zh": "动量 63 · 浪高 151",
+                "en": "Momentum 63 · heat 151",
+                "ja": "勢い 63 · 浪高 151"
+              }
+            },
+            {
+              "label": {
+                "zh": "#5 黎曼猜想证明声称：无新决定性进展，降为关注",
+                "en": "#5 黎曼猜想证明声称：无新决定性进展，降为关注",
+                "ja": "#5 黎曼猜想证明声称：无新决定性进展，降为关注"
               },
               "format": {
                 "zh": "动量 63 · 浪高 134",
                 "en": "Momentum 63 · heat 134",
                 "ja": "勢い 63 · 浪高 134"
-              }
-            },
-            {
-              "label": {
-                "zh": "#5 黄仁勋 / Nvidia 风波",
-                "en": "#5 黄仁勋 / Nvidia 风波",
-                "ja": "#5 黄仁勋 / Nvidia 风波"
-              },
-              "format": {
-                "zh": "动量 60 · 浪高 71",
-                "en": "Momentum 60 · heat 71",
-                "ja": "勢い 60 · 浪高 71"
               }
             },
             {
@@ -728,9 +728,21 @@
             },
             {
               "label": {
-                "zh": "#17 Shirudo：OpenAI 与 Cisco 开源 eBPF 安全运行时，agent 写“盾”挡漏洞",
-                "en": "#17 Shirudo：OpenAI 与 Cisco 开源 eBPF 安全运行时，agent 写“盾”挡漏洞",
-                "ja": "#17 Shirudo：OpenAI 与 Cisco 开源 eBPF 安全运行时，agent 写“盾”挡漏洞"
+                "zh": "#17 AWS Quick 推出 AI 原生 Docs/Sheets/Slides，挑战 Microsoft 365",
+                "en": "#17 AWS Quick 推出 AI 原生 Docs/Sheets/Slides，挑战 Microsoft 365",
+                "ja": "#17 AWS Quick 推出 AI 原生 Docs/Sheets/Slides，挑战 Microsoft 365"
+              },
+              "format": {
+                "zh": "动量 51 · 浪高 209",
+                "en": "Momentum 51 · heat 209",
+                "ja": "勢い 51 · 浪高 209"
+              }
+            },
+            {
+              "label": {
+                "zh": "#18 Shirudo：OpenAI 与 Cisco 开源 eBPF 安全运行时，agent 写“盾”挡漏洞",
+                "en": "#18 Shirudo：OpenAI 与 Cisco 开源 eBPF 安全运行时，agent 写“盾”挡漏洞",
+                "ja": "#18 Shirudo：OpenAI 与 Cisco 开源 eBPF 安全运行时，agent 写“盾”挡漏洞"
               },
               "format": {
                 "zh": "动量 51 · 浪高 187",
@@ -740,9 +752,9 @@
             },
             {
               "label": {
-                "zh": "#18 Claude Ship：登 Product Hunt 当日新品，从关注升为必看",
-                "en": "#18 Claude Ship：登 Product Hunt 当日新品，从关注升为必看",
-                "ja": "#18 Claude Ship：登 Product Hunt 当日新品，从关注升为必看"
+                "zh": "#19 Claude Ship：登 Product Hunt 当日新品，从关注升为必看",
+                "en": "#19 Claude Ship：登 Product Hunt 当日新品，从关注升为必看",
+                "ja": "#19 Claude Ship：登 Product Hunt 当日新品，从关注升为必看"
               },
               "format": {
                 "zh": "动量 51 · 浪高 184",
@@ -752,21 +764,9 @@
             },
             {
               "label": {
-                "zh": "#19 「Factoring in P」传闻再发酵：Aaronson 正式发帖称实验室“几乎肯定”握有密码学重磅炸弹，HN 主帖 1,459 分",
-                "en": "#19 「Factoring in P」传闻再发酵：Aaronson 正式发帖称实验室“几乎肯定”握有密码学重磅炸弹，HN 主帖 1,459 分",
-                "ja": "#19 「Factoring in P」传闻再发酵：Aaronson 正式发帖称实验室“几乎肯定”握有密码学重磅炸弹，HN 主帖 1,459 分"
-              },
-              "format": {
-                "zh": "动量 51 · 浪高 184",
-                "en": "Momentum 51 · heat 184",
-                "ja": "勢い 51 · 浪高 184"
-              }
-            },
-            {
-              "label": {
-                "zh": "#20 AI 数学突破传闻发酵：Knuth 暂停受理报错，卫报/FT/Axios/NPR 接力",
-                "en": "#20 AI 数学突破传闻发酵：Knuth 暂停受理报错，卫报/FT/Axios/NPR 接力",
-                "ja": "#20 AI 数学突破传闻发酵：Knuth 暂停受理报错，卫报/FT/Axios/NPR 接力"
+                "zh": "#20 「Factoring in P」传闻再发酵：Aaronson 正式发帖称实验室“几乎肯定”握有密码学重磅炸弹，HN 主帖 1,459 分",
+                "en": "#20 「Factoring in P」传闻再发酵：Aaronson 正式发帖称实验室“几乎肯定”握有密码学重磅炸弹，HN 主帖 1,459 分",
+                "ja": "#20 「Factoring in P」传闻再发酵：Aaronson 正式发帖称实验室“几乎肯定”握有密码学重磅炸弹，HN 主帖 1,459 分"
               },
               "format": {
                 "zh": "动量 51 · 浪高 184",

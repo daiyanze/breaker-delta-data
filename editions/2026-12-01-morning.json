@@ -1,0 +1,317 @@
+{
+  "date": "2026-12-01",
+  "items": [
+    {
+      "action": "写 tweet / 深入研究：盯住本周公告到底公布什么算法、是否真有漏洞；传闻仍未证实，不要当作既定事实写。",
+      "body": "Amodei 11 月 30 日发文《We Must Pace the Frontier, Part 2》：下一代模型预训练至少推迟 6 周至 2027 年 1 月；每个新前沿模型训练完成后 14 天内不得用于改进下一代模型；100+ 员工转入安全团队；公司称推迟是主动提高安全标准，并非因安全事故。路透同日独家：三位知情人士称 Anthropic 计划就后量子加密安全发布公告，此前数日传闻称其发现了某种加密算法的重大漏洞；Anthropic 与 NIST 均未回应。NPR：研究人员发现了攻破先进加密的理论方法，专家称暂无现实危险、可能最终无法实用。MIT Technology Review 同日发加密威胁解读。HN 泄露帖 307 分/428 评。本条合并 11 月 27 日 Axios“内部未发布模型可能无法安全发布”消息（现已官方确认）与 11 月 30 日晚报密码学传闻分支。",
+      "i18n": {
+        "en": {
+          "action": "Write a tweet / dig deeper: watch what the announcement actually says this week — which algorithm, whether anything is really broken. The rumor is still unconfirmed; do not present it as fact.",
+          "body": "In a November 30 post, 'We Must Pace the Frontier, Part 2,' Amodei said pre-training of the next model is delayed at least six weeks to January 2027; for 14 days after training each new frontier model, it may not be used to improve the next generation; and 100+ staff are moving to safety work. The company says the delay is proactive, not caused by a safety incident. Reuters reported exclusively the same day, citing three sources, that Anthropic plans an announcement on post-quantum encryption security, after days of rumors that it found a major flaw in an encryption algorithm; Anthropic and NIST did not respond. NPR reports researchers found a theoretical technique for breaking advanced encryption, which experts say poses no immediate danger and may prove impractical. MIT Technology Review published an encryption-threat explainer the same day. The HN leak thread has 307 points / 428 comments. This item folds in the November 27 Axios report that an unreleased internal model may be unsafe to ship (now officially confirmed) and the cryptanalysis rumor branch from the November 30 evening edition.",
+          "title": "Anthropic pauses frontier releases as Amodei calls for a speed limit; Reuters: post-quantum encryption announcement coming"
+        },
+        "ja": {
+          "action": "ツイートを書く / 深掘りする。今週の発表が実際に何を明らかにするのか——どのアルゴリズムか、本当に何かが破られたのか——を注視する。噂は未確認であり、既成事実として書いてはいけない。",
+          "body": "Amodei は 11 月 30 日の投稿『We Must Pace the Frontier, Part 2』で、次世代モデルの事前学習を少なくとも 6 週間延期して 2027 年 1 月にすること、新しいフロンティアモデルの学習完了後 14 日間は次世代モデルの改善に使わないこと、100 名以上のスタッフを安全対策に移すことを明らかにした。延期は安全事故によるものではなく自主的な安全基準の引き上げだという。同日ロイターは独自報道で、3 人の関係者の話として Anthropic がポスト量子暗号の安全性に関する発表を計画していると伝えた。数日前から何らかの暗号アルゴリズムの重大な欠陥を発見したとの噂が流れており、Anthropic と NIST はいずれもコメントしていない。NPR によれば、研究者は高度な暗号を破る理論的手法を発見したが、専門家は当面の危険はなく、実用化は難しい可能性があるという。MIT Technology Review も同日、暗号への脅威に関する解説を出した。HN のリーク投稿は 307 ポイント / 428 コメント。本項目は 11 月 27 日の Axios 報道「未公開の内部モデルは安全に公開できない可能性」（今回公式に確認された）と、11 月 30 日夕刊の暗号解読の噂の分岐を統合したもの。",
+          "title": "Anthropic がフロンティアモデルの公開を一時停止、Amodei は AI に速度制限を要請。ロイター：ポスト量子暗号の発表が近い"
+        }
+      },
+      "is_new": true,
+      "level": "must",
+      "links": [
+        "https://www.reuters.com/technology/anthropic-plans-announcement-around-security-post-quantum-encryption-sources-say-2026-11-30/",
+        "https://www.reuters.com/business/anthropic-adopt-waiting-period-before-using-frontier-ai-improve-future-ai-models-2026-11-30/",
+        "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+        "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
+        "https://the-decoder.com/anthropic-reportedly-used-claude-to-find-a-potential-flaw-in-encryption-meant-to-withstand-future-quantum-computers/",
+        "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/",
+        "https://darioamodei.com/post/we-must-pace-the-frontier-part-2"
+      ],
+      "sources": [
+        "Reuters",
+        "Anthropic 官方博客",
+        "TechCrunch",
+        "Ars Technica",
+        "The Decoder",
+        "MIT Technology Review",
+        "NPR",
+        "Hacker News"
+      ],
+      "title": "Anthropic 暂停前沿模型发布、Amodei 呼吁给 AI 限速；路透：后量子加密公告将至",
+      "plugins": {
+        "momentum": {
+          "score": 68
+        }
+      }
+    },
+    {
+      "action": "写 tweet：Dai 用的编码工具改名了，12 月 7 日记得改 @Build；可试新 Agents Window beta。",
+      "body": "SpaceX 11 月 30 日官宣：8 月以 $600 亿完成收购 Cursor 后，现把 Cursor 与自家 AI 编码产品统一为 Grok Build 品牌；Cursor 桌面应用即 Grok Build 桌面应用，保留 Cursor 标志；原 Grok Build 终端版（TUI）成为配套终端产品，改用 Cursor 的 agent 框架并支持 Anthropic、Google 等第三方模型；新 Agents Window 公开 beta，公司称从头重写、快 3–10 倍；12 月 7 日起 Slack、GitHub、Linear、Jira 里 @Cursor 改 @Build。grok.com 官方公告；9to5Mac、The Decoder 跟进；X 官方帖 1 小时内 4,400 likes。另：公司称 2027 年将上线 10 GW+ 算力并发射首颗 Starmind 卫星。",
+      "i18n": {
+        "en": {
+          "action": "Write a tweet: the coding tool Dai uses has a new name — switch to @Build on December 7; try the new Agents Window beta.",
+          "body": "SpaceX announced on November 30 that, after closing its $60 billion acquisition of Cursor in August, it is unifying Cursor with its own AI coding products under the Grok Build brand. The Cursor desktop app becomes the Grok Build desktop app, keeping the Cursor logo; the existing Grok Build terminal app (TUI) becomes its companion terminal product, now running on Cursor's agent harness with third-party models from Anthropic, Google and others. The new Agents Window is in open beta; the company says it was rewritten from scratch and is 3–10x faster. From December 7, @Cursor becomes @Build in Slack, GitHub, Linear and Jira. Announced on grok.com; 9to5Mac and The Decoder followed up; the X announcement drew 4,400 likes within an hour. The company also says it will bring more than 10 GW of compute online in 2027 and launch its first Starmind satellite.",
+          "title": "Cursor becomes Grok Build: unified brand after the $60B August acquisition; @Cursor becomes @Build on December 7"
+        },
+        "ja": {
+          "action": "ツイートを書く。Dai が使っているコーディングツールが改名した。12 月 7 日に @Build へ切り替えること。新しい Agents Window のベータも試せる。",
+          "body": "SpaceX は 11 月 30 日、8 月に 600 億ドルで Cursor の買収を完了した後、Cursor と自社の AI コーディング製品を Grok Build ブランドに統一すると発表した。Cursor デスクトップアプリは Grok Build デスクトップアプリとなり、Cursor のロゴは残る。既存の Grok Build ターミナル版（TUI）は companion となり、Cursor のエージェント基盤を採用して Anthropic や Google などのサードパーティ製モデルに対応する。新しい Agents Window はオープンベータで、同社によれば一から書き直され 3～10 倍高速だという。12 月 7 日から Slack、GitHub、Linear、Jira では @Cursor が @Build になる。grok.com の公式発表。9to5Mac と The Decoder が続報。X の公式投稿は 1 時間で 4,400 likes を集めた。さらに同社は 2027 年に 10 GW 以上の計算能力をオンラインにし、初の Starmind 衛星を打ち上げるとしている。",
+          "title": "Cursor が Grok Build に改名：8 月の 600 億ドル買収後にブランド統一、12 月 7 日から @Cursor は @Build に"
+        }
+      },
+      "is_new": true,
+      "level": "must",
+      "links": [
+        "https://grok.com/news/cursor-is-now-grok-build",
+        "https://9to5mac.com/2026/11/30/spacex-gives-cursor-a-new-name-and-faster-interface/",
+        "https://the-decoder.com/spacexsi-absorbs-cursor-into-grok-build-retiring-the-brand-it-bought-for-60-billion-in-august/"
+      ],
+      "sources": [
+        "Grok 官方",
+        "The Decoder",
+        "9to5Mac",
+        "X"
+      ],
+      "title": "Cursor 改名 Grok Build：8 月 $600 亿收购后统一品牌，12 月 7 日起 @Cursor 改 @Build",
+      "plugins": {
+        "momentum": {
+          "score": 46
+        },
+        "tickers": {
+          "entities": [
+            {
+              "type": "ticker",
+              "name": "GOOGL"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "action": "写 tweet / 立项观察：agent 原生办公套件赛道再添巨头，可等 12 月预览上手。",
+      "body": "AWS 在 re:Invent 前夜（11 月 30 日）发布 Quick Docs、Quick Sheets、Quick Slides：AI agent 与人同在一个实时文件里协作，agent 可领任务、提修改建议；与 Word、Excel、PowerPoint 格式可互相导入导出。Quick Docs 12 月进预览，Sheets 与 Slides 2027 年 1 月预览；包含在 AWS Quick 订阅内，$20/用户/月起；相关技术已有 15 万+ 亚马逊员工每月在用。GeekWire、TechCrunch、CNBC、Ars Technica、Digital Trends 齐发。背景：9 月 OpenAI 在 ChatGPT 推 Space 与 Pages，Anthropic 给 Claude 加 Docs 与 Slides，微软 Ignite 把 Office 塞进 Copilot；亚马逊此前 WorkDocs 曾失败关停。",
+      "i18n": {
+        "en": {
+          "action": "Write a tweet / watch as a project idea: another giant joins the agent-native office suite race — try the December preview.",
+          "body": "On the eve of re:Invent (November 30), AWS launched Quick Docs, Quick Sheets and Quick Slides: AI agents collaborate with people inside the same live file, taking assignments and suggesting edits, with import and export to Word, Excel and PowerPoint formats. Quick Docs enters preview in December; Sheets and Slides follow in January 2027. Included in an AWS Quick subscription starting at $20 per user per month; the underlying technology is already used by more than 150,000 Amazon employees each month. Covered by GeekWire, TechCrunch, CNBC, Ars Technica and Digital Trends. Context: OpenAI launched Space and Pages in ChatGPT in September, Anthropic added Docs and Slides to Claude, and Microsoft put Office inside Copilot at Ignite; Amazon's earlier WorkDocs failed and was shut down.",
+          "title": "AWS Quick launches AI-native Docs, Sheets and Slides to challenge Microsoft 365"
+        },
+        "ja": {
+          "action": "ツイートを書く / プロジェクト候補として観察する。エージェントネイティブなオフィススイートの競争にまた巨人が参入した。12 月のプレビューで試せる。",
+          "body": "AWS は re:Invent 前夜（11 月 30 日）に Quick Docs、Quick Sheets、Quick Slides を発表した。AI エージェントと人が同じライブファイルの中で協働し、エージェントはタスクを受け取り、編集を提案する。Word、Excel、PowerPoint 形式との相互インポート・エクスポートに対応する。Quick Docs は 12 月にプレビュー、Sheets と Slides は 2027 年 1 月にプレビュー。AWS Quick サブスクリプションに含まれ、月額 20 ドル/ユーザーから。関連技術はすでに 15 万人以上の Amazon 社員が毎月利用している。GeekWire、TechCrunch、CNBC、Ars Technica、Digital Trends が一斉に報じた。背景：9 月に OpenAI が ChatGPT に Space と Pages を、Anthropic が Claude に Docs と Slides を追加し、Microsoft は Ignite で Office を Copilot に組み込んだ。Amazon の以前の WorkDocs は失敗して終了している。",
+          "title": "AWS Quick が AI ネイティブな Docs / Sheets / Slides を発表、Microsoft 365 に挑戦"
+        }
+      },
+      "is_new": true,
+      "level": "must",
+      "links": [
+        "https://www.geekwire.com/2026/amazon-takes-on-microsoft-365-and-google-docs-with-its-own-ai-native-docs-spreadsheets-and-slides/",
+        "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
+        "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/"
+      ],
+      "sources": [
+        "GeekWire",
+        "TechCrunch",
+        "CNBC",
+        "Ars Technica",
+        "Digital Trends"
+      ],
+      "title": "AWS Quick 推出 AI 原生 Docs/Sheets/Slides，挑战 Microsoft 365",
+      "plugins": {
+        "momentum": {
+          "score": 51
+        },
+        "tickers": {
+          "entities": [
+            {
+              "type": "ticker",
+              "name": "MSFT"
+            },
+            {
+              "type": "ticker",
+              "name": "AMZN"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "action": "仅记录：结合暂停发布消息看市场反应。",
+      "body": "周一收盘 $106.45，较周五 $91.88 涨 15.9%（开盘 $96.62，盘中最高 $109），市值约 $1.23 万亿；自上周三盘中低点 $73.85 反弹约 44%，高于首日收盘 $97.17，仍低于首日盘中高点 $115.10。The Times 称延后发布消息后股价上涨；另有 MSCI 纳入 12 月 1 日生效的消息。数据：Finnhub。",
+      "i18n": {
+        "en": {
+          "action": "Just record it: watch how the market reads the paused-release news.",
+          "body": "Monday's close was $106.45, up 15.9% from Friday's $91.88 (open $96.62, intraday high $109), for a market cap of about $1.23 trillion; up about 44% from last Wednesday's intraday low of $73.85, above the debut-day close of $97.17 but still below the debut intraday high of $115.10. The Times says the shares rose after the delayed-release news; MSCI index inclusion also takes effect December 1. Data: Finnhub.",
+          "title": "Anthropic IPO closes Monday at $106.45, up 15.9%, back above $100"
+        },
+        "ja": {
+          "action": "記録のみ。公開延期のニュースに対する市場の反応として見る。",
+          "body": "月曜の終値は 106.45 ドルで、金曜の 91.88 ドルから 15.9% 上昇した（始値 96.62 ドル、日中高値 109 ドル）。時価総額は約 1.23 兆ドル。先週水曜の日中安値 73.85 ドルからは約 44% の反発で、初日の終値 97.17 ドルを上回ったが、初日の日中高値 115.10 ドルには届いていない。The Times は公開延期のニュースを受けて株価が上昇したと報じた。MSCI への組み入れも 12 月 1 日に発効する。データ：Finnhub。",
+          "title": "Anthropic の IPO、月曜は 106.45 ドルで引け、15.9% 上昇し 100 ドル台を回復"
+        }
+      },
+      "is_new": false,
+      "level": "watch",
+      "links": [
+        "https://finnhub.io/?q=%22ANT%22"
+      ],
+      "sources": [
+        "Finnhub",
+        "The Times"
+      ],
+      "title": "Anthropic IPO 周一收 $106.45，涨 15.9%，重回 $100 上方",
+      "plugins": {
+        "momentum": {
+          "score": 68
+        }
+      }
+    },
+    {
+      "action": "仅记录：等独立复测再判断，别只看 27% 这个数字。",
+      "body": "QuixiAI 11 月 29 日发布 nvdriver v0.1.0：用 Rust 写的 no_std Linux 内核模块，号称清洁室重写 Nvidia 闭源内核驱动，可直接跑现有 CUDA、PyTorch 与 llama.cpp 栈；HN 678 分/365 评登榜首。自报 8 块 Tesla V100 上内存带宽 1,041.72 GB/s，比官方 580.178.04 驱动高约 27%——但默认把 HBM2 频率从 877.5 MHz 拉到 1,107 MHz（V100S 出厂频率），涨幅主要来自超频而非驱动本身；目前仅 Volta（V100）实测，Maxwell 至 Rubin 为目标。Phoronix 首报，Hardware Busters、Frandroid 跟进。",
+      "i18n": {
+        "en": {
+          "action": "Just record it: wait for independent re-testing before judging — don't take the 27% at face value.",
+          "body": "QuixiAI released nvdriver v0.1.0 on November 29: a no_std Rust Linux kernel module billed as a clean-room rewrite of Nvidia's closed kernel driver, running existing CUDA, PyTorch and llama.cpp stacks unchanged; HN 678 points / 365 comments, top of the front page. Its own numbers claim 1,041.72 GB/s of memory bandwidth on eight Tesla V100 cards, about 27% above the stock 580.178.04 driver — but by default it raises the HBM2 clock from 877.5 MHz to 1,107 MHz (the V100S factory frequency), so the gain comes mostly from overclocking, not the driver itself. Only Volta (V100) has been tested on real hardware so far; Maxwell through Rubin is the target. First reported by Phoronix, followed by Hardware Busters and Frandroid.",
+          "title": "Nvdriver: AI-rewritten Rust Nvidia Linux kernel driver tops Hacker News"
+        },
+        "ja": {
+          "action": "記録のみ。27% という数字だけを見ず、独立した再検証を待って判断する。",
+          "body": "QuixiAI は 11 月 29 日、nvdriver v0.1.0 を公開した。no_std の Rust 製 Linux カーネルモジュールで、Nvidia のクローズドなカーネルドライバをクリーンルームで書き直したものとされ、既存の CUDA、PyTorch、llama.cpp スタックをそのまま動かす。HN は 678 ポイント / 365 コメントでトップ。開発者によれば 8 枚の Tesla V100 でメモリ帯域 1,041.72 GB/s を記録し、純正の 580.178.04 ドライバより約 27% 高いという。ただしデフォルトで HBM2 クロックを 877.5 MHz から 1,107 MHz（V100S の工場出荷時周波数）に引き上げており、向上の大部分はオーバークロックによるものでドライバ自体によるものではない。実機で検証済みなのは Volta（V100）のみで、Maxwell から Rubin までが目標。Phoronix が最初に報じ、Hardware Busters と Frandroid が続いた。",
+          "title": "Nvdriver：AI が書き直した Rust 製 Nvidia Linux カーネルドライバが HN 首位に"
+        }
+      },
+      "is_new": true,
+      "level": "watch",
+      "links": [
+        "https://github.com/QuixiAI/nvdriver",
+        "https://hwbusters.com/news/nvdriver-is-an-ai-built-rust-driver-for-nvidia-gpus-and-its-benchmark-wins-lean-on-a-memory-overclock/"
+      ],
+      "sources": [
+        "Hacker News",
+        "GitHub",
+        "Phoronix",
+        "Hardware Busters"
+      ],
+      "title": "Nvdriver：AI 重写的 Rust 版 Nvidia Linux 内核驱动登 HN 榜首",
+      "plugins": {
+        "momentum": {
+          "score": 63
+        },
+        "tickers": {
+          "entities": [
+            {
+              "type": "ticker",
+              "name": "NVDA"
+            },
+            {
+              "type": "ticker",
+              "name": "TSLA"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "action": "深入研究：本地小模型 + 3D 生成是本周最实在的开发者动向。",
+      "body": "HF likes 6,813→6,922，下载 211,843→241,735（约 12 小时 +29,892）；unsloth GGUF 下载 3,926,671→4,246,128。Reddit r/LocalLLaMA：Inkling-2-Mini-Unbound v3 微调称把卡死思考循环从约 86% 降到 0，调试任务 73.3%→100%，中位回答 161.7 秒→52.5 秒，基准持平（评论称仍有边界情况会卡住）。",
+      "i18n": {
+        "en": {
+          "action": "Dig deeper: local small models plus 3D generation are the most concrete developer trend this week.",
+          "body": "HF likes rose from 6,813 to 6,922; downloads from 211,843 to 241,735 (about +29,892 in 12 hours); the unsloth GGUF downloads from 3,926,671 to 4,246,128. On Reddit r/LocalLLaMA, the Inkling-2-Mini-Unbound v3 fine-tune claims to cut stuck-thinking loops from about 86% to zero, with debugging tasks improving from 73.3% to 100% and median answer time from 161.7s to 52.5s, benchmarks unchanged (commenters say edge cases still loop).",
+          "title": "Inkling 2 Mini keeps climbing: unsloth GGUF downloads pass 4.24M"
+        },
+        "ja": {
+          "action": "深掘りする。ローカル小モデルと 3D 生成は今週最も具体的な開発者動向だ。",
+          "body": "HF の likes は 6,813 から 6,922 に、ダウンロードは 211,843 から 241,735 に増加した（約 12 時間で +29,892）。unsloth GGUF のダウンロードは 3,926,671 から 4,246,128 に増えた。Reddit r/LocalLLaMA では Inkling-2-Mini-Unbound v3 の微調整が、思考ループに陥る割合を約 86% から 0 に減らし、デバッグタスクを 73.3% から 100% に、中央値の回答時間を 161.7 秒から 52.5 秒に改善し、ベンチマークは変わらないと主張している（コメントでは境界条件ではまだループするという指摘もある）。",
+          "title": "Inkling 2 Mini は上昇継続：unsloth GGUF のダウンロードが 424 万を突破"
+        }
+      },
+      "is_new": false,
+      "level": "watch",
+      "links": [
+        "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+        "https://www.bitdoze.com/news/2026-11-30/"
+      ],
+      "sources": [
+        "Hugging Face",
+        "Reddit r/LocalLLaMA"
+      ],
+      "title": "Inkling 2 Mini 续涨：unsloth GGUF 下载破 424 万",
+      "plugins": {
+        "momentum": {
+          "score": 36
+        }
+      }
+    },
+    {
+      "action": "仅记录：继续观察能否跑起来，仍是“看热闹”阶段。",
+      "body": "VIctory 14,489→14,588 stars（6 天日均 2,431，增速放缓）；VIctory-NVIDIA 9,966→10,757，4 天日均 2,689；xcl 8,897→8,916；portwatch-vi 7,774→7,907；mandy 3,621→3,734；victory-fork 3,381→3,399。仍不能启动，VIctory 世界画面约 1fps。",
+      "i18n": {
+        "en": {
+          "action": "Just record it: keep watching whether it can actually run — still in the spectacle phase.",
+          "body": "VIctory rose from 14,489 to 14,588 stars (2,431 per day over 6 days, slowing); VIctory-NVIDIA from 9,966 to 10,757, about 2,689 per day over 4 days; xcl 8,897 to 8,916; portwatch-vi 7,774 to 7,907; mandy 3,621 to 3,734; victory-fork 3,381 to 3,399. It still cannot boot, and VIctory's in-game world renders at about 1fps.",
+          "title": "Leonida cluster keeps climbing but slows: VIctory at 14,588 stars, NVIDIA build at 10,757"
+        },
+        "ja": {
+          "action": "記録のみ。実際に動くようになるか引き続き観察する。まだ「見世物」の段階だ。",
+          "body": "VIctory は 14,489 から 14,588 stars（6 日間で 1 日あたり 2,431、減速）。VIctory-NVIDIA は 9,966 から 10,757 で、4 日間で 1 日あたり約 2,689。xcl は 8,897 から 8,916、portwatch-vi は 7,774 から 7,907、mandy は 3,621 から 3,734、victory-fork は 3,381 から 3,399。依然として起動できず、VIctory のゲーム内画面は約 1fps のままだ。",
+          "title": "Leonida クラスタは上昇継続も減速：VIctory は 14,588 stars、NVIDIA 版は 10,757"
+        }
+      },
+      "is_new": false,
+      "level": "watch",
+      "links": [
+        "https://github.com/Marvisak/VIctory",
+        "https://github.com/trustno1-coder/VIctory-NVIDIA"
+      ],
+      "sources": [
+        "GitHub"
+      ],
+      "title": "Leonida 集群续涨，增速放缓：VIctory 14,588 stars，NVIDIA 版 10,757",
+      "plugins": {
+        "momentum": {
+          "score": 31
+        },
+        "tickers": {
+          "entities": [
+            {
+              "type": "ticker",
+              "name": "NVDA"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "action": "仅记录。",
+      "body": "HN 426 分/143 评：作者让 Gemini 4 把初始权重写成代码，做了一个 LLM（weights-as-code.pages.dev）。单源趣闻。",
+      "i18n": {
+        "en": {
+          "action": "Just record it.",
+          "body": "HN 426 points / 143 comments: the author had Gemini 4 write the initial weights as code and built an LLM (weights-as-code.pages.dev). A single-source curiosity.",
+          "title": "I built an LLM where Gemini 4 wrote the initial weights as code"
+        },
+        "ja": {
+          "action": "記録のみ。",
+          "body": "HN 426 ポイント / 143 コメント。作者は Gemini 4 に初期重みをコードとして書かせて LLM を作った（weights-as-code.pages.dev）。単一ソースの小ネタ。",
+          "title": "Gemini 4 に初期重みをコードとして書かせて LLM を作った"
+        }
+      },
+      "is_new": true,
+      "level": "echo",
+      "links": [
+        "https://weights-as-code.pages.dev/"
+      ],
+      "sources": [
+        "Hacker News"
+      ],
+      "title": "我让 Gemini 4 把初始权重写成代码，做了一个 LLM",
+      "plugins": {
+        "momentum": {
+          "score": 31
+        }
+      }
+    }
+  ]
+}

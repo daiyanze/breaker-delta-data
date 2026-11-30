@@ -65,7 +65,7 @@
     {
       "name": "Anthropic IPO",
       "first_seen": "2026-11-11",
-      "last_seen": "2026-11-27",
+      "last_seen": "2026-11-30",
       "sources": [
         "Reddit",
         "Google News",
@@ -86,7 +86,8 @@
         "X",
         "Investor's Business Daily",
         "Finnhub",
-        "Bloomberg Law"
+        "Bloomberg Law",
+        "The Times"
       ],
       "history": [
         {
@@ -156,6 +157,10 @@
         {
           "date": "2026-11-27",
           "grade": "must"
+        },
+        {
+          "date": "2026-11-30",
+          "grade": "watch"
         }
       ],
       "review": {
@@ -2544,7 +2549,8 @@
         "Reddit",
         "OpenRouter",
         "The Decoder",
-        "Artificial Analysis"
+        "Artificial Analysis",
+        "Reddit r/LocalLLaMA"
       ],
       "history": [
         {
@@ -2610,6 +2616,10 @@
         {
           "date": "2026-11-30",
           "grade": "must"
+        },
+        {
+          "date": "2026-11-30",
+          "grade": "watch"
         }
       ],
       "review": {
@@ -2856,6 +2866,10 @@
         {
           "date": "2026-11-30",
           "grade": "must"
+        },
+        {
+          "date": "2026-11-30",
+          "grade": "watch"
         }
       ],
       "review": {
@@ -4900,6 +4914,123 @@
       "last_seen": "2026-11-30",
       "sources": [
         "The Decoder"
+      ],
+      "history": [
+        {
+          "date": "2026-11-30",
+          "grade": "echo"
+        }
+      ],
+      "review": {
+        "due": null,
+        "result": null,
+        "checked_on": null,
+        "_first_seen": "2026-11-30"
+      }
+    },
+    {
+      "name": "Anthropic 暂停前沿模型发布 + 后量子加密公告将至",
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
+      "sources": [
+        "Reuters",
+        "Anthropic 官方博客",
+        "TechCrunch",
+        "Ars Technica",
+        "The Decoder",
+        "MIT Technology Review",
+        "NPR",
+        "Hacker News"
+      ],
+      "history": [
+        {
+          "date": "2026-11-30",
+          "grade": "must"
+        }
+      ],
+      "review": {
+        "due": null,
+        "result": null,
+        "checked_on": null,
+        "_first_seen": "2026-11-30"
+      }
+    },
+    {
+      "name": "Cursor 改名 Grok Build",
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
+      "sources": [
+        "Grok 官方",
+        "The Decoder",
+        "9to5Mac",
+        "X"
+      ],
+      "history": [
+        {
+          "date": "2026-11-30",
+          "grade": "must"
+        }
+      ],
+      "review": {
+        "due": null,
+        "result": null,
+        "checked_on": null,
+        "_first_seen": "2026-11-30"
+      }
+    },
+    {
+      "name": "AWS Quick Docs/Sheets/Slides",
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
+      "sources": [
+        "GeekWire",
+        "TechCrunch",
+        "CNBC",
+        "Ars Technica",
+        "Digital Trends"
+      ],
+      "history": [
+        {
+          "date": "2026-11-30",
+          "grade": "must"
+        }
+      ],
+      "review": {
+        "due": null,
+        "result": null,
+        "checked_on": null,
+        "_first_seen": "2026-11-30"
+      }
+    },
+    {
+      "name": "Nvdriver",
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
+      "sources": [
+        "Hacker News",
+        "GitHub",
+        "Phoronix",
+        "Hardware Busters"
+      ],
+      "history": [
+        {
+          "date": "2026-11-30",
+          "grade": "watch"
+        }
+      ],
+      "review": {
+        "due": null,
+        "result": null,
+        "checked_on": null,
+        "_first_seen": "2026-11-30"
+      }
+    },
+    {
+      "name": "Gemini 4 写权重当代码的 LLM",
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
+      "sources": [
+        "Hacker News"
       ],
       "history": [
         {
