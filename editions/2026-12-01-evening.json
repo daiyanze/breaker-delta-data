@@ -1,0 +1,287 @@
+{
+  "date": "2026-12-01",
+  "items": [
+    {
+      "action": "写 tweet / 深入研究：传闻落地为论文，结论是现行加密安全；可写“恐慌是假的、数学是真的”这个反差。",
+      "body": "Anthropic 11 月 30 日美东傍晚正式发布 4 篇格密码论文 + Lean 4 形式化证明（132 条主命题经内核检验），由未发布 Claude 模型发现。主结果：量子准多项式时间算法可攻击某些模格问题（Ring/Module-LWE），涉及 NIST 后量子标准 ML-KEM（FIPS 203）与 ML-DSA（FIPS 204）背后的数学。但只对远大于现实的密钥尺寸更快，现实参数下比已知最优攻击慢得多。21 人密码学事件评估组 CIRG 同日发布初步评估：攻击规模“galactic”，即使 2^1000 次量子操作也远不够攻破最小标准参数集 ML-KEM-512 与 ML-DSA-44；无经典攻击改进，非结构格理论反而得到加强；建议继续迁移后量子加密。Anthropic 11 月 16 日已把草稿交给 CIRG 与美国政府。X 官方帖 10 小时内 27,314 likes、1,635 回复/引用；formal-math 仓库 1,344 stars；HN CIRG 帖 601 分/311 评。恐慌 side：比特币周一盘中跌至 $58,013，11 月以来跌约 25%。OpenAI 同日呼应 Amodei 的限速呼吁。",
+      "i18n": {
+        "en": {
+          "action": "Write a tweet / dig deeper: the rumor landed as papers, and the conclusion is that current encryption is safe — the contrast between the panic and the math is the story.",
+          "body": "On the evening of November 30 ET, Anthropic formally published four lattice-cryptography papers with Lean 4 formal proofs (132 main statements checked down to the kernel), discovered by an unreleased Claude model. The headline result: a quantum quasi-polynomial-time algorithm attacking certain module-lattice problems (Ring/Module-LWE), the math behind the NIST post-quantum standards ML-KEM (FIPS 203) and ML-DSA (FIPS 204). But it is faster only for key sizes far larger than real ones; at real parameter sizes it is far slower than the best known attacks. The 21-member Cryptography Incident Review Group (CIRG) published an initial assessment the same day: the attack is 'galactic' in scale — even 2^1000 quantum operations would fall far short of breaking the smallest standardized parameter sets, ML-KEM-512 and ML-DSA-44. No classical attack improvement; the theory behind unstructured lattices was strengthened instead; CIRG recommends continuing the post-quantum migration. Anthropic shared drafts with CIRG and the US government on November 16. The X announcement drew 27,314 likes and 1,635 replies/quotes within 10 hours; the formal-math repo has 1,344 stars; the HN thread on the CIRG assessment has 601 points / 311 comments. On the panic side, bitcoin fell to $58,013 intraday on Monday, down about 25% since the start of November. OpenAI echoed Amodei's call to pace AI the same day.",
+          "title": "Anthropic publishes lattice-cryptography papers: current encryption is safe, attack scale is 'galactic'"
+        },
+        "ja": {
+          "action": "ツイートを書く / 深掘りする。噂は論文として着地し、結論は現行の暗号は安全ということ。パニックと数学の落差こそが話の核心だ。",
+          "body": "Anthropic は 11 月 30 日米国東部時間の夕方、格子暗号に関する 4 本の論文と Lean 4 による形式化証明（132 の主要命題をカーネルまで検証）を正式に公開した。未公開の Claude モデルが発見したものだ。主結果は、ある種のモジュール格子問題（Ring/Module-LWE）を攻撃する量子準多項式時間アルゴリズムで、NIST のポスト量子標準 ML-KEM（FIPS 203）と ML-DSA（FIPS 204）の背後にある数学に関わる。ただし現実よりはるかに大きな鍵サイズに対してのみ速く、現実のパラメータでは既知の最良の攻撃よりはるかに遅い。21 人の暗号学事件評価グループ CIRG は同日、初期評価を公開した。攻撃の規模は「galactic（天文学的）」で、2^1000 回の量子操作でも最小の標準パラメータセット ML-KEM-512 と ML-DSA-44 を破るにははるかに及ばないという。古典攻撃の改善はなく、非構造格子の理論はむしろ強化された。CIRG はポスト量子暗号への移行を続けるよう推奨している。Anthropic は 11 月 16 日に草稿を CIRG と米政府に共有していた。X の公式投稿は 10 時間で 27,314 likes、1,635 件の返信/引用を集めた。formal-math リポジトリは 1,344 stars。CIRG 評価の HN スレッドは 601 ポイント / 311 コメント。パニックの側面では、ビットコインは月曜の日中に 58,013 ドルまで下落し、11 月初めから約 25% 下落した。OpenAI は同日、Amodei の AI 減速の呼びかけに同調した。",
+          "title": "Anthropic が格子暗号の論文を公開：現行の暗号は安全、攻撃の規模は「galactic」"
+        }
+      },
+      "is_new": false,
+      "level": "must",
+      "links": [
+        "https://cirg.org/statements/1/",
+        "https://x.com/AnthropicAI/status/2127538548119339339",
+        "https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf",
+        "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
+        "https://blog.cloudflare.com/pq-is-still-safe/",
+        "https://www.reuters.com/technology/anthropic-plans-announcement-around-security-post-quantum-encryption-sources-say-2026-11-30/"
+      ],
+      "sources": [
+        "Anthropic X",
+        "CIRG",
+        "Reuters",
+        "The Verge",
+        "Cloudflare",
+        "Hacker News",
+        "GitHub"
+      ],
+      "title": "Anthropic 格密码论文正式发布：现行加密安全，攻击规模“galactic”",
+      "plugins": {
+        "momentum": {
+          "score": 100
+        }
+      }
+    },
+    {
+      "action": "写 tweet / 试用：agent 旗舰新模型，HungerG 揭秘是亮点。",
+      "body": "StepFun 11 月 30 日正式发布旗舰模型 Step 5（此前 9 月 20 日只有 Preview）：600B 稀疏 MoE、每 token 激活 27B，1M 上下文，新增视频输入，定位 agent 工作（写代码、调试、研究、长报告、网页设计）。Artificial Analysis 智力指数 40（Preview 为 29），FrontierCode-AA 2.0 从 11.6% 升至 25.1%，每任务输出 tokens 平均少 53%；价格 $1 输入 / $2.70 输出每百万 tokens。同一天揭秘：匿名模型 HungerG 就是 Step 5 早期版，过去一周在 Qoder 与 OpenCode 免费开放，OpenCode 上 7 天用了 8.8T tokens。开放权重“即将推出”。OpenRouter、Vercel AI Gateway、Qoder 同日上架。",
+      "i18n": {
+        "en": {
+          "action": "Write a tweet / try it: a new flagship agent model — the HungerG unmasking is the hook.",
+          "body": "StepFun formally released its flagship model Step 5 on November 30 (only a Preview existed since September 20): a 600B sparse MoE activating 27B per token, 1M context, video input added, aimed at agentic work (coding, debugging, research, long reports, web design). Artificial Analysis Intelligence Index 40 (Preview: 29); FrontierCode-AA 2.0 up from 11.6% to 25.1%; 53% fewer output tokens per task on average. Priced at $1 in / $2.70 out per million tokens. Unmasked the same day: the anonymous model HungerG was an early build of Step 5, free for a week on Qoder and OpenCode, consuming 8.8T tokens in seven days on OpenCode. Open weights are 'coming'. Listed the same day on OpenRouter, Vercel AI Gateway and Qoder.",
+          "title": "StepFun releases Step 5: flagship agent model, Intelligence Index 40; HungerG was its early build"
+        },
+        "ja": {
+          "action": "ツイートを書く / 試す。エージェント向け旗艦モデルの新登場。HungerG の正体判明が話題の中心だ。",
+          "body": "StepFun は 11 月 30 日、旗艦モデル Step 5 を正式に発表した（9 月 20 日以降は Preview のみ）。600B のスパース MoE でトークンあたり 27B を活性化し、1M コンテキスト、ビデオ入力を追加。エージェント作業（コーディング、デバッグ、調査、長文レポート、ウェブデザイン）向けだ。Artificial Analysis の Intelligence Index は 40（Preview は 29）。FrontierCode-AA 2.0 は 11.6% から 25.1% に上昇し、タスクあたりの出力トークンは平均 53% 減った。価格は 100 万トークンあたり入力 1 ドル / 出力 2.70 ドル。同日、匿名モデル HungerG が Step 5 の初期版だったことも明かされた。過去 1 週間 Qoder と OpenCode で無料公開され、OpenCode では 7 日間で 8.8T トークンが使われた。オープンウェイトは「近日公開」。同日 OpenRouter、Vercel AI Gateway、Qoder に掲載された。",
+          "title": "StepFun が Step 5 を発表：エージェント向け旗艦モデル、Intelligence Index は 40。HungerG はその初期版だった"
+        }
+      },
+      "is_new": true,
+      "level": "must",
+      "links": [
+        "https://openrouter.ai/stepfun/step-5",
+        "https://vercel.com/changelog/step-5-now-available-on-ai-gateway",
+        "https://forum.qoder.com/t/hungerg-unmasked-its-an-early-version-of-step-5-free-access-ends-tonight/14420",
+        "https://cellcog.ai/blog/step-5-preview/"
+      ],
+      "sources": [
+        "OpenRouter",
+        "Vercel",
+        "Qoder",
+        "X"
+      ],
+      "title": "StepFun Step 5 正式发布：旗舰 agent 模型，智力指数 40；HungerG 原是其早期版",
+      "plugins": {
+        "momentum": {
+          "score": 46
+        }
+      }
+    },
+    {
+      "action": "仅记录：盯住硬件战，陪审团审判 2027 年 7 月 19 日。",
+      "body": "OpenAI 11 月 27 日在加州北区联邦法院提交 12 项反诉：OpenAI 与 io 公司 4 项、前苹果员工 Chang Liu 5 项、Tang Yew Tan 3 项。指控苹果窃取 OpenAI 硬件商业秘密、施压供应商不与 OpenAI 合作、以雇佣限制卡工程师流动；称一名前苹果员工（“Employee X”）2025 年 12 月 2 日至 2026 年 6 月 2 日在 OpenAI 任职，7 月向苹果高层汇报了 OpenAI 硬件计划。背景：苹果 7 月 10 日先诉 OpenAI 及两名前员工窃取商业秘密。苹果称反诉是“转移注意力”。陪审团审判定于 2027 年 7 月 19 日。TechCrunch、The Verge、Ars Technica、MacRumors、Barron's 齐发。",
+      "i18n": {
+        "en": {
+          "action": "Just record it: watch the hardware fight — jury trial set for July 19, 2027.",
+          "body": "OpenAI filed 12 counterclaims against Apple on November 27 in the Northern District of California: four from OpenAI and io, five from former Apple employee Chang Liu, three from Tang Yew Tan. They accuse Apple of stealing OpenAI hardware trade secrets, pressuring suppliers not to work with OpenAI, and using employment restrictions to block engineers from moving. OpenAI says a former Apple employee ('Employee X'), employed at OpenAI from December 2, 2025 to June 2, 2026, briefed senior Apple personnel on OpenAI's hardware plans in July. Background: Apple sued OpenAI and two former employees first, on July 10, alleging trade-secret theft. Apple calls the countersuit a distraction. A jury trial is set for July 19, 2027. Covered by TechCrunch, The Verge, Ars Technica, MacRumors and Barron's.",
+          "title": "OpenAI countersues Apple with 12 claims: trade-secret theft, supplier pressure; trial July 19, 2027"
+        },
+        "ja": {
+          "action": "記録のみ。ハードウェアをめぐる争いに注目する。陪審裁判は 2027 年 7 月 19 日。",
+          "body": "OpenAI は 11 月 27 日、カリフォルニア州北部地区連邦地裁に Apple に対する 12 件の反訴を提出した。OpenAI と io が 4 件、元 Apple 社員の Chang Liu が 5 件、Tang Yew Tan が 3 件。Apple が OpenAI のハードウェア営業秘密を盗み、サプライヤーに OpenAI と取引しないよう圧力をかけ、雇用制限でエンジニアの移動を妨げたと主張している。元 Apple 社員（「Employee X」）が 2025 年 12 月 2 日から 2026 年 6 月 2 日まで OpenAI に在籍し、7 月に Apple の幹部に OpenAI のハードウェア計画を報告したという。背景：Apple は 7 月 10 日に OpenAI と元社員 2 名を営業秘密窃取で先に提訴している。Apple は反訴を「注意そらし」と呼んでいる。陪審裁判は 2027 年 7 月 19 日に設定された。TechCrunch、The Verge、Ars Technica、MacRumors、Barron's が報じた。",
+          "title": "OpenAI が Apple に 12 件の反訴：営業秘密窃取とサプライヤーへの圧力、裁判は 2027 年 7 月 19 日"
+        }
+      },
+      "is_new": false,
+      "level": "watch",
+      "links": [
+        "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+        "https://www.macrumors.com/2026/11/30/openai-apple-counterclaim/",
+        "https://www.barrons.com/articles/openai-apple-lawsuit-2afce1b9"
+      ],
+      "sources": [
+        "TechCrunch",
+        "The Verge",
+        "Ars Technica",
+        "MacRumors",
+        "Barron's"
+      ],
+      "title": "OpenAI 反诉苹果：12 项反诉细节落地，审判定于 2027 年 7 月 19 日",
+      "plugins": {
+        "momentum": {
+          "score": 51
+        }
+      }
+    },
+    {
+      "action": "仅记录：AI 辅助攻击政府网络的新案例。",
+      "body": "加拿大政府 12 月 1 日称，其网络遭到使用 AI 工具的恶意行为者入侵；可能下线部分公共网站。路透、NPR、NBC 同日报。细节仍少，属 AI 辅助网络攻击的新案例。",
+      "i18n": {
+        "en": {
+          "action": "Just record it: a new case of AI-assisted attacks on government networks.",
+          "body": "The Canadian government said on December 1 that its networks were hit by a malicious actor using AI tools, and that it may take some public websites offline. Reported the same day by Reuters, NPR and NBC. Details are still thin; it is a new case of AI-assisted cyberattacks.",
+          "title": "Canada detects AI-enabled cyber intrusion on government networks"
+        },
+        "ja": {
+          "action": "記録のみ。政府ネットワークに対する AI 支援攻撃の新しい事例だ。",
+          "body": "カナダ政府は 12 月 1 日、AI ツールを使う悪意ある行為者にネットワークが侵入されたと発表し、一部の公共ウェブサイトをオフラインにする可能性があるとした。同日ロイター、NPR、NBC が報じた。詳細はまだ少なく、AI 支援サイバー攻撃の新しい事例だ。",
+          "title": "カナダ政府、AI を使ったサイバー侵入を検出"
+        }
+      },
+      "is_new": true,
+      "level": "watch",
+      "links": [
+        "https://news.google.com/rss/articles/CBMisAFBVV95cUxNNG1WQTNUWVNFajFtRVV4XzY5R05IeDh3STJHSzVUV2ZDUWN1VUQyeC1xV0k3S0Y1MThsN2wxNVp4Y1JWa0xoa1l6dTJ2U2xidUpVV2RYS1ZYUHQweHNjQU9FU2tTTGZabDBtQUdFc1B1MnZBZUx2OW9YUmpCUUxHbUZ2dWQtcWE3R1MyWGNSNE1GSFRMU0dvMVJoR3lGVk5XVk80M2JpYkhmSlh4cTJqZg?oc=5",
+        "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQT0ZNQnhLMXZIOFZJMjBzU1dMeGJRUG9hRWdmZm85aDdUazJMdV9oN09JUFRROGJGTnF5QWJpMkkxajBFVXJIc3ItYWZodDQ4bGNydlI1VEJtVXIzaktFRVpBQmxHdUV0bUhWS25ybTVfTXFKLWQwNkwzSW1rVUlFX3hjNmF2QmVVOGln?oc=5"
+      ],
+      "sources": [
+        "Reuters",
+        "NPR",
+        "NBC News"
+      ],
+      "title": "加拿大政府遭 AI 辅助网络入侵，或下线部分公共网站",
+      "plugins": {
+        "momentum": {
+          "score": 41
+        }
+      }
+    },
+    {
+      "action": "仅记录：芯片走私案的金额规模有了实数。",
+      "body": "路透 12 月 1 日独家：内部文件显示，新加坡 Megaspeed 公司 2024–2025 年 110 份内部审批中，涉及 Nvidia AI 硬件的合同达 $13.3B。阿里巴巴新加坡子公司 Apex Enterprise Solutions 是大客户：2025 年 3 月两笔，$2.12B 订金订 615 套计算系统、$1.52B 订 440 套 Blackwell 系统；另有 $8.04 亿向与 Inspur 有关联的美国供应商 Aivres Systems 订 249 个 GB300 Blackwell 模块；马来西亚 YTL 数据中心协议 $8.97 亿/96MW。路透无法证实最终用户、硬件是否抵达中国、是否取得出口许可。Megaspeed 此前已因涉嫌向中国转运先进 Nvidia 芯片被美国制裁。本条为台账“Nvidia 法律麻烦升级”的金额升级。",
+      "i18n": {
+        "en": {
+          "action": "Just record it: the chip-smuggling case now has hard dollar figures.",
+          "body": "Reuters reported exclusively on December 1 that internal records show Singapore-based Megaspeed logged $13.3 billion in contracts involving Nvidia AI hardware across 110 internal approvals in 2024–2025. Alibaba's Singapore subsidiary Apex Enterprise Solutions was a major customer: two March 2025 entries, a $2.12 billion refundable deposit for 615 computing systems and a $1.52 billion order for 440 Blackwell systems; plus $804 million for 249 GB300 Blackwell modules from Aivres Systems, a US supplier linked to Inspur; and a $897 million / 96 MW Malaysian data-centre deal with YTL. Reuters could not establish the end users, whether hardware reached China, or whether export licences were obtained. Megaspeed had already been sanctioned by the US over alleged diversion of advanced Nvidia chips to China. This item upgrades the ledger topic 'Nvidia legal troubles escalate' with dollar figures.",
+          "title": "Megaspeed records show $13.3B in Nvidia chip deals tied to Alibaba unit"
+        },
+        "ja": {
+          "action": "記録のみ。チップ密輸事件の金額規模が具体的な数字になった。",
+          "body": "ロイターは 12 月 1 日の独自報道で、シンガポールの Megaspeed 社の内部記録により、2024～2025 年の 110 件の内部承認で Nvidia AI ハードウェア関連の契約が 133 億ドルに上ることが分かったと伝えた。アリババのシンガポール子会社 Apex Enterprise Solutions が大口顧客で、2025 年 3 月の 2 件は 615 台の計算システムに対する 21.2 億ドルの返金可能な保証金と、440 台の Blackwell システムに対する 15.2 億ドルの注文。さらに Inspur と関係のある米サプライヤー Aivres Systems から 249 個の GB300 Blackwell モジュールを 8.04 億ドルで、YTL とのマレーシアのデータセンター契約は 8.97 億ドル / 96MW だった。ロイターは最終ユーザー、ハードウェアが中国に届いたか、輸出許可が取得されたかを確認できていない。Megaspeed は先進 Nvidia チップの中国への転用疑惑で既に米国から制裁を受けている。本項目は台帳の「Nvidia の法務トラブル拡大」に金額を加えたものだ。",
+          "title": "Megaspeed の記録、Alibaba 関連の Nvidia チップ取引 133 億ドルを明らかに"
+        }
+      },
+      "is_new": false,
+      "level": "watch",
+      "links": [
+        "https://www.reuters.com/world/china/megaspeed-records-reveal-13-billion-nvidia-deals-with-alibaba-unit-inspur-linked-2026-12-01/",
+        "https://www.reuters.com/business/retail-consumer/megaspeeds-13-billion-ai-computing-deals-what-internal-records-reveal-2026-12-01/"
+      ],
+      "sources": [
+        "Reuters"
+      ],
+      "title": "Megaspeed 内部文件：$13.3B Nvidia 芯片交易牵涉阿里巴巴子公司",
+      "plugins": {
+        "momentum": {
+          "score": 60
+        },
+        "tickers": {
+          "entities": [
+            {
+              "type": "ticker",
+              "name": "NVDA"
+            },
+            {
+              "type": "ticker",
+              "name": "BABA"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "action": "仅记录：多模态嵌入新品，等实测再看。",
+      "body": "Mistral 11 月 30 日发布多模态嵌入模型 Mistral Multimodal Embed（又名 Clipstral），同日登上 Product Hunt。细节仍少，等实测与基准再判断。",
+      "i18n": {
+        "en": {
+          "action": "Just record it: a new multimodal embedding model — wait for benchmarks before judging.",
+          "body": "Mistral released the multimodal embedding model Mistral Multimodal Embed (aka Clipstral) on November 30, and it appeared on Product Hunt the same day. Details are still thin; wait for benchmarks and hands-on tests.",
+          "title": "Mistral releases Clipstral, a multimodal embedding model"
+        },
+        "ja": {
+          "action": "記録のみ。マルチモーダル埋め込みの新製品。ベンチマークを待って判断する。",
+          "body": "Mistral は 11 月 30 日、マルチモーダル埋め込みモデル Mistral Multimodal Embed（別名 Clipstral）を発表した。同日 Product Hunt にも登場した。詳細はまだ少なく、ベンチマークと実測を待って判断する。",
+          "title": "Mistral がマルチモーダル埋め込みモデル Clipstral を発表"
+        }
+      },
+      "is_new": true,
+      "level": "watch",
+      "links": [
+        "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1jZHdoSnhqRTI1cjdIQnFncDBCWmFQMVRyVHpJdHc5WTRqZGRIQWN3X1lLRmxUdzI5VVhHTVhaVGlyVGFoVjdXSFZCa25QLWxvN1NhMkJiXzRRc0hnWlE?oc=5",
+        "https://www.producthunt.com/products/mistral-7b"
+      ],
+      "sources": [
+        "Mistral 官方博客",
+        "Product Hunt"
+      ],
+      "title": "Mistral Clipstral：多模态嵌入模型发布",
+      "plugins": {
+        "momentum": {
+          "score": 36
+        }
+      }
+    },
+    {
+      "action": "仅记录。",
+      "body": "HN 439 分/165 评 + Reddit：CrowdGPT 发布 Crowd-v1.5，658M 参数稠密 Transformer + 350M engrams 参数，号称协作训练、去数据中心、零成本 LLM（电费除外）。社区小项目，先看热闹。",
+      "i18n": {
+        "en": {
+          "action": "Just record it.",
+          "body": "HN 439 points / 165 comments, plus Reddit: CrowdGPT released Crowd-v1.5, a 658M-parameter dense transformer with 350M engram parameters, billed as a collaboratively trained, datacenter-less, zero-cost LLM (electricity aside). A small community project — watch from the sidelines for now.",
+          "title": "CrowdGPT releases Crowd-v1.5, a collaboratively trained LLM"
+        },
+        "ja": {
+          "action": "記録のみ。",
+          "body": "HN 439 ポイント / 165 コメントに加え Reddit でも話題に。CrowdGPT が Crowd-v1.5 を公開した。658M パラメータの密な Transformer に 350M の engram パラメータを加えたもので、協調学習、データセンター不要、ゼロコストの LLM（電気代を除く）をうたう。小さなコミュニティプロジェクトで、まずは様子見だ。",
+          "title": "CrowdGPT が協調学習 LLM Crowd-v1.5 を公開"
+        }
+      },
+      "is_new": true,
+      "level": "echo",
+      "links": [
+        "https://www.crowdgpt.net/"
+      ],
+      "sources": [
+        "Hacker News",
+        "Reddit"
+      ],
+      "title": "CrowdGPT Crowd-v1.5：协作训练、去数据中心的 LLM",
+      "plugins": {
+        "momentum": {
+          "score": 36
+        }
+      }
+    },
+    {
+      "action": "仅记录。",
+      "body": "Ars Technica 单源：Valve 取消 2027 年 2 月的 Steam Next Fest，称被 AI 辅助 demo 淹没。AI slop 漫进游戏展的标志性一幕。",
+      "i18n": {
+        "en": {
+          "action": "Just record it.",
+          "body": "Ars Technica, single source: Valve cancelled the February Steam Next Fest, saying it was swamped by AI-aided demos. A landmark moment of AI slop flooding a games showcase.",
+          "title": "Valve cancels February Steam Next Fest, swamped by AI-aided demos"
+        },
+        "ja": {
+          "action": "記録のみ。",
+          "body": "Ars Technica の単一ソース。Valve は 2027 年 2 月の Steam Next Fest を中止した。AI 支援のデモに埋もれたためだという。AI slop がゲームの展示会に押し寄せた象徴的な出来事だ。",
+          "title": "Valve が 2 月の Steam Next Fest を中止、AI 支援デモに埋もれて"
+        }
+      },
+      "is_new": true,
+      "level": "echo",
+      "links": [
+        "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/"
+      ],
+      "sources": [
+        "Ars Technica"
+      ],
+      "title": "Steam Next Fest 2 月场取消：Valve 称被 AI 辅助 demo 淹没",
+      "plugins": {
+        "momentum": {
+          "score": 31
+        }
+      }
+    }
+  ]
+}
