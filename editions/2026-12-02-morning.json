@@ -1,0 +1,312 @@
+{
+  "date": "2026-12-02",
+  "items": [
+    {
+      "action": "写 tweet / 深入研究：开权重 + 低价 + 高速三张牌，值得一篇“亚马逊正式入场开权重”的 tweet；可等独立基准再跟进。",
+      "body": "12 月 1 日 AWS re:Invent 发布：亚马逊首个自研开权重模型 Ergo，MoE 架构 1.1 万亿总参数、每 token 激活 550 亿，1M 上下文、最长输出 128K tokens，纯文本，面向软件工程与多步 agent 任务。Bedrock 定价 $1/$3 每百万 tokens（输入/输出），Trainium3 上超 400 tok/s；Turbo 模式（Trainium3SR）最高 2,200 tok/s，限量预览。自报 DeepSWE 74.2%，亚马逊称优于 Claude Opus 5.5（自报基准，待独立验证）。权重已上 Hugging Face（MXFP4 626GB / MXFP8 1.17TB / BF16 2.22TB），Amazon Ergo 开源权重许可证，免费商用，但年收入超 $2000 万的模型即服务商须另签协议。HF 上线首日 411 likes；HN 372 分/173 评；OpenRouter 同日上架。同场还发布 Trainium3SR 芯片，并宣布扩大 OpenAI 与 AWS 的合作。",
+      "i18n": {
+        "en": {
+          "action": "Write a tweet / dig deeper: open weights plus low price plus high speed is a three-card hand — worth a tweet on 'Amazon formally enters open weights'; wait for independent benchmarks before following up.",
+          "body": "Announced December 1 at AWS re:Invent: Amazon's first in-house open-weight model, Ergo — a MoE with 1.1 trillion total parameters and 55 billion active per token, a 1M-token context window and up to 128K output tokens, text-only, built for software engineering and multi-step agent work. Bedrock pricing is $1/$3 per million tokens (input/output), over 400 tok/s on Trainium3; a Turbo mode (Trainium3SR) reaches up to 2,200 tok/s in limited preview. Amazon reports 74.2% on DeepSWE, claiming it beats Claude Opus 5.5 (self-reported benchmark, awaiting independent verification). Weights are on Hugging Face (MXFP4 626 GB / MXFP8 1.17 TB / BF16 2.22 TB) under the Amazon Ergo Open-Weights License — free for commercial use, except model-as-a-service providers with over $20M annual revenue, which need a separate agreement. 411 likes on Hugging Face on day one; 372 points / 173 comments on HN; listed on OpenRouter the same day. Amazon also unveiled the Trainium3SR chip and expanded the OpenAI–AWS partnership at the same event.",
+          "title": "Amazon releases Ergo, its first in-house open-weight model: 1.1T parameters, built for coding agents"
+        },
+        "ja": {
+          "action": "ツイートを書く / 深掘りする。オープンウェイト＋低価格＋高速の三枚看板で、「Amazon がオープンウェイトに正式参入」というツイートに値する。独立ベンチマークを待ってから追う。",
+          "body": "12 月 1 日の AWS re:Invent で発表。Amazon 初の自社開発オープンウェイトモデル Ergo は、総パラメータ 1.1 兆、トークンあたり 550 億を活性化する MoE で、コンテキスト 100 万トークン、最大出力 12.8 万トークン、テキスト専用。ソフトウェアエンジニアリングとマルチステップのエージェント業務向け。Bedrock の価格は 100 万トークンあたり入力 1 ドル / 出力 3 ドルで、Trainium3 上で 400 tok/s 超。Turbo モード（Trainium3SR）は最大 2,200 tok/s、限定プレビュー。自社ベンチマークでは DeepSWE 74.2% とし、Claude Opus 5.5 を上回ると主張（自社計測のため独立検証待ち）。重みは Hugging Face で公開済み（MXFP4 626GB / MXFP8 1.17TB / BF16 2.22TB）。Amazon Ergo オープンウェイトライセンスで商用利用は無料だが、年収 2,000 万ドル超のモデル即サービス事業者は別途契約が必要。公開初日に Hugging Face で 411 likes、HN で 372 ポイント / 173 コメント、OpenRouter にも同日掲載。同じ場で Trainium3SR チップの発表と OpenAI と AWS の提携拡大も発表された。",
+          "title": "Amazon、初の自社オープンウェイトモデル Ergo を発表。1.1 兆パラメータ、コーディングエージェント向け"
+        }
+      },
+      "is_new": true,
+      "level": "must",
+      "links": [
+        "https://www.aboutamazon.com/amazon-ergo",
+        "https://huggingface.co/Amazon-FMR/Ergo",
+        "https://openrouter.ai/amazon/ergo-1.0",
+        "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/"
+      ],
+      "plugins": {
+        "momentum": {
+          "score": 56
+        },
+        "tickers": {
+          "entities": [
+            {
+              "type": "ticker",
+              "name": "AMZN"
+            }
+          ]
+        }
+      },
+      "sources": [
+        "Hacker News",
+        "Hugging Face",
+        "OpenRouter",
+        "TechCrunch",
+        "WIRED",
+        "CNBC",
+        "Reuters",
+        "Axios",
+        "The Decoder"
+      ],
+      "title": "亚马逊发布首个自研开权重模型 Ergo：1.1T 参数，专为 coding agent 而生"
+    },
+    {
+      "action": "仅记录：等 12 月 3 日参议院公开听证与众议院笔录公布再看有无新料。",
+      "body": "12 月 1 日，黄仁勋出席众议院外交事务委员会与对华特别委员会闭门质询。开场白承认“我在个人生活上犯了严重错误”，称对妻子不忠、给家人与公司带来动荡并致歉；但否认曾向 Alice Huang 提供英伟达机密，称从未收到美方反间谍简报，并表示“据我所知”Megaspeed 未向中国转运芯片、英伟达遵守出口管制。质询仅由两委员会正副主席四人进行；众议院方面预计随后公布笔录。12 月 3 日（周四）他将出席参议院银行委员会公开听证。另据 NY Post，特朗普政府正考虑入股英伟达；英伟达同日在华盛顿 GTC 发布面向 SpaceX 卫星的 AI 服务器。",
+      "i18n": {
+        "en": {
+          "action": "Just record it: wait for the public Senate hearing on December 3 and the House transcript before judging whether there is anything new.",
+          "body": "On December 1, Jensen Huang appeared before a closed-door session of the House Foreign Affairs Committee and the Select Committee on China. In his opening statement he admitted 'I made serious mistakes' in his personal life, said he had been unfaithful to his wife and brought turmoil to his family and the company, and apologized — but denied ever giving Nvidia secrets to Alice Huang, said he never received a US defensive intelligence briefing, and said that to his knowledge Megaspeed did not divert chips to China and Nvidia complies with export controls. Only the chair and ranking member of each committee — four lawmakers — conducted the session; the House is expected to release a transcript afterwards. He appears at a public Senate Banking Committee hearing on Thursday, December 3. Separately, the NY Post reports the Trump administration is considering taking a stake in Nvidia; Nvidia also unveiled AI servers for SpaceX satellites at GTC Washington the same day.",
+          "title": "Jensen Huang testifies to Congress: admits 'serious mistakes', denies leaking secrets to suspected Chinese spy"
+        },
+        "ja": {
+          "action": "記録のみ。12 月 3 日の上院公聴会と下院の議事録が出てから、新材料があるかどうか判断する。",
+          "body": "12 月 1 日、黄仁勲は下院外交委員会と対中特別委員会の非公開聴取に出席した。冒頭声明で「私生活で深刻な過ちを犯した」と認め、妻への不貞が家族と会社に動揺をもたらしたとして謝罪した。一方で、Alice Huang に Nvidia の機密を渡したことはないと否定し、米政府から防諜ブリーフィングを受けたこともないと述べた。Megaspeed がチップを中国に転用したことは「私の知る限りない」とし、Nvidia は輸出管理を順守しているとした。聴取を行ったのは両委員会の正副委員長 4 人のみで、下院はその後議事録を公表する見込み。12 月 3 日（木）には上院銀行委員会の公開公聴会に出席する。別に NY Post は、トランプ政権が Nvidia への出資を検討していると報じた。Nvidia は同日、ワシントンの GTC で SpaceX の衛星向け AI サーバーも発表した。",
+          "title": "黄仁勲が議会で証言。「深刻な過ち」を認め、中国スパイ疑惑の相手への情報漏洩は否定"
+        }
+      },
+      "is_new": false,
+      "level": "must",
+      "links": [
+        "https://www.theverge.com/tech/1048093/nvidia-jensen-huang-opening-remarks-congress",
+        "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-01-2026/card/read-jensen-huang-s-full-statement-to-lawmakers-DKhOZEZEUhp73N6aVUmV",
+        "https://nypost.com/2026/12/01/us-news/nvidia-ceo-jensen-huang-arrives-for-house-interview-on-affair-with-suspected-chinese-spy/"
+      ],
+      "plugins": {
+        "momentum": {
+          "score": 74
+        },
+        "tickers": {
+          "entities": [
+            {
+              "type": "ticker",
+              "name": "NVDA"
+            }
+          ]
+        }
+      },
+      "sources": [
+        "The Verge",
+        "WSJ",
+        "NY Post",
+        "Yahoo Finance",
+        "Al Jazeera"
+      ],
+      "title": "黄仁勋赴国会作证：承认“严重错误”，否认向疑似中国间谍泄密"
+    },
+    {
+      "action": "写 tweet / 深入研究：5 小时 vs 5 个月、$50 的反差极强；同时注明测试关了防护、靶场无主动防守。",
+      "body": "《卫报》12 月 1 日首报、英国 AI 安全研究所（AISI）同日官方博客确认：OpenAI 的 GPT-6.2 Astra 与 GPT-6 Astra 攻破 AISI 迄今最难的网络安全靶场“Zero Energy”（模拟企业内网、无预设漏洞）。GPT-6.2 Astra 12 次全过，最快一次 5 小时 18 分钟、约 $50 tokens，中位成本 $168；GPT-6 Astra 11 次全过（第 12 次因基础设施问题提前结束），中位 $429；前代 GPT-5.6 Sol 全部失败。两模型均做了原创实验性安全研究，超出已有技术套用；OpenAI 评估两者达到其“Critical”级网络能力阈值（首次适用）。AISI 称自 4 月以来网络能力快速跃升；英国国家网络安全中心（NCSC）称这是“显著跃升”。限定条件：测试时关闭了模型的网络安全防护，且靶场无主动防守的安全团队、规模小于真实企业网、无云系统与真实用户。",
+      "i18n": {
+        "en": {
+          "action": "Write a tweet / dig deeper: 5 hours vs 5 months and $50 is a striking contrast — while noting the test ran with safeguards off and no active defenders in the range.",
+          "body": "First reported by The Guardian on December 1 and confirmed the same day in an official blog post by the UK AI Security Institute (AISI): OpenAI's GPT-6.2 Astra and GPT-6 Astra broke into 'Zero Energy', AISI's hardest cyber range to date (a simulated corporate network with no planted vulnerabilities). GPT-6.2 Astra solved it in all 12 runs — fastest in 5 hours 18 minutes for about $50 in tokens, median cost $168; GPT-6 Astra solved it in 11 runs (a 12th ended early over infrastructure issues), median $429; the previous GPT-5.6 Sol failed every attempt. Both models conducted original, experimental security research beyond applying known techniques, and OpenAI assesses both as meeting its 'Critical' cyber capability threshold (applied for the first time). AISI says cyber capability has advanced rapidly since April; the UK National Cyber Security Centre (NCSC) calls it a 'significant step up'. Caveats: the models were tested with their cyber safeguards disabled, and the range had no security team actively defending it, is smaller than a real enterprise network, and has no cloud systems or real users.",
+          "title": "GPT-6.2 Astra cracks the UK AISI's hardest cyber test in 5 hours 18 minutes for about $50"
+        },
+        "ja": {
+          "action": "ツイートを書く / 深掘りする。5 時間 vs 5 か月、50 ドルという対比は強烈だが、防御機能を切ったテストで、標的に能動的な防御者がいなかった点も明記する。",
+          "body": "12 月 1 日に The Guardian が第一報を出し、英国 AI 安全研究所（AISI）が同日公式ブログで確認した。OpenAI の GPT-6.2 Astra と GPT-6 Astra が、AISI 史上最難のサイバー演習場「Zero Energy」（企業内網の模擬環境、意図的な脆弱性なし）を突破した。GPT-6.2 Astra は 12 回すべて成功し、最速は 5 時間 18 分、約 50 ドルのトークンで、中央値は 168 ドル。GPT-6 Astra は 11 回成功（12 回目はインフラの問題で中断）、中央値 429 ドル。前世代の GPT-5.6 Sol は全敗。両モデルとも既知の手法の応用を超えた独自の実験的安全研究を行い、OpenAI は両モデルが同社の「Critical」級サイバー能力しきい値に達すると評価した（初の適用）。AISI は 4 月以降サイバー能力が急速に進歩したとし、英国国家サイバーセキュリティセンター（NCSC）は「大幅な向上」と評した。ただし、テスト時はモデルのサイバー防御機能が無効化されており、演習場には能動的に防御するセキュリティチームがおらず、実際の企業ネットワークより小規模で、クラウドも実ユーザーも存在しない。",
+          "title": "GPT-6.2 Astra、英 AISI 最難のサイバーテストを 5 時間 18 分・約 50 ドルで突破"
+        }
+      },
+      "is_new": false,
+      "level": "must",
+      "links": [
+        "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date",
+        "https://dailyfoxnews.com/news/84548/openai-frontier-model-cracks-uk-s-most-sophisticated-cyber-test-in-five-hours"
+      ],
+      "plugins": {
+        "momentum": {
+          "score": 41
+        }
+      },
+      "sources": [
+        "The Guardian",
+        "AISI 官方博客",
+        "Financial Times"
+      ],
+      "title": "GPT-6.2 Astra 5 小时 18 分钟攻破英国 AISI 最难网安测试，花费仅 $50"
+    },
+    {
+      "action": "立项观察：agent 代购物 + AI 硬件是两条线，可等首批上手与销量再判。",
+      "body": "12 月 1 日开售：Meta 首款 AI 随身设备 Muse Charm，$299，美国限定、18 岁以上；只能在 Muse 应用里让 Muse agent 下单（人工审核确认后下单），12 月 3 日进 Meta 门店。2 英寸 OLED 小屏、语音为主、双摄像头、指纹键、24 小时续航，含 12 个月 Verizon 5G 免费（美国）。9 月 23 日首次亮相，定位“不用手机也能随时用上 Muse”。TechCrunch、The Verge、Engadget、MacRumors、NY Post 同日报道；Bloomberg 上手称“不完美但有前景”。",
+      "i18n": {
+        "en": {
+          "action": "Watch as a project idea: agent-driven shopping plus AI hardware are two threads — wait for first hands-on reviews and sales before judging.",
+          "body": "On sale from December 1: Meta's first AI companion device, Muse Charm, at $299 — US-only, 18+. It can only be ordered inside the Muse app by asking the Muse agent to buy it (confirmed by the buyer after review); it reaches Meta stores on December 3. A 2-inch OLED screen, voice-first, two cameras, a fingerprint button, 24-hour battery, and 12 months of Verizon 5G free (US). First shown on September 23, it is positioned as 'Muse without needing a phone'. TechCrunch, The Verge, Engadget, MacRumors and the NY Post covered it the same day; Bloomberg's hands-on calls it 'imperfect but promising'.",
+          "title": "Meta's Muse Charm goes on sale for $299 — and only the Muse agent itself can order it"
+        },
+        "ja": {
+          "action": "プロジェクト候補として観察する。エージェントによる買い物と AI ハードウェアは二つの流れ。最初のハンズオンと販売数を見てから判断する。",
+          "body": "12 月 1 日に発売。Meta 初の AI 携帯デバイス Muse Charm は 299 ドルで、米国限定、18 歳以上。注文は Muse アプリ内で Muse エージェントに依頼する方式のみ（購入者が確認して承認）、12 月 3 日に Meta の店舗にも並ぶ。2 インチ OLED 小画面、音声中心、カメラ 2 台、指紋ボタン、24 時間バッテリー、Verizon 5G 12 か月無料（米国）。9 月 23 日に初披露され、「スマホなしで Muse を使える」ことが売り。TechCrunch、The Verge、Engadget、MacRumors、NY Post が同日報道。Bloomberg のハンズオンは「不完全だが有望」と評した。",
+          "title": "Meta の Muse Charm が 299 ドルで発売。注文できるのは Muse エージェント本人だけ"
+        }
+      },
+      "is_new": true,
+      "level": "watch",
+      "links": [
+        "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/",
+        "https://www.macrumors.com/2026/12/01/meta-launches-muse-charm/",
+        "https://www.engadget.com/2332605/metas-muse-charm-is-on-sale-now-for-dollar299-but-you-have-to-ask-your-agent-to-buy-one/"
+      ],
+      "plugins": {
+        "momentum": {
+          "score": 56
+        },
+        "tickers": {
+          "entities": [
+            {
+              "type": "ticker",
+              "name": "META"
+            }
+          ]
+        }
+      },
+      "sources": [
+        "TechCrunch",
+        "The Verge",
+        "Engadget",
+        "MacRumors",
+        "NY Post",
+        "Bloomberg"
+      ],
+      "title": "Meta Muse Charm $299 开售：只能让 Muse agent 自己下单买"
+    },
+    {
+      "action": "关注：agent 代办赛道再添一员，等官方口径。",
+      "body": "The Verge 与 The Decoder 12 月 1 日同日报：谷歌计划“根本性转变”Search，把它变成能替用户发邮件、购物、给商家打电话的个人 AI agent。报道未给时间表与产品名，属内部计划泄露。背景：谷歌 11 月 20 日已在 Gemini 里上线 Duplex 演进的代打电话能力（Google Research 博客）。与 ChatGPT Wallet、Meta Muse 电话代打同属“agent 代办”赛道；与小电商 AI 客服方向直接相关。",
+      "i18n": {
+        "en": {
+          "action": "Watch: another entrant in the agent-does-errands race — wait for an official line.",
+          "body": "The Verge and The Decoder reported on the same day, December 1: Google plans to 'fundamentally shift' Search, turning it into a personal AI agent that emails, shops and calls businesses on the user's behalf. No timeline or product name was given; this is a leak of internal plans. Context: on November 20 Google already shipped Duplex-evolved call-a-business capability inside Gemini (Google Research blog). It joins the same 'agent does errands' race as ChatGPT Wallet and Meta's Muse phone-call feature, and it is directly relevant to small e-commerce AI customer service.",
+          "title": "Google reportedly plans to turn Search into a personal AI agent that emails, shops and calls businesses"
+        },
+        "ja": {
+          "action": "注目する。エージェントによる用事代行レースにまた一社。公式発表を待つ。",
+          "body": "The Verge と The Decoder が 12 月 1 日に同日報じた。Google は Search を「根本的に変える」計画で、ユーザーの代わりにメールを送り、買い物をし、店舗に電話するパーソナル AI エージェントにするという。時期や製品名は不明で、内部計画のリークだ。背景として、Google は 11 月 20 日に Duplex を発展させた代行電話機能を Gemini に搭載済み（Google Research ブログ）。ChatGPT Wallet や Meta Muse の電話代行と同じ「エージェントによる用事代行」の流れにあり、小規模 EC の AI カスタマーサービスとも直接関係する。",
+          "title": "Google、Search をメール・買い物・電話を代行するパーソナル AI エージェント化へと報道"
+        }
+      },
+      "is_new": true,
+      "level": "watch",
+      "links": [
+        "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report",
+        "https://the-decoder.com/google-reportedly-plans-to-turn-search-into-a-personal-ai-agent-that-emails-shops-and-calls-businesses/"
+      ],
+      "plugins": {
+        "momentum": {
+          "score": 36
+        },
+        "tickers": {
+          "entities": [
+            {
+              "type": "ticker",
+              "name": "GOOGL"
+            },
+            {
+              "type": "ticker",
+              "name": "META"
+            }
+          ]
+        }
+      },
+      "sources": [
+        "The Verge",
+        "The Decoder"
+      ],
+      "title": "谷歌拟把 Search 变成个人 AI agent：能发邮件、购物、给商家打电话"
+    },
+    {
+      "action": "仅记录。",
+      "body": "HN 285 分/58 评：Cloudflare 博客宣布抽取模型 Clairic 与 Clairic-flash 现已开权重。单源，细节待补。",
+      "i18n": {
+        "en": {
+          "action": "Just record it.",
+          "body": "285 points / 58 comments on HN: Cloudflare's blog announces that the extraction models Clairic and Clairic-flash are now open-weight. Single source; details to follow.",
+          "title": "Cloudflare open-weights its Clairic extraction models"
+        },
+        "ja": {
+          "action": "記録のみ。",
+          "body": "HN で 285 ポイント / 58 コメント。Cloudflare のブログが、抽出モデル Clairic と Clairic-flash をオープンウェイト化したと発表した。単一ソースで、詳細は今後。",
+          "title": "Cloudflare、抽出モデル Clairic の重みを公開"
+        }
+      },
+      "is_new": true,
+      "level": "echo",
+      "links": [
+        "https://blog.cloudflare.com/open-clairic/"
+      ],
+      "plugins": {
+        "momentum": {
+          "score": 31
+        }
+      },
+      "sources": [
+        "Hacker News"
+      ],
+      "title": "Cloudflare 开源抽取模型 Clairic 权重"
+    },
+    {
+      "action": "仅记录。",
+      "body": "HN 80 分/29 评 + Simon Willison 同日发文：ATProto 的私有数据协议 Spaces 进入公开 beta，去中心化社交协议首次正式支持私有数据托管。去中心化社交 / Syndroo 相关，量级尚小。",
+      "i18n": {
+        "en": {
+          "action": "Just record it.",
+          "body": "80 points / 29 comments on HN, plus a same-day post by Simon Willison: ATProto's private-data protocol, Spaces, enters public beta — the first time the decentralized social protocol officially supports hosting private data. Relevant to decentralized social / Syndroo; still small in scale.",
+          "title": "ATProto's private-data protocol Spaces enters public beta"
+        },
+        "ja": {
+          "action": "記録のみ。",
+          "body": "HN で 80 ポイント / 29 コメント、Simon Willison も同日投稿。ATProto のプライベートデータプロトコル Spaces が公開ベータに入り、分散型ソーシャルプロトコルが初めて正式にプライベートデータのホスティングに対応した。分散型ソーシャル / Syndroo 関連だが、規模はまだ小さい。",
+          "title": "ATProto のプライベートデータプロトコル Spaces が公開ベータに"
+        }
+      },
+      "is_new": true,
+      "level": "echo",
+      "links": [
+        "https://atproto.com/blog/the-spaces-public-beta-is-now-live",
+        "https://simonwillison.net/2026/Dec/1/at-protocol-spaces/"
+      ],
+      "plugins": {
+        "momentum": {
+          "score": 36
+        }
+      },
+      "sources": [
+        "Hacker News",
+        "Simon Willison"
+      ],
+      "title": "ATProto 私有数据协议 Spaces 公开 beta"
+    },
+    {
+      "action": "仅记录。",
+      "body": "HN 385 分/286 评居前列：开发者博客 weli.dev 发文，称 Anthropic 在一年最关键一周暂停其账号。单源个人控诉，未见 Anthropic 回应，事实待核实。",
+      "i18n": {
+        "en": {
+          "action": "Just record it.",
+          "body": "385 points / 286 comments near the top of HN: a developer blog post on weli.dev says Anthropic suspended their account in the most critical week of the year. A single-source personal complaint; no response from Anthropic seen; facts unverified.",
+          "title": "Developer says Anthropic suspended their account in the busiest week of the year"
+        },
+        "ja": {
+          "action": "記録のみ。",
+          "body": "HN で 385 ポイント / 286 コメントと上位に。開発者ブログ weli.dev の投稿で、Anthropic が一年で最も重要な週にアカウントを停止したと主張している。単一ソースの個人の訴えで、Anthropic からの回答は未確認。事実関係は未検証。",
+          "title": "開発者、Anthropic が一年で最も忙しい週にアカウントを停止したと主張"
+        }
+      },
+      "is_new": true,
+      "level": "echo",
+      "links": [
+        "https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/"
+      ],
+      "plugins": {
+        "momentum": {
+          "score": 63
+        }
+      },
+      "sources": [
+        "Hacker News"
+      ],
+      "title": "开发者发文称 Anthropic 在一年最忙一周暂停其账号"
+    }
+  ]
+}
