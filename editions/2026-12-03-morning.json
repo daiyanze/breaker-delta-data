@@ -1,0 +1,297 @@
+{
+  "date": "2026-12-03",
+  "items": [
+    {
+      "action": "写 tweet / 深入研究：本周 AI×密码学的主线已定，可写一篇“理论攻击 vs 现实威胁”的澄清 tweet。",
+      "body": "12 月 2 日，美国国家安全局（NSA）发布新闻稿与咨询文件《立即采取行动、加速转向后量子加密》，敦促国家安全系统（NSS）的业主、运营商与供应商“立即加速”转向后量子密码，优先落实 CNSA 2.0 算法套件，并清查加密依赖、升级固件签名与硬件安全防护。同日白宫国家网络主任办公室、NSA 与 CISA 联合声明称，前沿 AI 公司披露的发现“不构成直接而广泛的威胁”，但须加速升级。背景是 Anthropic 11 月 30 日发布的四篇格密码论文：其内部研究模型发现的量子算法在理论上可更快攻击 ML-KEM / ML-DSA 背后的格问题，Anthropic 与 Cloudflare 均称对现行参数无实际威胁。HN 首页，sift 统计 454 分；Coinbase 称对比特币与以太坊无直接威胁。",
+      "i18n": {
+        "en": {
+          "action": "Write a tweet / dig deeper: this week's AI-meets-cryptography storyline is set — worth a clarifying tweet on 'theoretical attack vs. real-world threat'.",
+          "body": "On December 2, the US National Security Agency (NSA) issued a press release and advisory, 'Immediate Actions to Push Toward Post-Quantum', urging owners, operators and vendors of National Security Systems (NSS) to 'immediately accelerate' the move to post-quantum cryptography, prioritize the CNSA 2.0 algorithm suite, and inventory cryptographic dependencies plus upgrade firmware signatures and hardware security protections. The same day, the White House Office of the National Cyber Director, the NSA and CISA said in a joint statement that findings disclosed by frontier AI companies 'do not present an immediate and widespread threat', but upgrades must accelerate. The backdrop is Anthropic's four lattice-cryptography papers of November 30: a quantum algorithm discovered by its internal research model that in theory attacks the lattice problems behind ML-KEM / ML-DSA faster than known methods; Anthropic and Cloudflare both say it poses no practical threat at deployed parameters. On the HN front page, 454 points per sift's count; Coinbase says there is no immediate threat to Bitcoin or Ethereum.",
+          "title": "NSA urges an immediate shift to post-quantum crypto; White House says AI crypto findings pose no immediate threat"
+        },
+        "ja": {
+          "action": "ツイートを書く / 深掘りする。今週の「AI×暗号」の主軸が定まった。「理論上の攻撃 vs 現実の脅威」を整理するツイートに値する。",
+          "body": "12 月 2 日、米国家安全保障局（NSA）はプレスリリースと助言文書『Immediate Actions to Push Toward Post-Quantum』を出し、国家安全保障システム（NSS）の所有者・運用者・ベンダーに対し、ポスト量子暗号への移行を「直ちに加速」し、CNSA 2.0 アルゴリズム群を優先して導入し、暗号への依存関係を棚卸し、ファームウェア署名とハードウェアのセキュリティ保護を更新するよう促した。同日、ホワイトハウス国家サイバー局長室、NSA、CISA の共同声明は、フロンティア AI 企業が開示した発見は「直接的かつ広範な脅威にはならない」としつつ、移行の加速が必要だとした。背景は Anthropic が 11 月 30 日に公開した格子暗号に関する 4 本の論文で、同社の内部研究モデルが発見した量子アルゴリズムは、理論上 ML-KEM / ML-DSA の背後にある格子問題を既知の手法より速く解く。Anthropic と Cloudflare はいずれも、現行のパラメータでは実用的な脅威はないとしている。HN のトップページに掲載され、sift の集計で 454 ポイント。Coinbase はビットコインとイーサリアムへの直接の脅威はないとした。",
+          "title": "NSA がポスト量子暗号への即時移行を促す。ホワイトハウスは AI の暗号発見に「直接の脅威なし」"
+        }
+      },
+      "is_new": false,
+      "level": "must",
+      "links": [
+        "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+        "https://www.theblock.co/news/ecosystems/2026-12-02-nsa-urges-faster-post-quantum-shift-as-crypto-weighs-anthropics-lattice-research-449534",
+        "https://bitcoinmagazine.com/news/white-house-nsa-ai-cryptography-not-threat"
+      ],
+      "sources": [
+        "Hacker News",
+        "NSA",
+        "Google News",
+        "The Block"
+      ],
+      "title": "NSA 发公告：立即转向后量子加密，白宫称 AI 加密发现暂无直接威胁",
+      "plugins": {
+        "momentum": {
+          "score": 46
+        },
+        "tickers": {
+          "entities": [
+            {
+              "type": "ticker",
+              "name": "COIN"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "action": "写 tweet：AI 治理正式进入 2028 大选议题，值得一篇观察 tweet。",
+      "body": "12 月 2 日，参议员伯尼·桑德斯在参议院发言，宣布人工智能为“国家紧急状态”，要求暂停先进 AI 开发并永久禁止超级智能，援引 Geoffrey Hinton 与 Yoshua Bengio 关于人类灭绝风险的警告。他计划 2027 年重新提出《禁止人工超级智能法案》（2026 年 9 月与众议员 Greg Casar 共同提出，编号 S.5493），并提议设立内阁级人工智能部与国会调查。背景是本周一 Altman 与 Brockman 联名发文主张为 AI 设限，Anthropic 将下一模型训练推迟六周；TechCrunch 指出，今年 47 项地方 AI 数据中心公投中仅 1 项支持开发。发言本身不具法律效力，正式紧急状态须由总统宣布。",
+      "i18n": {
+        "en": {
+          "action": "Write a tweet: AI governance is now formally a 2028 election issue — worth an observation tweet.",
+          "body": "On December 2, Senator Bernie Sanders spoke on the Senate floor and declared artificial intelligence a 'national emergency', demanding a pause on advanced AI development and a permanent ban on superintelligence, citing warnings from Geoffrey Hinton and Yoshua Bengio about human-extinction risk. He plans to reintroduce the Ban Artificial Superintelligence Act in 2027 (introduced in September 2026 with Rep. Greg Casar, bill S.5493), and proposes a cabinet-level Department of Artificial Intelligence and a congressional investigation. The backdrop: on Monday, Altman and Brockman jointly proposed limits on AI, and Anthropic delayed training its next model by six weeks. TechCrunch notes that of 47 local AI data-center ballot measures this year, only one favoring development passed. The speech itself has no legal force; a formal emergency must be declared by the president.",
+          "title": "Sanders declares AI a 'national emergency' on the Senate floor"
+        },
+        "ja": {
+          "action": "ツイートを書く。AI ガバナンスが正式に 2028 年大統領選の争点に入った。観察ツイートに値する。",
+          "body": "12 月 2 日、バーニー・サンダース上院議員は上院本会議で演説し、人工知能を「国家非常事態」と宣言し、先端 AI 開発の一時停止とスーパーインテリジェンスの恒久禁止を求め、ジェフリー・ヒントンとヨシュア・ベンジオによる人類絶滅リスクへの警告を引用した。同議員は 2027 年に『人工スーパーインテリジェンス禁止法案』を再提出する計画で、同法案は 2026 年 9 月にグレッグ・キャサー下院議員と共同で提出された（法案番号 S.5493）。閣僚級の人工知能省の新設と議会調査も提案している。背景として、今週月曜日にアルトマンとブロックマンが連名で AI への制限を提案し、Anthropic は次期モデルの学習を 6 週間延期した。TechCrunch によると、今年の AI データセンターに関する地方住民投票 47 件のうち、開発を支持するものが可決したのは 1 件だけだった。演説自体に法的効力はなく、正式な非常事態宣言は大統領が行う必要がある。",
+          "title": "サンダース氏、上院で AI を「国家非常事態」と宣言"
+        }
+      },
+      "is_new": true,
+      "level": "must",
+      "links": [
+        "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
+        "https://decrypt.co/384441/bernie-sanders-ai-national-emergency-demands-ban-superintelligence"
+      ],
+      "sources": [
+        "Axios",
+        "TechCrunch",
+        "The Guardian",
+        "The Hill",
+        "X"
+      ],
+      "title": "桑德斯参议院宣布 AI 为“国家紧急状态”，要求暂停先进 AI、禁绝超级智能",
+      "plugins": {
+        "momentum": {
+          "score": 51
+        }
+      }
+    },
+    {
+      "action": "仅记录，等今日参议院公开听证的新表态。",
+      "body": "黄仁勋赴国会作证出现反转：12 月 1 日近 12 小时闭门质询后，众议员 Greg Meeks 称黄仁勋宣誓承认部分英伟达 AI 芯片被转运至中国，与公司此前多年否认相反；议员还称其承认 Alice Huang 曾有不受监控的设备访问权限，“不知道”成为高频回应；另据其证词，白宫索要舞厅捐款后不久批准了 H200 对华销售。12 月 3 日（今日）参议院银行委员会举行公开听证，总法律顾问 Tim Teter 随后作证。",
+      "i18n": {
+        "en": {
+          "action": "Just record it; wait for today's public Senate hearing for new statements.",
+          "body": "Jensen Huang's congressional testimony took a turn: after nearly 12 hours of closed-door questioning on December 1, Rep. Greg Meeks said Huang admitted under oath that some Nvidia AI chips were diverted to China, reversing years of company denials; lawmakers also said he conceded Alice Huang once had unmonitored access to his devices, and 'I don't know' was among his most frequent responses; per his testimony, the White House approved H200 sales to China shortly after soliciting a ballroom donation. The Senate Banking Committee holds a public hearing today, December 3, with general counsel Tim Teter testifying next.",
+          "title": "Huang reverses himself under oath on chip diversion; public Senate hearing today"
+        },
+        "ja": {
+          "action": "記録のみ。本日の上院公開公聴会での新たな発言を待つ。",
+          "body": "フアン CEO の議会証言が反転した。12 月 1 日の約 12 時間に及ぶ非公開の質疑の後、グレッグ・ミークス下院議員は、フアン氏が宣誓のもとで一部のエヌビディア製 AI チップが中国へ転用されたことを認めたと述べた。同社が長年否定してきた立場の転換だ。議員らによれば、同氏はアリス・フアン氏がかつて同氏のデバイスへ監視なしでアクセスできたことも認め、「分からない」が頻出の回答だったという。証言によれば、ホワイトハウスが舞踏会場への寄付を求めた直後に H200 の対中販売が承認された。12 月 3 日（本日）、上院銀行委員会が公開公聴会を開き、法務責任者のティム・テター氏が次に証言する。",
+          "title": "フアン氏、宣誓のもとでチップ転用を認め方針転換。本日、上院で公開公聴会"
+        }
+      },
+      "is_new": false,
+      "level": "must",
+      "links": [
+        "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
+        "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVkg2bjZIWnRBRHhBR2dUWVNjUkY3a1BrWDN1WUx0V2pGUmhULWQyZUYxcjgzRVctR0lwN29Nc2NxX0xRcHllTlFXZjFIcjBqU3pxbHQ3SFRBZHA1TnVfWHdRNVVQbG5uNmo2MVJhVmZaZ1VTU3pndXJVLUgzV1Z6N3Jfb25aQzVIR2RRMXlObWRBWURPY3VRSjRGVlh5UFUtbERWeHBXUGVybzlBc2c?oc=5"
+      ],
+      "sources": [
+        "Bloomberg",
+        "Yahoo Finance",
+        "TechCrunch",
+        "The Verge"
+      ],
+      "title": "黄仁勋听证会改口：承认部分芯片被转运至中国，今日参议院公开听证",
+      "plugins": {
+        "momentum": {
+          "score": 65
+        },
+        "tickers": {
+          "entities": [
+            {
+              "type": "ticker",
+              "name": "NVDA"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "action": "立项观察：超长上下文 agent 的新工具，等独立评测再跟进。",
+      "body": "12 月 2 日，Subquadratic 发布推理模型 SubQ Savant 1.4：400 万 token 上下文，基于自研稀疏注意力架构（SSA），自报 RULER 13 项任务在 400 万 token 下达 92.6%；定价 $0.10 / $0.50 每百万 tokens（输入/输出），自称比 Sonnet 便宜 20 倍；400 万 token 下首 token 中位 45 秒。已上 Vercel AI Gateway、AWS SageMaker JumpStart 与 Baseten。公司 5 月出隐身，种子轮 $2,900 万，早期注册超 10 万人。",
+      "i18n": {
+        "en": {
+          "action": "Watch as a project idea: a new tool for ultra-long-context agents — wait for independent evaluations before following up.",
+          "body": "On December 2, Subquadratic released the reasoning model SubQ Savant 1.4: a 4-million-token context window built on its in-house sparse-attention architecture (SSA), self-reporting 92.6% across the 13 RULER tasks at the full 4-million-token length. Pricing is $0.10 / $0.50 per million tokens (input/output), claimed to be 20x cheaper than Sonnet; median time to first token is 45 seconds at 4M tokens. It is available on Vercel AI Gateway, AWS SageMaker JumpStart and Baseten. The company emerged from stealth in May with $29 million in seed funding and over 100,000 early-access sign-ups.",
+          "title": "SubQ Savant launches: a 4M-token reasoning model"
+        },
+        "ja": {
+          "action": "プロジェクト候補として観察する。超長コンテキストのエージェント向け新ツール。独立評価を待ってから追う。",
+          "body": "12 月 2 日、Subquadratic は推論モデル SubQ Savant 1.4 を発表した。400 万トークンのコンテキストウィンドウを持ち、自社開発のスパースアテンション機構（SSA）を採用。自社報告では、400 万トークンでの RULER 13 課題で 92.6%。料金は入力 $0.10 / 出力 $0.50（100 万トークンあたり）で、Sonnet より 20 倍安いとしている。400 万トークンでの初回トークンまでの中央値は 45 秒。Vercel AI Gateway、AWS SageMaker JumpStart、Baseten で利用可能。同社は 5 月にステルスから登場し、シードで 2,900 万ドルを調達、早期登録は 10 万人超。",
+          "title": "SubQ Savant 登場。400 万トークンの推論モデル"
+        }
+      },
+      "is_new": true,
+      "level": "must",
+      "links": [
+        "https://subq.ai/",
+        "https://www.businesswire.com/news/home/20261202242554/en/Subquadratic-Releases-SubQ-Savant-Bringing-4-Million-Token-Reasoning-to-Enterprise-AI-at-Practical-Cost",
+        "https://siliconangle.com/2026/12/02/subquadratic-releases-savant-ai-model-to-bring-low-cost-ultra-long-context-reasoning-to-agents/"
+      ],
+      "sources": [
+        "Hacker News",
+        "BusinessWire",
+        "SiliconANGLE",
+        "Vercel"
+      ],
+      "title": "SubQ Savant 发布：400 万 token 上下文推理模型，RULER 92.6%",
+      "plugins": {
+        "momentum": {
+          "score": 46
+        }
+      }
+    },
+    {
+      "action": "写 tweet / 深入研究：等独立基准与本地部署实测再跟进。",
+      "body": "亚马逊开权重模型 Ergo 发布第三天热度不减：Hugging Face likes 从 12 月 2 日晚的 1,001 涨至 1,530，下载 3,035，仍居 HF 热榜前列；r/LocalLLaMA 相关帖 237 评，讨论集中在 2.22TB BF16 权重普通人跑不动；去审查版 Ergo-Uncensored 一日内上架 HF。Bedrock 定价 $1 / $3 每百万 tokens（输入/输出），400+ tok/s；自报 DeepSWE 74.2%（待独立验证）。",
+      "i18n": {
+        "en": {
+          "action": "Write a tweet / dig deeper: wait for independent benchmarks and local-deployment tests before following up.",
+          "body": "Amazon's open-weight model Ergo keeps climbing on its third day: Hugging Face likes rose from 1,001 on the evening of December 2 to 1,530, with 3,035 downloads, still near the top of HF trending; a related r/LocalLLaMA thread has 237 comments, mostly about the 2.22 TB BF16 weights being un-runnable for ordinary users; an uncensored Ergo-Uncensored variant appeared on HF within a day. Bedrock pricing is $1 / $3 per million tokens (input/output) at 400+ tok/s; Amazon reports 74.2% on DeepSWE (awaiting independent verification).",
+          "title": "Amazon Ergo keeps climbing: HF likes 1,001 to 1,530"
+        },
+        "ja": {
+          "action": "ツイートを書く / 深掘りする。独立ベンチマークとローカルでの実行テストを待ってから追う。",
+          "body": "Amazon のオープンウェイトモデル Ergo は、発表 3 日目も勢いが続いている。Hugging Face の likes は 12 月 2 日夕の 1,001 から 1,530 に増え、ダウンロードは 3,035 で、HF のトレンド上位にとどまる。Reddit の r/LocalLLaMA 関連スレッドは 237 コメントで、2.22TB の BF16 重みを一般ユーザーは動かせないという議論が中心。検閲解除版の Ergo-Uncensored は 1 日以内に HF に登場した。Bedrock の料金は入力 $1 / 出力 $3（100 万トークンあたり）で 400 tok/s 超。自社報告の DeepSWE は 74.2%（独立検証待ち）。",
+          "title": "Amazon Ergo、勢い続く。HF の likes が 1,001→1,530"
+        }
+      },
+      "is_new": false,
+      "level": "watch",
+      "links": [
+        "https://huggingface.co/Amazon-FMR/Ergo",
+        "https://www.producthunt.com/products/amazon-ergo"
+      ],
+      "sources": [
+        "Hugging Face",
+        "Reddit",
+        "Product Hunt",
+        "Hacker News"
+      ],
+      "title": "Amazon Ergo 持续发酵：HF likes 1,001→1,530，去审查版一日内出现",
+      "plugins": {
+        "momentum": {
+          "score": 46
+        },
+        "tickers": {
+          "entities": [
+            {
+              "type": "ticker",
+              "name": "AMZN"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "action": "仅记录：SVG 生成走向本地可部署，设计/开发工具链值得留意。",
+      "body": "百度 Unlimited-SVG 继续涨：GitHub stars 从 12 月 2 日晚的 1,682 涨至 1,990（仓库 11 月 25 日创建，8 天），fork 142。该模型把任意 2048×2048 图像重绘为结构化可编辑 SVG，每 token 仅激活约 0.5B 参数，基于 DeepSeek-OCR；HF 模型与 Space、ModelScope 已同步上线，HF ZeroGPU 演示已出。",
+      "i18n": {
+        "en": {
+          "action": "Just record it: SVG generation is going locally deployable — worth watching for the design/dev toolchain.",
+          "body": "Baidu's Unlimited-SVG keeps climbing: GitHub stars rose from 1,682 on the evening of December 2 to 1,990 (the repo was created November 25, 8 days ago), with 142 forks. The model redraws any 2048×2048 image as a structured, editable SVG while activating only about 0.5B parameters per token, built on DeepSeek-OCR. The HF model and Space plus ModelScope are live, and an HF ZeroGPU demo is out.",
+          "title": "Baidu Unlimited-SVG keeps climbing: GitHub stars 1,682 to 1,990"
+        },
+        "ja": {
+          "action": "記録のみ。SVG 生成がローカルで動く方向へ。デザイン／開発ツールチェーンとして注目に値する。",
+          "body": "百度の Unlimited-SVG は上昇が続いている。GitHub のスターは 12 月 2 日夕の 1,682 から 1,990 に増えた（リポジトリは 11 月 25 日作成、8 日目）。フォークは 142。任意の 2048×2048 画像を構造化された編集可能な SVG に描き直すモデルで、トークンあたり約 0.5B パラメータのみを活性化し、DeepSeek-OCR を基盤とする。HF のモデルと Space、ModelScope がそろって公開され、HF の ZeroGPU デモも出ている。",
+          "title": "百度 Unlimited-SVG、上昇続く。GitHub スター 1,682→1,990"
+        }
+      },
+      "is_new": false,
+      "level": "watch",
+      "links": [
+        "https://github.com/baidu/Unlimited-SVG",
+        "https://huggingface.co/baidu/Unlimited-SVG"
+      ],
+      "sources": [
+        "GitHub",
+        "Hugging Face",
+        "sitemaps"
+      ],
+      "title": "百度 Unlimited-SVG 继续涨：GitHub 1,682→1,990 stars",
+      "plugins": {
+        "momentum": {
+          "score": 41
+        }
+      }
+    },
+    {
+      "action": "仅记录：等克雷研究所正式决定。",
+      "body": "黎曼猜想证明声称出现新进展：克雷数学研究所表示，按成文于 AI 时代之前的奖金规则，无法判定这份有 Claude 参与的证明能否获得 100 万美元奖金，尚未作出决定。Nielsen 的针对性质疑仍无回应，奖项仍列未解。BBC 与 The Decoder 同日跟进。",
+      "i18n": {
+        "en": {
+          "action": "Just record it: wait for the Clay Institute's formal decision.",
+          "body": "The Riemann-hypothesis proof claim has a new development: the Clay Mathematics Institute says that under prize rules written before the AI era, it cannot determine whether the Claude-assisted proof qualifies for the $1 million prize, and no decision has been made. Nielsen's targeted challenge remains unanswered, and the prize stays unresolved. The BBC and The Decoder both followed up the same day.",
+          "title": "Riemann prize undecided: Clay Institute says pre-AI rules can't settle it"
+        },
+        "ja": {
+          "action": "記録のみ。クレイ研究所の正式な決定を待つ。",
+          "body": "リーマン予想の証明主張に新たな動き。クレイ数学研究所は、AI 時代以前に作られた賞の規則では、Claude が関与したこの証明が 100 万ドルの賞金対象になるか判断できず、まだ決定していないと述べた。ニールセンの的を絞った疑問への回答は依然なく、賞は未解決のまま。BBC と The Decoder が同日、続報を出した。",
+          "title": "リーマン予想の賞金、未決。クレイ研究所「AI 以前の規則では判断できない」"
+        }
+      },
+      "is_new": false,
+      "level": "watch",
+      "links": [
+        "https://the-decoder.com/pre-ai-prize-rules-leave-the-clay-mathematics-institute-unsure-who-gets-1-million-for-the-riemann-proof/"
+      ],
+      "sources": [
+        "BBC",
+        "The Decoder",
+        "Google News"
+      ],
+      "title": "黎曼猜想奖金归属未决：克雷研究所称按旧规则无法判定",
+      "plugins": {
+        "momentum": {
+          "score": 41
+        }
+      }
+    },
+    {
+      "action": "仅记录：单源新面孔，成绩未经独立验证。",
+      "body": "Hugging Face 新面孔 Lumine2：9.7B 参数游戏 agent，基于 Qwen3.5-9B，看 720p 屏幕画面、每 200ms 输出一次键鼠操作；自称 23.7 小时通关《赛博朋克 2077》主线。仅 HF 单源，成绩未经独立验证。",
+      "i18n": {
+        "en": {
+          "action": "Just record it: a single-source new face, with unverified claims.",
+          "body": "New face on Hugging Face, Lumine2: a 9.7B-parameter game agent built on Qwen3.5-9B that watches 720p screenshots and outputs one keyboard/mouse action every 200 ms; it claims to have completed the Cyberpunk 2077 main story in 23.7 hours. Single-source (HF only), with no independent verification of the claim.",
+          "title": "Lumine2: a game-playing agent that watches the screen"
+        },
+        "ja": {
+          "action": "記録のみ。単一ソースの新顔で、成績は未検証。",
+          "body": "Hugging Face の新顔 Lumine2。Qwen3.5-9B を基盤とする 9.7B パラメータのゲームエージェントで、720p の画面を見て 200ms ごとにキーボード／マウス操作を 1 回出力する。『サイバーパンク 2077』のメインストーリーを 23.7 時間でクリアしたと自称している。HF 単一ソースで、成績は独立検証されていない。",
+          "title": "Lumine2。画面を見てゲームを遊ぶエージェント"
+        }
+      },
+      "is_new": true,
+      "level": "echo",
+      "links": [
+        "https://huggingface.co/LumineResearch/Lumine2"
+      ],
+      "sources": [
+        "Hugging Face"
+      ],
+      "title": "Lumine2：看屏玩游戏的 agent，自称 23.7 小时通关《赛博朋克 2077》",
+      "plugins": {
+        "momentum": {
+          "score": 31
+        }
+      }
+    }
+  ]
+}
