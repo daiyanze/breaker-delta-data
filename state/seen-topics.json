@@ -3193,7 +3193,7 @@
     {
       "name": "黄仁勋复职",
       "first_seen": "2026-11-24",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-02",
       "sources": [
         "Hacker News",
         "CNBC",
@@ -3215,7 +3215,11 @@
         "Yahoo Finance",
         "WSJ",
         "NY Post",
-        "Al Jazeera"
+        "Al Jazeera",
+        "Bloomberg",
+        "Business Standard",
+        "Moneycontrol",
+        "NYT"
       ],
       "history": [
         {
@@ -3248,6 +3252,10 @@
         },
         {
           "date": "2026-12-01",
+          "grade": "must"
+        },
+        {
+          "date": "2026-12-02",
           "grade": "must"
         }
       ],
@@ -5227,7 +5235,7 @@
     {
       "name": "Amazon Ergo",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-02",
       "sources": [
         "Hacker News",
         "Hugging Face",
@@ -5237,11 +5245,19 @@
         "CNBC",
         "Reuters",
         "Axios",
-        "The Decoder"
+        "The Decoder",
+        "Product Hunt",
+        "Reddit",
+        "Artificial Analysis",
+        "Latent Space"
       ],
       "history": [
         {
           "date": "2026-12-01",
+          "grade": "must"
+        },
+        {
+          "date": "2026-12-02",
           "grade": "must"
         }
       ],
@@ -5332,6 +5348,139 @@
         "result": null,
         "checked_on": null,
         "_first_seen": "2026-12-01"
+      }
+    },
+    {
+      "name": "巴菲特去世",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "sources": [
+        "Hacker News",
+        "Reuters",
+        "WSJ",
+        "CNN",
+        "Wikipedia"
+      ],
+      "history": [
+        {
+          "date": "2026-12-02",
+          "grade": "must"
+        }
+      ],
+      "review": {
+        "due": null,
+        "result": null,
+        "checked_on": null,
+        "_first_seen": "2026-12-02"
+      }
+    },
+    {
+      "name": "OpenAI 融资遇阻",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "sources": [
+        "Financial Times",
+        "CoinDesk",
+        "The Decoder",
+        "Bloomberg"
+      ],
+      "history": [
+        {
+          "date": "2026-12-02",
+          "grade": "must"
+        }
+      ],
+      "review": {
+        "due": null,
+        "result": null,
+        "checked_on": null,
+        "_first_seen": "2026-12-02"
+      }
+    },
+    {
+      "name": "SpaceX 与特斯拉合并谈判",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "sources": [
+        "WSJ",
+        "Bloomberg",
+        "SatNews"
+      ],
+      "history": [
+        {
+          "date": "2026-12-02",
+          "grade": "watch"
+        }
+      ],
+      "review": {
+        "due": null,
+        "result": null,
+        "checked_on": null,
+        "_first_seen": "2026-12-02"
+      }
+    },
+    {
+      "name": "百度 Unlimited-SVG",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "sources": [
+        "GitHub",
+        "Hugging Face",
+        "sitemaps"
+      ],
+      "history": [
+        {
+          "date": "2026-12-02",
+          "grade": "watch"
+        }
+      ],
+      "review": {
+        "due": null,
+        "result": null,
+        "checked_on": null,
+        "_first_seen": "2026-12-02"
+      }
+    },
+    {
+      "name": "Ty 1.0",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "sources": [
+        "Hacker News"
+      ],
+      "history": [
+        {
+          "date": "2026-12-02",
+          "grade": "echo"
+        }
+      ],
+      "review": {
+        "due": null,
+        "result": null,
+        "checked_on": null,
+        "_first_seen": "2026-12-02"
+      }
+    },
+    {
+      "name": "CellGemma",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "sources": [
+        "Google DeepMind",
+        "Hacker News",
+        "Hugging Face"
+      ],
+      "history": [
+        {
+          "date": "2026-12-02",
+          "grade": "echo"
+        }
+      ],
+      "review": {
+        "due": null,
+        "result": null,
+        "checked_on": null,
+        "_first_seen": "2026-12-02"
       }
     }
   ]

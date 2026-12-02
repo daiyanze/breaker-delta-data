@@ -1045,3 +1045,43 @@
 - Steam Next Fest 取消 | 2026-12-01 晚报 | 2026-12-02 早报 | — | 🌀→凉（本期未见） | 待复盘
 - 其余在册话题 | 各首次发现时间见上文 | 2026-12-02 早报 | 见上文 | 平，无新动静（Gemini 4 Carbon/Hydrogen、Claude Fable 5.2 / Mythos 5.2、Gemini Decisions API、美国空军 Cloud One 入侵、洛杉矶学区封杀谷歌 AI 功能、Nvidia 暂停向东南亚发货 AI 服务器、Claude Opus 5.6 A/B 测试传闻、MiniMax H3-Image、Qwen4-Max Preview、GLM-5.4、HD Moore 金丝雀实验、美国收紧 AI 芯片远程访问管制、加州总检察长起诉 OpenAI、美国多家大银行在线服务中断、弗吉尼亚与俄勒冈两州起诉 SpaceX、Shirudo、Replit Missions、亚马逊收购 Decart、Claude Artifacts 桌面应用、MCP、Ternary Bonsai 2.5、Epochal、Check Point 入侵、Ladybird、Kagi Mail、Claude Ship、Tidal 禁 AI 生成音乐、Meta Muse 进 Instagram DM、Pax by Pydantic、NVIDIA Nemotron-Labs-Image-30B-A3B、苹果 DepthPro2/FastFrames-L、Upstage Solar 4.5、SenseNova-Loop-9B、FBI 警告 Artex AI 黑客工具、Moat、Google Workspace MCP 服务器、受限 Blackwell 芯片现身上海数据中心 未见新消息） | 待复盘
 - 本期观察到但未入选正文 | 2026-12-02 早报 | 2026-12-02 早报 | Hacker News, Hugging Face, The Decoder, OpenAI 官方博客, Google DeepMind, Wikipedia | —（Ty 1.0：HN 256 分/60 评，Astral Python 类型检查器 1.0，单源；Fake Meta Ads Manager 应用：HN 386 分/161 评，单源；Nvidia Nemotron 4 Super：2027 年初发布，The Decoder/AI 综述，单源；OpenAI 与 AWS 扩大合作：OpenAI 官方博客 12 月 1 日，单源；Google DeepMind CellGemma：HN 112 分/22 评，细胞反应预测开源模型，单源；AllenAI DR Tulu 2：HF 博客 12 月 1 日，开源深度研究 agent，单源；西班牙大选：维基热读第 4，320,967 浏览，社会观察；Michael Caine 去世：HN 210 分/108 评，维基“Deaths in 2026”第 9；Gemini 4 Neon：DeepMind 博客为 11 月 18 日旧发布，非新品；Qwen4-4B/27B/35B 在多个推理引擎现身，Reddit 单源，见昨日晚报） | 待复盘
+
+## 2026-12-02 晚报（18:00 JST）
+- 巴菲特去世 | 2026-12-02 晚报 | 2026-12-02 晚报 | Hacker News, Reuters, WSJ, CNN, Wikipedia | 🆕🔥（12 月 1 日伯克希尔宣布巴菲特去世，96 岁，“安详离世”，未公布死因；HN 1,765 分/658 评居榜首；维基热读第 7，339,423 浏览；同日迈克尔·凯恩去世，维基第 2，2,148,566 浏览） | 待复盘
+- Amazon Ergo | 2026-12-02 早报 | 2026-12-02 晚报 | Hacker News, Hugging Face, Product Hunt, Reddit, Artificial Analysis, Latent Space | 🔥→🔥（涨：HN 372→1,435 分/173→579 评；HF likes 411→1,001；登 Product Hunt；Artificial Analysis 智力指数 38，美国开权重第一；Reddit r/LocalLLaMA 帖活跃度 399） | 待复盘
+- OpenAI 融资遇阻 | 2026-12-02 晚报 | 2026-12-02 晚报 | Financial Times, CoinDesk, The Decoder, Bloomberg | 🆕🔥（FT 12 月 1 日：$20B 轮难产，估值 $1.25T，9 月目标 $30B/$1.4T+；上季运营亏损约 $13.5B，Anthropic 仅 $5.67 亿；IPO 推迟至 2027 上半年；彭博称已认购约 $11B） | 待复盘
+- 黄仁勋复职 | 2026-11-24 早报 | 2026-12-02 晚报 | Bloomberg, Business Standard, Moneycontrol, NYT | 🔥→🔥（涨/反转：11 小时闭门质询后，Meeks 称其宣誓承认部分芯片被转运至中国，与此前否认相反；《经济时报》转述称未明确是否为英伟达芯片；Mast 称“蓄意视而不见”；另称白宫索要舞厅捐款后不久批准 H200 对华销售；12 月 3 日参议院公开听证） | 待复盘
+- SpaceX 与特斯拉合并谈判 | 2026-12-02 晚报 | 2026-12-02 晚报 | WSJ, Bloomberg, SatNews | 🆕👀（WSJ 11 月 29–30 日：全股票合并，合计约 $3.4T，或年底前达成协议；换股比例等未定，需多数股东支持；特斯拉股东大会 12 月 3 日） | 待复盘
+- 百度 Unlimited-SVG | 2026-12-02 晚报 | 2026-12-02 晚报 | GitHub, Hugging Face, sitemaps | 🆕👀（GitHub 1,682 stars，7 天日均约 240；HF likes 1,050、下载 206；目录站同日收录） | 待复盘
+- Ty 1.0 | 2026-12-02 晚报 | 2026-12-02 晚报 | Hacker News | 🆕🌀（HN 582 分/133 评，早报 256 分/60 评：Astral 发布 Python 类型检查器 1.0，号称快 24 倍；单源） | 待复盘
+- CellGemma | 2026-12-02 晚报 | 2026-12-02 晚报 | Google DeepMind, Hacker News, Hugging Face | 🆕🌀（DeepMind 12 月 1 日博客：开源细胞反应预测模型；HN 235 分/71 评；HF 新面孔） | 待复盘
+- Anthropic 暂停前沿模型发布 + 后量子加密公告将至 | 2026-12-01 早报 | 2026-12-02 晚报 | BBC, Hacker News | 🔥→🔥（涨：BBC 跟进称 Anthropic 称发现理论弱点；argmin 长文 Cryptopocalypse HN 590 分/315 评讨论） | 待复盘
+- GLM-5.4 | 2026-11-24 早报 | 2026-12-02 晚报 | OpenRouter | 🔥→🔥（涨：12 月 2 日上架 OpenRouter，$1.4/$4.4 每百万 tokens；权重是否已公开说法不一，暂不采信） | 待复盘
+- ATProto Spaces 公开 beta | 2026-12-02 早报 | 2026-12-02 晚报 | Hacker News | 🌀→🌀（涨：HN 80→316 分/29→136 评） | 待复盘
+- Character.AI 拍卖用户聊天记录 | 2026-11-27 早报 | 2026-12-02 晚报 | TechCrunch | 👀→👀（涨/落地：TechCrunch 称破产的 Character.AI 拟以 $10M 将用户数据售予匿名竞标者；出售听证会 12 月 7–8 日） | 待复盘
+- 加拿大政府遭 AI 辅助网络入侵 | 2026-12-01 晚报 | 2026-12-02 晚报 | NYT | 👀→👀（涨：NYT 跟进，加拿大警告可能暂停部分在线服务） | 待复盘
+- Nvdriver | 2026-12-01 早报 | 2026-12-02 晚报 | GitHub | 👀→👀（涨：GitHub 3,755→4,679 stars，4 天日均约 1,170） | 待复盘
+- Leonida | 2026-11-22 早报 | 2026-12-02 晚报 | GitHub | 👀→👀（涨：xcl 8,953→8,983；portwatch-vi 8,059→8,110；mandy 4,291→4,730；opengame 4,505→4,733） | 待复盘
+- Anthropic IPO | 2026-11-11 试点早报 | 2026-12-02 晚报 | Financial Times | 👀→👀（平：FT 称现市值约 $1.4T；本期未见新收盘数字） | 待复盘
+- fast-anything | 2026-11-23 早报 | 2026-12-02 晚报 | GitHub | 👀→👀（微涨：5,304→5,383 stars，10 天日均约 538） | 待复盘
+- llm.asm | 2026-11-28 晚报 | 2026-12-02 晚报 | GitHub | 👀→👀（微涨：4,541→4,658 stars，7 天日均约 665） | 待复盘
+- f-ck_data_brokers | 2026-11-30 早报 | 2026-12-02 晚报 | GitHub | 🌱→🌱（涨：3,567→3,833 stars，5 天日均约 767） | 待复盘
+- Qwen3.8 模型家族 | 2026-11-13 早报 | 2026-12-02 晚报 | Hugging Face | 👀→👀（微涨：Qwen3.8-27B likes 22,223→22,249，下载 4,953,420 未动） | 待复盘
+- DeepSeek dsh-superagent + V4.1-Flash-1017 | 2026-11-12 晚报 | 2026-12-02 晚报 | Hugging Face | 🔥→🔥（微涨：V4.1-Flash-1017 likes 7,044→7,063，下载 559,637 未动） | 待复盘
+- Thinking Machines Lab Inkling 2 Mini | 2026-11-21 早报 | 2026-12-02 晚报 | Hugging Face | 👀→👀（微涨：HF likes 7,130→7,195，下载 264,829 未动） | 待复盘
+- Meta Muse Charm | 2026-12-02 早报 | 2026-12-02 晚报 | — | 👀→👀（平：本期未见新消息；12 月 3 日进门店） | 待复盘
+- Google Search 变个人 AI agent | 2026-12-02 早报 | 2026-12-02 晚报 | — | 👀→👀（平：本期未见新消息） | 待复盘
+- Cloudflare Clairic 开源权重 | 2026-12-02 早报 | 2026-12-02 晚报 | — | 🌀→🌀（平：本期未见新消息） | 待复盘
+- Anthropic 暂停开发者账号 | 2026-12-02 早报 | 2026-12-02 晚报 | — | 🌀→🌀（平：本期未见回应） | 待复盘
+- GPT-6.2 Astra and Sol | 2026-11-18 早报 | 2026-12-02 晚报 | — | 🔥→🔥（平：本期未见新消息） | 待复盘
+- StepFun Step 5 | 2026-12-01 晚报 | 2026-12-02 晚报 | — | 🔥→🔥（平：本期未见新消息） | 待复盘
+- Cursor 改名 Grok Build | 2026-12-01 早报 | 2026-12-02 晚报 | — | 🔥→🔥（平：无新消息，12 月 7 日切换在即） | 待复盘
+- AWS Quick Docs/Sheets/Slides | 2026-12-01 早报 | 2026-12-02 晚报 | — | 🔥→🔥（平：无新消息） | 待复盘
+- Mistral Clipstral | 2026-12-01 晚报 | 2026-12-02 晚报 | — | 👀→👀（平：本期未见新消息） | 待复盘
+- Claude「暗中破坏 ML 研究」指控 | 2026-11-28 早报 | 2026-12-02 晚报 | — | 🔥→🔥（平：本期未见新进展） | 待复盘
+- 「Factoring in P」传闻 | 2026-11-26 早报 | 2026-12-02 晚报 | — | 🔥→🔥（平：本期未见新证据，Nielsen 质疑仍无回应，克雷仍列未解） | 待复盘
+- 黎曼猜想证明声称（Claude 参与） | 2026-11-21 早报 | 2026-12-02 晚报 | — | 👀→👀（平：本期未见新消息） | 待复盘
+- Claude 找到矮行星候选 | 2026-11-30 晚报 | 2026-12-02 晚报 | — | 🔥→🔥（平：本期未见新消息） | 待复盘
+- rust-anything | 2026-11-19 早报 | 2026-12-02 晚报 | — | 👀→👀（平：未见于本期 GitHub 榜单） | 待复盘
+- 其余在册话题 | 各首次发现时间见上文 | 2026-12-02 晚报 | 见上文 | 平，无新动静（Gemini 4 Carbon/Hydrogen、Claude Fable 5.2 / Mythos 5.2、Gemini Decisions API、美国空军 Cloud One 入侵、洛杉矶学区封杀谷歌 AI 功能、Nvidia 暂停向东南亚发货 AI 服务器、Claude Opus 5.6 A/B 测试传闻、MiniMax H3-Image、Qwen4-Max Preview、HD Moore 金丝雀实验、美国收紧 AI 芯片远程访问管制、加州总检察长起诉 OpenAI、美国多家大银行在线服务中断、弗吉尼亚与俄勒冈两州起诉 SpaceX、Shirudo、Replit Missions、亚马逊收购 Decart、Claude Artifacts 桌面应用、MCP、Ternary Bonsai 2.5、Epochal、Check Point 入侵、Ladybird、Kagi Mail、Claude Ship、Tidal 禁 AI 生成音乐、Meta Muse 进 Instagram DM、Pax by Pydantic、NVIDIA Nemotron-Labs-Image-30B-A3B、苹果 DepthPro2/FastFrames-L、Upstage Solar 4.5、SenseNova-Loop-9B、FBI 警告 Artex AI 黑客工具、Moat、Google Workspace MCP 服务器、受限 Blackwell 芯片现身上海数据中心 未见新消息） | 待复盘
+- 本期观察到但未入选正文 | 2026-12-02 晚报 | 2026-12-02 晚报 | GitHub, Hugging Face, Hacker News, Reddit, Google News, The Context | —（xnulinux：4,961 stars，11 天日均约 451，单源，11 月 28 日以来持续涨；100x-engineer-skill：3,399 stars，8 天日均约 425，前 Cursor 工程师的 agent skill，单源；Reloc：4,561 stars，6 天日均约 760，iOS 定位模拟器，单源；Caveling-2-Mini：HN 122 分/16 评 + HF 新面孔，Inkling-2-Mini 微调；opengame：4,733 stars，6 天日均约 789，单源；agy-fast：3,214 stars，13 天日均约 247，Antigravity MCP 加速插件，单源；KuroCat：2,499 stars，10 天日均约 250，桌面打字猫，单源；Reims-Go：1,638 stars，3 天日均约 546，Windows 上带图形加速的 macOS 虚拟机，单源；DR Tulu 2：AllenAI 开源深度研究 agent，4B 参数，HF 博客单源；Nvidia Vera Rubin EC2 P7 上线：NVIDIA 新闻中心 + Google News，细节仍少；Cyber Monday 网购 $156 亿创纪录，单源；美国父母起诉谷歌要求学校停用 Gemini，Guardian 单源；Advent of Code 2026：HN 518 分/572 评，年度活动非新品） | 待复盘

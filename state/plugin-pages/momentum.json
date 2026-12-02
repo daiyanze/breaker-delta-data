@@ -34,26 +34,26 @@
             },
             {
               "label": {
-                "zh": "#2 黄仁勋 / Nvidia 风波",
-                "en": "#2 黄仁勋 / Nvidia 风波",
-                "ja": "#2 黄仁勋 / Nvidia 风波"
-              },
-              "format": {
-                "zh": "动量 74 · 浪高 184",
-                "en": "Momentum 74 · heat 184",
-                "ja": "勢い 74 · 浪高 184"
-              }
-            },
-            {
-              "label": {
-                "zh": "#3 GPT-6 Astra 主导标准模型格点证明：50 年难题出现新解法",
-                "en": "#3 GPT-6 Astra 主导标准模型格点证明：50 年难题出现新解法",
-                "ja": "#3 GPT-6 Astra 主导标准模型格点证明：50 年难题出现新解法"
+                "zh": "#2 GPT-6 Astra 主导标准模型格点证明：50 年难题出现新解法",
+                "en": "#2 GPT-6 Astra 主导标准模型格点证明：50 年难题出现新解法",
+                "ja": "#2 GPT-6 Astra 主导标准模型格点证明：50 年难题出现新解法"
               },
               "format": {
                 "zh": "动量 66 · 浪高 126",
                 "en": "Momentum 66 · heat 126",
                 "ja": "勢い 66 · 浪高 126"
+              }
+            },
+            {
+              "label": {
+                "zh": "#3 黄仁勋 / Nvidia 风波",
+                "en": "#3 黄仁勋 / Nvidia 风波",
+                "ja": "#3 黄仁勋 / Nvidia 风波"
+              },
+              "format": {
+                "zh": "动量 65 · 浪高 156",
+                "en": "Momentum 65 · heat 156",
+                "ja": "勢い 65 · 浪高 156"
               }
             },
             {
@@ -166,9 +166,21 @@
             },
             {
               "label": {
-                "zh": "#13 Meta Muse Charm $299 开售：只能让 Muse agent 自己下单买",
-                "en": "#13 Meta Muse Charm $299 开售：只能让 Muse agent 自己下单买",
-                "ja": "#13 Meta Muse Charm $299 开售：只能让 Muse agent 自己下单买"
+                "zh": "#13 Amazon Ergo 持续发酵：HN 1,435 分，美国开权重评分第一",
+                "en": "#13 Amazon Ergo 持续发酵：HN 1,435 分，美国开权重评分第一",
+                "ja": "#13 Amazon Ergo 持续发酵：HN 1,435 分，美国开权重评分第一"
+              },
+              "format": {
+                "zh": "动量 56 · 浪高 204",
+                "en": "Momentum 56 · heat 204",
+                "ja": "勢い 56 · 浪高 204"
+              }
+            },
+            {
+              "label": {
+                "zh": "#14 Meta Muse Charm $299 开售：只能让 Muse agent 自己下单买",
+                "en": "#14 Meta Muse Charm $299 开售：只能让 Muse agent 自己下单买",
+                "ja": "#14 Meta Muse Charm $299 开售：只能让 Muse agent 自己下单买"
               },
               "format": {
                 "zh": "动量 56 · 浪高 199",
@@ -178,9 +190,9 @@
             },
             {
               "label": {
-                "zh": "#14 Claude Artifacts 变桌面 App：11 月 24 日上线“Install as app”，X 官方帖 9 小时 4.6 万赞",
-                "en": "#14 Claude Artifacts 变桌面 App：11 月 24 日上线“Install as app”，X 官方帖 9 小时 4.6 万赞",
-                "ja": "#14 Claude Artifacts 变桌面 App：11 月 24 日上线“Install as app”，X 官方帖 9 小时 4.6 万赞"
+                "zh": "#15 Claude Artifacts 变桌面 App：11 月 24 日上线“Install as app”，X 官方帖 9 小时 4.6 万赞",
+                "en": "#15 Claude Artifacts 变桌面 App：11 月 24 日上线“Install as app”，X 官方帖 9 小时 4.6 万赞",
+                "ja": "#15 Claude Artifacts 变桌面 App：11 月 24 日上线“Install as app”，X 官方帖 9 小时 4.6 万赞"
               },
               "format": {
                 "zh": "动量 56 · 浪高 196",
@@ -190,9 +202,9 @@
             },
             {
               "label": {
-                "zh": "#15 哈佛研究：美国 403 个超大规模数据中心用电约等于密歇根州全年",
-                "en": "#15 哈佛研究：美国 403 个超大规模数据中心用电约等于密歇根州全年",
-                "ja": "#15 哈佛研究：美国 403 个超大规模数据中心用电约等于密歇根州全年"
+                "zh": "#16 哈佛研究：美国 403 个超大规模数据中心用电约等于密歇根州全年",
+                "en": "#16 哈佛研究：美国 403 个超大规模数据中心用电约等于密歇根州全年",
+                "ja": "#16 哈佛研究：美国 403 个超大规模数据中心用电约等于密歇根州全年"
               },
               "format": {
                 "zh": "动量 56 · 浪高 191",
@@ -202,9 +214,9 @@
             },
             {
               "label": {
-                "zh": "#16 黎曼猜想：WIRED、经济学人、Ars 新一波报道，Alpöge 承认发布失误",
-                "en": "#16 黎曼猜想：WIRED、经济学人、Ars 新一波报道，Alpöge 承认发布失误",
-                "ja": "#16 黎曼猜想：WIRED、经济学人、Ars 新一波报道，Alpöge 承认发布失误"
+                "zh": "#17 黎曼猜想：WIRED、经济学人、Ars 新一波报道，Alpöge 承认发布失误",
+                "en": "#17 黎曼猜想：WIRED、经济学人、Ars 新一波报道，Alpöge 承认发布失误",
+                "ja": "#17 黎曼猜想：WIRED、经济学人、Ars 新一波报道，Alpöge 承认发布失误"
               },
               "format": {
                 "zh": "动量 56 · 浪高 186",
@@ -214,9 +226,9 @@
             },
             {
               "label": {
-                "zh": "#17 OpenAI 反诉苹果：指控窃取商业秘密、胁迫供应商",
-                "en": "#17 OpenAI 反诉苹果：指控窃取商业秘密、胁迫供应商",
-                "ja": "#17 OpenAI 反诉苹果：指控窃取商业秘密、胁迫供应商"
+                "zh": "#18 OpenAI 反诉苹果：指控窃取商业秘密、胁迫供应商",
+                "en": "#18 OpenAI 反诉苹果：指控窃取商业秘密、胁迫供应商",
+                "ja": "#18 OpenAI 反诉苹果：指控窃取商业秘密、胁迫供应商"
               },
               "format": {
                 "zh": "动量 51 · 浪高 217",
@@ -226,9 +238,9 @@
             },
             {
               "label": {
-                "zh": "#18 ChatGPT Wallet：Agent 开始替你花钱",
-                "en": "#18 ChatGPT Wallet：Agent 开始替你花钱",
-                "ja": "#18 ChatGPT Wallet：Agent 开始替你花钱"
+                "zh": "#19 ChatGPT Wallet：Agent 开始替你花钱",
+                "en": "#19 ChatGPT Wallet：Agent 开始替你花钱",
+                "ja": "#19 ChatGPT Wallet：Agent 开始替你花钱"
               },
               "format": {
                 "zh": "动量 51 · 浪高 209",
@@ -238,26 +250,14 @@
             },
             {
               "label": {
-                "zh": "#19 AWS Quick 推出 AI 原生 Docs/Sheets/Slides，挑战 Microsoft 365",
-                "en": "#19 AWS Quick 推出 AI 原生 Docs/Sheets/Slides，挑战 Microsoft 365",
-                "ja": "#19 AWS Quick 推出 AI 原生 Docs/Sheets/Slides，挑战 Microsoft 365"
+                "zh": "#20 AWS Quick 推出 AI 原生 Docs/Sheets/Slides，挑战 Microsoft 365",
+                "en": "#20 AWS Quick 推出 AI 原生 Docs/Sheets/Slides，挑战 Microsoft 365",
+                "ja": "#20 AWS Quick 推出 AI 原生 Docs/Sheets/Slides，挑战 Microsoft 365"
               },
               "format": {
                 "zh": "动量 51 · 浪高 209",
                 "en": "Momentum 51 · heat 209",
                 "ja": "勢い 51 · 浪高 209"
-              }
-            },
-            {
-              "label": {
-                "zh": "#20 Shirudo：OpenAI 与 Cisco 开源 eBPF 安全运行时，agent 写“盾”挡漏洞",
-                "en": "#20 Shirudo：OpenAI 与 Cisco 开源 eBPF 安全运行时，agent 写“盾”挡漏洞",
-                "ja": "#20 Shirudo：OpenAI 与 Cisco 开源 eBPF 安全运行时，agent 写“盾”挡漏洞"
-              },
-              "format": {
-                "zh": "动量 51 · 浪高 187",
-                "en": "Momentum 51 · heat 187",
-                "ja": "勢い 51 · 浪高 187"
               }
             }
           ]
@@ -291,26 +291,26 @@
             },
             {
               "label": {
-                "zh": "#2 黄仁勋 / Nvidia 风波",
-                "en": "#2 黄仁勋 / Nvidia 风波",
-                "ja": "#2 黄仁勋 / Nvidia 风波"
-              },
-              "format": {
-                "zh": "动量 74 · 浪高 184",
-                "en": "Momentum 74 · heat 184",
-                "ja": "勢い 74 · 浪高 184"
-              }
-            },
-            {
-              "label": {
-                "zh": "#3 GPT-6 Astra 主导标准模型格点证明：50 年难题出现新解法",
-                "en": "#3 GPT-6 Astra 主导标准模型格点证明：50 年难题出现新解法",
-                "ja": "#3 GPT-6 Astra 主导标准模型格点证明：50 年难题出现新解法"
+                "zh": "#2 GPT-6 Astra 主导标准模型格点证明：50 年难题出现新解法",
+                "en": "#2 GPT-6 Astra 主导标准模型格点证明：50 年难题出现新解法",
+                "ja": "#2 GPT-6 Astra 主导标准模型格点证明：50 年难题出现新解法"
               },
               "format": {
                 "zh": "动量 66 · 浪高 126",
                 "en": "Momentum 66 · heat 126",
                 "ja": "勢い 66 · 浪高 126"
+              }
+            },
+            {
+              "label": {
+                "zh": "#3 黄仁勋 / Nvidia 风波",
+                "en": "#3 黄仁勋 / Nvidia 风波",
+                "ja": "#3 黄仁勋 / Nvidia 风波"
+              },
+              "format": {
+                "zh": "动量 65 · 浪高 156",
+                "en": "Momentum 65 · heat 156",
+                "ja": "勢い 65 · 浪高 156"
               }
             },
             {
@@ -423,9 +423,21 @@
             },
             {
               "label": {
-                "zh": "#13 Meta Muse Charm $299 开售：只能让 Muse agent 自己下单买",
-                "en": "#13 Meta Muse Charm $299 开售：只能让 Muse agent 自己下单买",
-                "ja": "#13 Meta Muse Charm $299 开售：只能让 Muse agent 自己下单买"
+                "zh": "#13 Amazon Ergo 持续发酵：HN 1,435 分，美国开权重评分第一",
+                "en": "#13 Amazon Ergo 持续发酵：HN 1,435 分，美国开权重评分第一",
+                "ja": "#13 Amazon Ergo 持续发酵：HN 1,435 分，美国开权重评分第一"
+              },
+              "format": {
+                "zh": "动量 56 · 浪高 204",
+                "en": "Momentum 56 · heat 204",
+                "ja": "勢い 56 · 浪高 204"
+              }
+            },
+            {
+              "label": {
+                "zh": "#14 Meta Muse Charm $299 开售：只能让 Muse agent 自己下单买",
+                "en": "#14 Meta Muse Charm $299 开售：只能让 Muse agent 自己下单买",
+                "ja": "#14 Meta Muse Charm $299 开售：只能让 Muse agent 自己下单买"
               },
               "format": {
                 "zh": "动量 56 · 浪高 199",
@@ -435,9 +447,9 @@
             },
             {
               "label": {
-                "zh": "#14 Claude Artifacts 变桌面 App：11 月 24 日上线“Install as app”，X 官方帖 9 小时 4.6 万赞",
-                "en": "#14 Claude Artifacts 变桌面 App：11 月 24 日上线“Install as app”，X 官方帖 9 小时 4.6 万赞",
-                "ja": "#14 Claude Artifacts 变桌面 App：11 月 24 日上线“Install as app”，X 官方帖 9 小时 4.6 万赞"
+                "zh": "#15 Claude Artifacts 变桌面 App：11 月 24 日上线“Install as app”，X 官方帖 9 小时 4.6 万赞",
+                "en": "#15 Claude Artifacts 变桌面 App：11 月 24 日上线“Install as app”，X 官方帖 9 小时 4.6 万赞",
+                "ja": "#15 Claude Artifacts 变桌面 App：11 月 24 日上线“Install as app”，X 官方帖 9 小时 4.6 万赞"
               },
               "format": {
                 "zh": "动量 56 · 浪高 196",
@@ -447,9 +459,9 @@
             },
             {
               "label": {
-                "zh": "#15 哈佛研究：美国 403 个超大规模数据中心用电约等于密歇根州全年",
-                "en": "#15 哈佛研究：美国 403 个超大规模数据中心用电约等于密歇根州全年",
-                "ja": "#15 哈佛研究：美国 403 个超大规模数据中心用电约等于密歇根州全年"
+                "zh": "#16 哈佛研究：美国 403 个超大规模数据中心用电约等于密歇根州全年",
+                "en": "#16 哈佛研究：美国 403 个超大规模数据中心用电约等于密歇根州全年",
+                "ja": "#16 哈佛研究：美国 403 个超大规模数据中心用电约等于密歇根州全年"
               },
               "format": {
                 "zh": "动量 56 · 浪高 191",
@@ -459,9 +471,9 @@
             },
             {
               "label": {
-                "zh": "#16 黎曼猜想：WIRED、经济学人、Ars 新一波报道，Alpöge 承认发布失误",
-                "en": "#16 黎曼猜想：WIRED、经济学人、Ars 新一波报道，Alpöge 承认发布失误",
-                "ja": "#16 黎曼猜想：WIRED、经济学人、Ars 新一波报道，Alpöge 承认发布失误"
+                "zh": "#17 黎曼猜想：WIRED、经济学人、Ars 新一波报道，Alpöge 承认发布失误",
+                "en": "#17 黎曼猜想：WIRED、经济学人、Ars 新一波报道，Alpöge 承认发布失误",
+                "ja": "#17 黎曼猜想：WIRED、经济学人、Ars 新一波报道，Alpöge 承认发布失误"
               },
               "format": {
                 "zh": "动量 56 · 浪高 186",
@@ -471,9 +483,9 @@
             },
             {
               "label": {
-                "zh": "#17 OpenAI 反诉苹果：指控窃取商业秘密、胁迫供应商",
-                "en": "#17 OpenAI 反诉苹果：指控窃取商业秘密、胁迫供应商",
-                "ja": "#17 OpenAI 反诉苹果：指控窃取商业秘密、胁迫供应商"
+                "zh": "#18 OpenAI 反诉苹果：指控窃取商业秘密、胁迫供应商",
+                "en": "#18 OpenAI 反诉苹果：指控窃取商业秘密、胁迫供应商",
+                "ja": "#18 OpenAI 反诉苹果：指控窃取商业秘密、胁迫供应商"
               },
               "format": {
                 "zh": "动量 51 · 浪高 217",
@@ -483,9 +495,9 @@
             },
             {
               "label": {
-                "zh": "#18 ChatGPT Wallet：Agent 开始替你花钱",
-                "en": "#18 ChatGPT Wallet：Agent 开始替你花钱",
-                "ja": "#18 ChatGPT Wallet：Agent 开始替你花钱"
+                "zh": "#19 ChatGPT Wallet：Agent 开始替你花钱",
+                "en": "#19 ChatGPT Wallet：Agent 开始替你花钱",
+                "ja": "#19 ChatGPT Wallet：Agent 开始替你花钱"
               },
               "format": {
                 "zh": "动量 51 · 浪高 209",
@@ -495,26 +507,14 @@
             },
             {
               "label": {
-                "zh": "#19 AWS Quick 推出 AI 原生 Docs/Sheets/Slides，挑战 Microsoft 365",
-                "en": "#19 AWS Quick 推出 AI 原生 Docs/Sheets/Slides，挑战 Microsoft 365",
-                "ja": "#19 AWS Quick 推出 AI 原生 Docs/Sheets/Slides，挑战 Microsoft 365"
+                "zh": "#20 AWS Quick 推出 AI 原生 Docs/Sheets/Slides，挑战 Microsoft 365",
+                "en": "#20 AWS Quick 推出 AI 原生 Docs/Sheets/Slides，挑战 Microsoft 365",
+                "ja": "#20 AWS Quick 推出 AI 原生 Docs/Sheets/Slides，挑战 Microsoft 365"
               },
               "format": {
                 "zh": "动量 51 · 浪高 209",
                 "en": "Momentum 51 · heat 209",
                 "ja": "勢い 51 · 浪高 209"
-              }
-            },
-            {
-              "label": {
-                "zh": "#20 Shirudo：OpenAI 与 Cisco 开源 eBPF 安全运行时，agent 写“盾”挡漏洞",
-                "en": "#20 Shirudo：OpenAI 与 Cisco 开源 eBPF 安全运行时，agent 写“盾”挡漏洞",
-                "ja": "#20 Shirudo：OpenAI 与 Cisco 开源 eBPF 安全运行时，agent 写“盾”挡漏洞"
-              },
-              "format": {
-                "zh": "动量 51 · 浪高 187",
-                "en": "Momentum 51 · heat 187",
-                "ja": "勢い 51 · 浪高 187"
               }
             }
           ]
@@ -548,26 +548,26 @@
             },
             {
               "label": {
-                "zh": "#2 黄仁勋 / Nvidia 风波",
-                "en": "#2 黄仁勋 / Nvidia 风波",
-                "ja": "#2 黄仁勋 / Nvidia 风波"
-              },
-              "format": {
-                "zh": "动量 74 · 浪高 184",
-                "en": "Momentum 74 · heat 184",
-                "ja": "勢い 74 · 浪高 184"
-              }
-            },
-            {
-              "label": {
-                "zh": "#3 GPT-6 Astra 主导标准模型格点证明：50 年难题出现新解法",
-                "en": "#3 GPT-6 Astra 主导标准模型格点证明：50 年难题出现新解法",
-                "ja": "#3 GPT-6 Astra 主导标准模型格点证明：50 年难题出现新解法"
+                "zh": "#2 GPT-6 Astra 主导标准模型格点证明：50 年难题出现新解法",
+                "en": "#2 GPT-6 Astra 主导标准模型格点证明：50 年难题出现新解法",
+                "ja": "#2 GPT-6 Astra 主导标准模型格点证明：50 年难题出现新解法"
               },
               "format": {
                 "zh": "动量 66 · 浪高 126",
                 "en": "Momentum 66 · heat 126",
                 "ja": "勢い 66 · 浪高 126"
+              }
+            },
+            {
+              "label": {
+                "zh": "#3 黄仁勋 / Nvidia 风波",
+                "en": "#3 黄仁勋 / Nvidia 风波",
+                "ja": "#3 黄仁勋 / Nvidia 风波"
+              },
+              "format": {
+                "zh": "动量 65 · 浪高 156",
+                "en": "Momentum 65 · heat 156",
+                "ja": "勢い 65 · 浪高 156"
               }
             },
             {
@@ -680,9 +680,21 @@
             },
             {
               "label": {
-                "zh": "#13 Meta Muse Charm $299 开售：只能让 Muse agent 自己下单买",
-                "en": "#13 Meta Muse Charm $299 开售：只能让 Muse agent 自己下单买",
-                "ja": "#13 Meta Muse Charm $299 开售：只能让 Muse agent 自己下单买"
+                "zh": "#13 Amazon Ergo 持续发酵：HN 1,435 分，美国开权重评分第一",
+                "en": "#13 Amazon Ergo 持续发酵：HN 1,435 分，美国开权重评分第一",
+                "ja": "#13 Amazon Ergo 持续发酵：HN 1,435 分，美国开权重评分第一"
+              },
+              "format": {
+                "zh": "动量 56 · 浪高 204",
+                "en": "Momentum 56 · heat 204",
+                "ja": "勢い 56 · 浪高 204"
+              }
+            },
+            {
+              "label": {
+                "zh": "#14 Meta Muse Charm $299 开售：只能让 Muse agent 自己下单买",
+                "en": "#14 Meta Muse Charm $299 开售：只能让 Muse agent 自己下单买",
+                "ja": "#14 Meta Muse Charm $299 开售：只能让 Muse agent 自己下单买"
               },
               "format": {
                 "zh": "动量 56 · 浪高 199",
@@ -692,9 +704,9 @@
             },
             {
               "label": {
-                "zh": "#14 Claude Artifacts 变桌面 App：11 月 24 日上线“Install as app”，X 官方帖 9 小时 4.6 万赞",
-                "en": "#14 Claude Artifacts 变桌面 App：11 月 24 日上线“Install as app”，X 官方帖 9 小时 4.6 万赞",
-                "ja": "#14 Claude Artifacts 变桌面 App：11 月 24 日上线“Install as app”，X 官方帖 9 小时 4.6 万赞"
+                "zh": "#15 Claude Artifacts 变桌面 App：11 月 24 日上线“Install as app”，X 官方帖 9 小时 4.6 万赞",
+                "en": "#15 Claude Artifacts 变桌面 App：11 月 24 日上线“Install as app”，X 官方帖 9 小时 4.6 万赞",
+                "ja": "#15 Claude Artifacts 变桌面 App：11 月 24 日上线“Install as app”，X 官方帖 9 小时 4.6 万赞"
               },
               "format": {
                 "zh": "动量 56 · 浪高 196",
@@ -704,9 +716,9 @@
             },
             {
               "label": {
-                "zh": "#15 哈佛研究：美国 403 个超大规模数据中心用电约等于密歇根州全年",
-                "en": "#15 哈佛研究：美国 403 个超大规模数据中心用电约等于密歇根州全年",
-                "ja": "#15 哈佛研究：美国 403 个超大规模数据中心用电约等于密歇根州全年"
+                "zh": "#16 哈佛研究：美国 403 个超大规模数据中心用电约等于密歇根州全年",
+                "en": "#16 哈佛研究：美国 403 个超大规模数据中心用电约等于密歇根州全年",
+                "ja": "#16 哈佛研究：美国 403 个超大规模数据中心用电约等于密歇根州全年"
               },
               "format": {
                 "zh": "动量 56 · 浪高 191",
@@ -716,9 +728,9 @@
             },
             {
               "label": {
-                "zh": "#16 黎曼猜想：WIRED、经济学人、Ars 新一波报道，Alpöge 承认发布失误",
-                "en": "#16 黎曼猜想：WIRED、经济学人、Ars 新一波报道，Alpöge 承认发布失误",
-                "ja": "#16 黎曼猜想：WIRED、经济学人、Ars 新一波报道，Alpöge 承认发布失误"
+                "zh": "#17 黎曼猜想：WIRED、经济学人、Ars 新一波报道，Alpöge 承认发布失误",
+                "en": "#17 黎曼猜想：WIRED、经济学人、Ars 新一波报道，Alpöge 承认发布失误",
+                "ja": "#17 黎曼猜想：WIRED、经济学人、Ars 新一波报道，Alpöge 承认发布失误"
               },
               "format": {
                 "zh": "动量 56 · 浪高 186",
@@ -728,9 +740,9 @@
             },
             {
               "label": {
-                "zh": "#17 OpenAI 反诉苹果：指控窃取商业秘密、胁迫供应商",
-                "en": "#17 OpenAI 反诉苹果：指控窃取商业秘密、胁迫供应商",
-                "ja": "#17 OpenAI 反诉苹果：指控窃取商业秘密、胁迫供应商"
+                "zh": "#18 OpenAI 反诉苹果：指控窃取商业秘密、胁迫供应商",
+                "en": "#18 OpenAI 反诉苹果：指控窃取商业秘密、胁迫供应商",
+                "ja": "#18 OpenAI 反诉苹果：指控窃取商业秘密、胁迫供应商"
               },
               "format": {
                 "zh": "动量 51 · 浪高 217",
@@ -740,9 +752,9 @@
             },
             {
               "label": {
-                "zh": "#18 ChatGPT Wallet：Agent 开始替你花钱",
-                "en": "#18 ChatGPT Wallet：Agent 开始替你花钱",
-                "ja": "#18 ChatGPT Wallet：Agent 开始替你花钱"
+                "zh": "#19 ChatGPT Wallet：Agent 开始替你花钱",
+                "en": "#19 ChatGPT Wallet：Agent 开始替你花钱",
+                "ja": "#19 ChatGPT Wallet：Agent 开始替你花钱"
               },
               "format": {
                 "zh": "动量 51 · 浪高 209",
@@ -752,26 +764,14 @@
             },
             {
               "label": {
-                "zh": "#19 AWS Quick 推出 AI 原生 Docs/Sheets/Slides，挑战 Microsoft 365",
-                "en": "#19 AWS Quick 推出 AI 原生 Docs/Sheets/Slides，挑战 Microsoft 365",
-                "ja": "#19 AWS Quick 推出 AI 原生 Docs/Sheets/Slides，挑战 Microsoft 365"
+                "zh": "#20 AWS Quick 推出 AI 原生 Docs/Sheets/Slides，挑战 Microsoft 365",
+                "en": "#20 AWS Quick 推出 AI 原生 Docs/Sheets/Slides，挑战 Microsoft 365",
+                "ja": "#20 AWS Quick 推出 AI 原生 Docs/Sheets/Slides，挑战 Microsoft 365"
               },
               "format": {
                 "zh": "动量 51 · 浪高 209",
                 "en": "Momentum 51 · heat 209",
                 "ja": "勢い 51 · 浪高 209"
-              }
-            },
-            {
-              "label": {
-                "zh": "#20 Shirudo：OpenAI 与 Cisco 开源 eBPF 安全运行时，agent 写“盾”挡漏洞",
-                "en": "#20 Shirudo：OpenAI 与 Cisco 开源 eBPF 安全运行时，agent 写“盾”挡漏洞",
-                "ja": "#20 Shirudo：OpenAI 与 Cisco 开源 eBPF 安全运行时，agent 写“盾”挡漏洞"
-              },
-              "format": {
-                "zh": "动量 51 · 浪高 187",
-                "en": "Momentum 51 · heat 187",
-                "ja": "勢い 51 · 浪高 187"
               }
             }
           ]

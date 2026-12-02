@@ -1,0 +1,307 @@
+{
+  "date": "2026-12-02",
+  "items": [
+    {
+      "action": "仅记录：时代落幕，可写一篇致敬/复盘 tweet；伯克希尔后巴菲特时代的持仓动向值得长期观察。",
+      "body": "12 月 1 日，伯克希尔·哈撒韦宣布，传奇投资人、前董事长沃伦·巴菲特去世，享年 96 岁，公司称其“安详离世”，未公布死因。巴菲特 2025 年底卸任 CEO、2026 年 9 月卸任董事长，由长子霍华德接任董事长、格雷格·阿贝尔接任 CEO。HN 1,765 分/658 评居榜首；维基英文热读第 7，339,423 浏览。同日演员迈克尔·凯恩去世，维基热读第 2，2,148,566 浏览。",
+      "i18n": {
+        "en": {
+          "action": "Just record it: the end of an era — worth a tribute or retrospective tweet; Berkshire's post-Buffett holdings are worth watching long-term.",
+          "body": "On December 1, Berkshire Hathaway announced that legendary investor and former chairman Warren Buffett has died at 96; the company said he 'passed away peacefully' and gave no cause of death. Buffett stepped down as CEO at the end of 2025 and as chairman in September 2026, succeeded as chairman by his eldest son Howard and as CEO by Greg Abel. The story tops HN with 1,765 points / 658 comments, and Buffett's page ranks 7th on English Wikipedia's most-read list with 339,423 views. Actor Michael Caine died the same day, ranking 2nd on Wikipedia with 2,148,566 views.",
+          "title": "Warren Buffett dies at 96: Berkshire says he 'passed away peacefully'"
+        },
+        "ja": {
+          "action": "記録のみ。時代の終わりであり、追悼・回顧のツイートに値する。バークシャーのポスト・バフェット時代の保有銘柄は長期的に注目する価値がある。",
+          "body": "12 月 1 日、バークシャー・ハサウェイは伝説の投資家で前会長のウォーレン・バフェットが 96 歳で死去したと発表した。同社は「安らかに亡くなった」とし、死因は公表していない。バフェットは 2025 年末に CEO を、2026 年 9 月に会長を退任し、会長は長男ハワードが、CEO はグレッグ・アベルが継いだ。HN では 1,765 ポイント / 658 コメントで首位、英語版ウィキペディアの閲覧数ランキングでは 7 位で 339,423 回の閲覧。同日、俳優マイケル・ケインも死去し、ウィキペディア閲覧数 2 位で 2,148,566 回だった。",
+          "title": "バフェット氏、96 歳で死去。バークシャーは「安らかに亡くなった」と発表"
+        }
+      },
+      "is_new": true,
+      "level": "must",
+      "links": [
+        "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
+        "https://www.reuters.com/business/retail-consumer/berkshire-hathaway-says-warren-buffett-has-passed-away-2026-12-01/",
+        "https://en.wikipedia.org/wiki/Warren_Buffett"
+      ],
+      "sources": [
+        "Hacker News",
+        "Reuters",
+        "WSJ",
+        "CNN",
+        "Wikipedia"
+      ],
+      "title": "巴菲特去世，享年 96 岁：伯克希尔称其“安详离世”",
+      "plugins": {
+        "momentum": {
+          "score": 51
+        }
+      }
+    },
+    {
+      "action": "写 tweet / 深入研究：开权重 + 低价 + 高速三张牌已成型，等独立基准与本地部署实测再跟进。",
+      "body": "亚马逊开权重模型 Ergo 发布次日热度继续攀升：HN 1,435 分/579 评（早报 372 分/173 评）；HF likes 411→1,001；登上 Product Hunt；Artificial Analysis 智力指数 38 分，美国开权重模型中第一，仅次于 Kimi K3.1 Pro；Reddit r/LocalLLaMA 相关帖活跃度 399，讨论集中在 2.22TB BF16 权重普通人跑不动。vLLM 当日称单用户批量为 1 时 GB300 上达 301.9 tok/s，SGLang 称 Vera Rubin 上有 76K tok/s/GPU 的方案。",
+      "i18n": {
+        "en": {
+          "action": "Write a tweet / dig deeper: the open-weights plus low-price plus high-speed hand is now complete — wait for independent benchmarks and local-deployment tests before following up.",
+          "body": "Amazon's open-weight model Ergo keeps climbing the day after release: 1,435 points / 579 comments on HN (372 / 173 in the morning report), Hugging Face likes up 411 → 1,001, listed on Product Hunt, and an Artificial Analysis Intelligence Index score of 38 — first among US open-weight models, behind only Kimi K3.1 Pro. A related r/LocalLLaMA thread has activity of 399, mostly about the 2.22 TB BF16 weights being un-runnable for ordinary users. vLLM reports 301.9 tok/s per user at batch size 1 on GB300 the same day, and SGLang cites a 76K tok/s/GPU recipe on Vera Rubin.",
+          "title": "Amazon Ergo keeps climbing: 1,435 points on HN, top US open-weight score"
+        },
+        "ja": {
+          "action": "ツイートを書く / 深掘りする。オープンウェイト＋低価格＋高速の三枚看板がそろった。独立ベンチマークとローカルでの実行テストを待ってから追う。",
+          "body": "Amazon のオープンウェイトモデル Ergo は、発表翌日も勢いが続いている。HN で 1,435 ポイント / 579 コメント（朝刊は 372 ポイント / 173 コメント）、Hugging Face の likes は 411→1,001、Product Hunt にも掲載。Artificial Analysis の知能指数は 38 点で、米国のオープンウェイトモデルで首位、Kimi K3.1 Pro に次ぐ。Reddit の r/LocalLLaMA 関連スレッドの活性度は 399 で、2.22TB の BF16 重みを一般ユーザーは動かせないという議論が中心。vLLM は同日、GB300 上でバッチサイズ 1・単一ユーザーあたり 301.9 tok/s と報告し、SGLang は Vera Rubin 上で 76K tok/s/GPU のレシピを示した。",
+          "title": "Amazon Ergo、勢い続く。HN 1,435 ポイント、米国オープンウェイトで首位"
+        }
+      },
+      "is_new": false,
+      "level": "must",
+      "links": [
+        "https://www.aboutamazon.com/amazon-ergo",
+        "https://huggingface.co/Amazon-FMR/Ergo",
+        "https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/"
+      ],
+      "sources": [
+        "Hacker News",
+        "Hugging Face",
+        "Product Hunt",
+        "Reddit",
+        "Artificial Analysis",
+        "Latent Space"
+      ],
+      "title": "Amazon Ergo 持续发酵：HN 1,435 分，美国开权重评分第一",
+      "plugins": {
+        "momentum": {
+          "score": 56
+        },
+        "tickers": {
+          "entities": [
+            {
+              "type": "ticker",
+              "name": "AMZN"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "action": "写 tweet / 深入研究：AI 实验室烧钱速度与估值锚点的分化——Anthropic 上市后成了 OpenAI 的比价标尺。",
+      "body": "英国《金融时报》12 月 1 日报道：OpenAI 难以完成最高 $200 亿的新一轮融资，即使已把目标从 9 月的 $300 亿、估值至少 $1.4T 下调至 $200 亿、估值 $1.25T，并延长了投资人认购窗口；彭博称目前已认购约 $110 亿。FT 称 OpenAI 上季运营亏损约 $135 亿（含股权薪酬），而 Anthropic 仅 $5.67 亿；IPO 计划推迟至 2027 年上半年。OpenAI 回应称三季度年化收入增速超 70%，2027 年营收目标 $1,050 亿（2026 年约 $350 亿）。",
+      "i18n": {
+        "en": {
+          "action": "Write a tweet / dig deeper: the split between AI labs' burn rates and valuation anchors — Anthropic's listing has become OpenAI's pricing yardstick.",
+          "body": "The Financial Times reported on December 1 that OpenAI is struggling to close a funding round of up to $20 billion, even after cutting its target from $30 billion at a valuation of at least $1.4T in September to $20 billion at $1.25T, and extending the window for investors to commit; Bloomberg says about $11 billion has been committed so far. The FT puts OpenAI's quarterly operating loss at about $13.5 billion (including stock-based compensation), versus $567 million at Anthropic, and says the IPO has slipped to the first half of 2027. OpenAI responded that its annualized revenue run rate grew over 70% in Q3 and it targets $105 billion in 2027 revenue (about $35 billion in 2026).",
+          "title": "OpenAI's funding round stalls: $20B hard to close, valuation cut to $1.25T"
+        },
+        "ja": {
+          "action": "ツイートを書く / 深掘りする。AI ラボの資金燃焼速度と評価額の基準の乖離——Anthropic の上場が OpenAI の価格の物差しになった。",
+          "body": "英 Financial Times が 12 月 1 日に報じたところによると、OpenAI は最大 200 億ドルの資金調達ラウンドの締め切りに苦戦している。9 月の目標 300 億ドル・評価額 1.4 兆ドル以上から、200 億ドル・評価額 1.25 兆ドルへ引き下げ、投資家の参加期限も延長したが、Bloomberg によると現時点で約 110 億ドルしか集まっていない。FT によると、OpenAI の四半期営業損失は約 135 億ドル（株式報酬含む）で、Anthropic の 5.67 億ドルと大きな差がある。IPO 計画は 2027 年上半期に延期された。OpenAI は第 3 四半期の年換算売上高が 70% 超伸び、2027 年の売上目標は 1,050 億ドル（2026 年は約 350 億ドル）だと反論している。",
+          "title": "OpenAI の資金調達が難航。200 億ドル締め切れず、評価額は 1.25 兆ドルに"
+        }
+      },
+      "is_new": true,
+      "level": "must",
+      "links": [
+        "https://www.coindesk.com/markets/2026/12/01/openai-struggles-to-close-usd20-billion-round-after-cutting-valuation",
+        "https://the-decoder.com/openai-struggles-to-close-20-billion-funding-round-as-investors-balk-at-its-valuation-and-13-5-billion-loss/"
+      ],
+      "sources": [
+        "Financial Times",
+        "CoinDesk",
+        "The Decoder",
+        "Bloomberg"
+      ],
+      "title": "OpenAI 融资遇阻：$20B 轮难产，估值砍至 $1.25T",
+      "plugins": {
+        "momentum": {
+          "score": 46
+        }
+      }
+    },
+    {
+      "action": "关注：等 12 月 3 日参议院公开听证与众议院笔录公布，看“转运”指控有无实锤。",
+      "body": "12 月 1 日，黄仁勋接受众议院外交事务委员会与对华特别委员会近 11 小时闭门质询。会后委员会民主党领袖 Meeks 称，黄仁勋在宣誓作证中承认部分芯片被转运至中国，与此前多年否认相反；但据《经济时报》转述，他未明确被转运的是否为英伟达芯片。委员会主席 Mast 称其表现出“蓄意视而不见”。Meeks 还称，白宫曾向英伟达索要舞厅捐款，捐款后不久批准了 H200 对华销售。黄仁勋仍否认向 Alice Huang 泄密、否认收到反间谍简报。12 月 3 日（周四）他将出席参议院银行委员会公开听证。",
+      "i18n": {
+        "en": {
+          "action": "Watch: wait for the public Senate hearing on December 3 and the House transcript to see whether the 'diversion' claim gets substantiated.",
+          "body": "On December 1, Jensen Huang faced nearly 11 hours of closed-door questioning by the House Foreign Affairs Committee and the Select Committee on China. Afterwards, ranking member Gregory Meeks said Huang acknowledged under oath that some chips had been diverted to China, reversing years of denials — though the Economic Times reports he did not specify whether the diverted chips were Nvidia's. Committee chair Brian Mast said Huang showed 'willful blindness'. Meeks also said the White House had solicited a ballroom donation from Nvidia, made shortly before H200 sales to China were approved. Huang still denies leaking secrets to Alice Huang or receiving a defensive intelligence briefing. He appears at a public Senate Banking Committee hearing on Thursday, December 3.",
+          "title": "After 11 hours of testimony, Huang reverses course: admits some chips were diverted to China"
+        },
+        "ja": {
+          "action": "注目する。12 月 3 日の上院公聴会と下院の議事録が出てから、「転用」の主張に裏付けがあるかどうか判断する。",
+          "body": "12 月 1 日、黄仁勲は下院外交委員会と対中特別委員会による約 11 時間の非公開聴取を受けた。聴取後、同委員会の民主党筆頭理事 Meeks 氏は、黄仁勲が宣誓証言で一部のチップが中国に転用されたことを認めたと述べ、長年の否定を覆した。ただし Economic Times によると、転用されたチップが Nvidia 製かどうかは明言しなかった。委員長の Mast 氏は同氏が「意図的な見て見ぬふり」をしたと評した。Meeks 氏はさらに、ホワイトハウスが Nvidia に舞踏室への寄付を求め、寄付の直後に H200 の対中販売が承認されたとも述べた。黄仁勲は Alice Huang への情報漏洩と防諜ブリーフィングの受領を依然として否定している。12 月 3 日（木）には上院銀行委員会の公開公聴会に出席する。",
+          "title": "11 時間の証言を経て黄仁勲が転換。一部チップの中国への転用を認める"
+        }
+      },
+      "is_new": false,
+      "level": "must",
+      "links": [
+        "https://www.business-standard.com/world-news/nvidia-ceo-huang-acknowledges-chip-diversion-to-china-during-us-testimony-126120200188_1.html",
+        "https://www.moneycontrol.com/world/jensen-huang-says-nvidia-chips-were-diverted-to-china-reversing-denials-article-14093540.html"
+      ],
+      "sources": [
+        "Bloomberg",
+        "Business Standard",
+        "Moneycontrol",
+        "NYT"
+      ],
+      "title": "黄仁勋作证 11 小时后改口：承认部分芯片被转运至中国",
+      "plugins": {
+        "momentum": {
+          "score": 65
+        },
+        "tickers": {
+          "entities": [
+            {
+              "type": "ticker",
+              "name": "NVDA"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "action": "关注：12 月 3 日特斯拉股东大会与年底前是否官宣是两个观察点；合并主线是 AI 与芯片业务的整合。",
+      "body": "《华尔街日报》11 月 29–30 日报道：SpaceX 与特斯拉正谈判全股票合并，SpaceX 收购特斯拉，合计市值约 $3.4T，或为史上最大并购；协议可能年底前或 2027 年初达成，但换股比例、投票权等关键条款未定，需特斯拉多数股东支持。两家公司 10 月已各自成立特别委员会评估合并；特斯拉年度股东大会 12 月 3 日举行。彭博 11 月 12 日已先报谈判进行中。",
+      "i18n": {
+        "en": {
+          "action": "Watch: Tesla's December 3 shareholder meeting and whether a deal is announced before year-end are the two things to watch; the merger's logic is combining the AI and chip businesses.",
+          "body": "The Wall Street Journal reported on November 29–30 that SpaceX and Tesla are negotiating an all-stock merger in which SpaceX would acquire Tesla, with a combined value of about $3.4T — potentially the largest merger ever. A deal could be reached before year-end or in early 2027, but key terms such as the exchange ratio and voting control are unsettled, and a majority of Tesla shareholders must approve. Both boards formed special committees in October to evaluate a combination; Tesla's annual shareholder meeting is December 3. Bloomberg first reported the talks on November 12.",
+          "title": "SpaceX–Tesla merger talks advance: about $3.4T combined, deal possible before year-end"
+        },
+        "ja": {
+          "action": "注目する。12 月 3 日のテスラ株主総会と、年内に正式発表があるかどうかが二つの観察点。合併の主眼は AI とチップ事業の統合だ。",
+          "body": "Wall Street Journal が 11 月 29–30 日に報じたところによると、SpaceX とテスラは全株式交換による合併を交渉中で、SpaceX がテスラを買収し、合計時価総額は約 3.4 兆ドルと、史上最大の合併になる可能性がある。合意は年内か 2027 年初頭にまとまる可能性があるが、交換比率や議決権などの主要条件は未定で、テスラ株主の過半数の賛成が必要。両社は 10 月にそれぞれ特別委員会を設けて合併を検討しており、テスラの年次株主総会は 12 月 3 日に開かれる。Bloomberg は 11 月 12 日にすでに交渉を報じていた。",
+          "title": "SpaceX とテスラの合併交渉が進展。合計約 3.4 兆ドル、年内の合意も"
+        }
+      },
+      "is_new": true,
+      "level": "watch",
+      "links": [
+        "https://www.thedailystar.net/business/global-economy/news/spacex-and-tesla-near-merger-deal-wsj-4337096",
+        "https://satnews.com/2026/12/01/spacex-and-tesla-advance-all-stock-merger-talks-amid-ai-and-chip-push/"
+      ],
+      "sources": [
+        "WSJ",
+        "Bloomberg",
+        "SatNews"
+      ],
+      "title": "SpaceX 与特斯拉合并谈判逼近：合计约 $3.4T，或年底前达成协议",
+      "plugins": {
+        "momentum": {
+          "score": 41
+        },
+        "tickers": {
+          "entities": [
+            {
+              "type": "ticker",
+              "name": "TSLA"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "action": "关注：开源视觉模型的新路子，等实测与社区反馈。",
+      "body": "百度发布的 Unlimited SVG Works：把视觉世界投影成 SVG。GitHub 1,682 stars，7 天日均约 240；HF likes 1,050、下载 206；目录站 ai-bot.cn 同日收录。量级尚小，属开源模型新面孔。",
+      "i18n": {
+        "en": {
+          "action": "Watch: a new direction for open vision models — wait for hands-on tests and community feedback.",
+          "body": "Baidu's Unlimited SVG Works projects the visual world into SVG. It has 1,682 stars on GitHub (about 240 per day over 7 days), 1,050 likes and 206 downloads on Hugging Face, and was listed by the ai-bot.cn directory the same day. Still small in scale — a new face among open models.",
+          "title": "Baidu's Unlimited-SVG: projecting the visual world into SVG"
+        },
+        "ja": {
+          "action": "注目する。オープンな視覚モデルの新しい方向性。実測とコミュニティの反応を待つ。",
+          "body": "百度が発表した Unlimited SVG Works は、視覚世界を SVG に投影する。GitHub で 1,682 stars（7 日間で 1 日あたり約 240）、Hugging Face で likes 1,050、ダウンロード 206 件。ディレクトリ ai-bot.cn にも同日収録された。規模はまだ小さく、オープンモデルの新顔だ。",
+          "title": "百度の Unlimited-SVG。視覚世界を SVG に投影する"
+        }
+      },
+      "is_new": true,
+      "level": "watch",
+      "links": [
+        "https://github.com/baidu/Unlimited-SVG",
+        "https://huggingface.co/baidu/Unlimited-SVG"
+      ],
+      "sources": [
+        "GitHub",
+        "Hugging Face",
+        "sitemaps"
+      ],
+      "title": "百度 Unlimited-SVG：把任意视觉世界投影成 SVG",
+      "plugins": {
+        "momentum": {
+          "score": 41
+        }
+      }
+    },
+    {
+      "action": "仅记录。",
+      "body": "HN 582 分/133 评（早报 256 分/60 评）：Astral 发布 Python 类型检查器与语言服务器 Ty 1.0，号称比现有检查器快 24 倍。单源。",
+      "i18n": {
+        "en": {
+          "action": "Just record it.",
+          "body": "582 points / 133 comments on HN (256 / 60 in the morning report): Astral ships Ty 1.0, a Python type checker and language server it claims is 24x faster than existing checkers. Single source.",
+          "title": "Astral ships Ty 1.0, its Python type checker"
+        },
+        "ja": {
+          "action": "記録のみ。",
+          "body": "HN で 582 ポイント / 133 コメント（朝刊は 256 ポイント / 60 コメント）。Astral が Python の型チェッカー兼言語サーバー Ty 1.0 を公開し、既存のチェッカーより 24 倍速いとしている。単一ソース。",
+          "title": "Astral、Python 型チェッカー Ty 1.0 を公開"
+        }
+      },
+      "is_new": true,
+      "level": "echo",
+      "links": [
+        "https://astral.sh/blog/ty-1.0"
+      ],
+      "sources": [
+        "Hacker News"
+      ],
+      "title": "Astral 发布 Python 类型检查器 Ty 1.0",
+      "plugins": {
+        "momentum": {
+          "score": 31
+        }
+      }
+    },
+    {
+      "action": "仅记录。",
+      "body": "Google DeepMind 12 月 1 日博客发布 CellGemma：基于 Gemma 4 E4B 架构的开源基础模型，预测人类细胞对药物、细胞因子、CRISPR 扰动与患者肿瘤治疗的反应。HN 235 分/71 评；HF 上 google/cellgemma-e4b 为新面孔。",
+      "i18n": {
+        "en": {
+          "action": "Just record it.",
+          "body": "Google DeepMind's December 1 blog post introduces CellGemma: an open foundation model built on the Gemma 4 E4B architecture that predicts how human cells respond to drugs, cytokines, CRISPR perturbations and patient tumor treatments. 235 points / 71 comments on HN; google/cellgemma-e4b is a new face on Hugging Face.",
+          "title": "DeepMind releases open model CellGemma, predicting cell responses to treatments"
+        },
+        "ja": {
+          "action": "記録のみ。",
+          "body": "Google DeepMind が 12 月 1 日のブログで CellGemma を発表した。Gemma 4 E4B アーキテクチャに基づくオープンな基盤モデルで、ヒト細胞が薬物、サイトカイン、CRISPR による摂動、患者の腫瘍治療にどう反応するかを予測する。HN で 235 ポイント / 71 コメント。Hugging Face では google/cellgemma-e4b が新顔だ。",
+          "title": "DeepMind、細胞の治療反応を予測するオープンモデル CellGemma を発表"
+        }
+      },
+      "is_new": true,
+      "level": "echo",
+      "links": [
+        "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+        "https://huggingface.co/google/cellgemma-e4b"
+      ],
+      "sources": [
+        "Google DeepMind",
+        "Hacker News",
+        "Hugging Face"
+      ],
+      "title": "DeepMind 发布开源模型 CellGemma：预测细胞对治疗的反应",
+      "plugins": {
+        "momentum": {
+          "score": 41
+        },
+        "tickers": {
+          "entities": [
+            {
+              "type": "ticker",
+              "name": "GOOGL"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
