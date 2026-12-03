@@ -3247,7 +3247,8 @@
         "NYT",
         "Reddit",
         "Arab News",
-        "MoneyControl"
+        "MoneyControl",
+        "The Wall Street Journal"
       ],
       "history": [
         {
@@ -3288,6 +3289,10 @@
         },
         {
           "date": "2026-12-02",
+          "grade": "must"
+        },
+        {
+          "date": "2026-12-03",
           "grade": "must"
         },
         {
@@ -5038,7 +5043,8 @@
         "NSA",
         "Google News",
         "The Block",
-        "Lobsters"
+        "Lobsters",
+        "Tailscale"
       ],
       "history": [
         {
@@ -5051,6 +5057,10 @@
         },
         {
           "date": "2026-12-02",
+          "grade": "must"
+        },
+        {
+          "date": "2026-12-03",
           "grade": "must"
         },
         {
@@ -5820,6 +5830,135 @@
       "last_seen": "2026-12-03",
       "sources": [
         "GitHub"
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "grade": "echo"
+        }
+      ],
+      "review": {
+        "due": null,
+        "result": null,
+        "checked_on": null,
+        "_first_seen": "2026-12-03"
+      }
+    },
+    {
+      "name": "MiniMax M4",
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "sources": [
+        "Hacker News",
+        "OpenRouter",
+        "Bloomberg",
+        "X"
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "grade": "must"
+        }
+      ],
+      "review": {
+        "due": null,
+        "result": null,
+        "checked_on": null,
+        "_first_seen": "2026-12-03"
+      }
+    },
+    {
+      "name": "Mistral Crash Dynamics (Crashtral)",
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "sources": [
+        "Mistral",
+        "Hacker News",
+        "Google News"
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "grade": "watch"
+        }
+      ],
+      "review": {
+        "due": null,
+        "result": null,
+        "checked_on": null,
+        "_first_seen": "2026-12-03"
+      }
+    },
+    {
+      "name": "Google Pillowfort",
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "sources": [
+        "Google Labs",
+        "TechCrunch",
+        "The Verge"
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "grade": "watch"
+        }
+      ],
+      "review": {
+        "due": null,
+        "result": null,
+        "checked_on": null,
+        "_first_seen": "2026-12-03"
+      }
+    },
+    {
+      "name": "Rex 终端全面开放",
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "sources": [
+        "Superlogical",
+        "Hacker News",
+        "Lobsters"
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "grade": "watch"
+        }
+      ],
+      "review": {
+        "due": null,
+        "result": null,
+        "checked_on": null,
+        "_first_seen": "2026-12-03"
+      }
+    },
+    {
+      "name": "Flux 3.1 Image",
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "sources": [
+        "Hacker News"
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "grade": "echo"
+        }
+      ],
+      "review": {
+        "due": null,
+        "result": null,
+        "checked_on": null,
+        "_first_seen": "2026-12-03"
+      }
+    },
+    {
+      "name": "Prelude 9B",
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "sources": [
+        "Hacker News"
       ],
       "history": [
         {

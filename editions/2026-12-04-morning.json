@@ -1,0 +1,290 @@
+{
+  "date": "2026-12-04",
+  "items": [
+    {
+      "action": "写 tweet / 深入研究：国产大模型在芯片受限下的突围样本，值得一篇观察 tweet。",
+      "body": "12 月 3 日，上海 MiniMax 发布旗舰模型 M4：2.74 万亿参数 MoE、每 token 激活 660 亿、100 万 token 上下文；API 定价每百万 tokens 输入 $0.80、输出 $3.10；自称在华为昇腾 950DT 上每芯片每秒 1,589 tokens、每用户 100 tokens/秒；Agent Arena 1,194 分、Code Arena（WebDev）1,725 分，自称开源权重榜首；权重尚未放出，称数周内发布；港股 12 月 3 日收涨 19.14% 至 132.6 港元。另据 AI Brief，MiniMax 称 M4 可攻破部分加密方案。HN 有介绍帖，OpenRouter 已上架。",
+      "i18n": {
+        "en": {
+          "action": "Write a tweet / dig deeper: a Chinese lab's breakout under chip curbs — worth an observation tweet.",
+          "body": "On December 3, Shanghai-based MiniMax released its flagship M4: a 2.74-trillion-parameter MoE with 66B active parameters per token and a 1M-token context window. API pricing is $0.80 per million input tokens and $3.10 per million output tokens. MiniMax says M4 hits 1,589 tokens per second per chip on Huawei's Ascend 950DT at 100 tokens per second per user, scores 1,194 on Agent Arena and 1,725 on Code Arena (WebDev), claiming the top open-weight spot. Weights are not out yet — MiniMax says they will follow within weeks. MiniMax shares closed 19.14% higher at HK$132.6 on December 3. AI Brief also reports MiniMax claiming M4 can break some cryptographic schemes. Covered on Hacker News and listed on OpenRouter.",
+          "title": "MiniMax M4: a 2.74-trillion-parameter flagship built for Huawei Ascend"
+        },
+        "ja": {
+          "action": "ツイートを書く / 深掘りする。チップ規制下での中国ラボの突破口として、観察ツイートに値する。",
+          "body": "12 月 3 日、上海の MiniMax が旗艦モデル M4 を発表した。2.74 兆パラメータの MoE、トークンあたり 660 億パラメータが活性化、コンテキスト 100 万トークン。API 価格は入力 100 万トークンあたり 0.80 ドル、出力 3.10 ドル。MiniMax によると、華為 Ascend 950DT でチップあたり毎秒 1,589 トークン、ユーザーあたり毎秒 100 トークン。Agent Arena 1,194 点、Code Arena（WebDev）1,725 点でオープンウェイト首位を主張。重みは未公開で、数週間以内の公開を予告。MiniMax 株は 12 月 3 日に 19.14% 高の 132.6 香港ドルで引けた。AI Brief は、M4 が一部の暗号方式を破れると MiniMax が主張しているとも報じている。Hacker News と OpenRouter に掲載。",
+          "title": "MiniMax M4：華為 Ascend 向け 2.74 兆パラメータの旗艦モデル"
+        }
+      },
+      "is_new": true,
+      "level": "must",
+      "links": [
+        "https://github.com/MiniMax-AI/MiniMax-M4",
+        "https://openrouter.ai/minimax/minimax-m4",
+        "https://www.unite.ai/minimax-launches-m4-for-efficient-serving-on-chinese-accelerators/"
+      ],
+      "sources": [
+        "Hacker News",
+        "OpenRouter",
+        "Bloomberg",
+        "X"
+      ],
+      "title": "MiniMax M4：2.74 万亿参数旗舰，为华为昇腾而生",
+      "plugins": {
+        "momentum": {
+          "score": 46
+        }
+      }
+    },
+    {
+      "action": "仅记录 / 检查自己服务的 TLS 与供应商后量子时间表。",
+      "body": "12 月 2 日，NSA 敦促立即转向后量子加密；当晚亚马逊、Anthropic、苹果、Cloudflare、谷歌、微软、OpenAI、甲骨文 8 家公司联合声明支持加速迁移。12 月 3 日 Cloudflare 宣布 Project Quantum Leap：全面后量子化目标从 2029 年提前到 2027 年底，2027 年一季度起签发后量子证书，73% 的人类流量已使用后量子密钥交换；Tailscale v1.106 加入后量子密钥交换；德国联邦信息安全局加入跨大西洋警告。MiniMax M4 同日亦称可攻破部分加密方案。CIRG 评估仍称现行加密安全、攻击规模“galactic”，无需恐慌。",
+      "i18n": {
+        "en": {
+          "action": "Just record / check your own services' TLS and vendors' post-quantum timelines.",
+          "body": "On December 2 the NSA urged an immediate shift to post-quantum cryptography; that evening Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle issued a joint statement backing faster migration. On December 3 Cloudflare announced Project Quantum Leap, moving its full post-quantum target from 2029 to the end of 2027, with post-quantum certificates from Q1 2027; 73% of human traffic already uses post-quantum key exchange. Tailscale v1.106 added post-quantum key exchange, and Germany's BSI joined the transatlantic warning. MiniMax M4 also claimed the same day that it can break some cryptographic schemes. CIRG's assessment still holds that current encryption is safe and the attack scale is 'galactic' — no need to panic.",
+          "title": "Post-quantum upgrade wave: Cloudflare pulls full migration forward to 2027"
+        },
+        "ja": {
+          "action": "記録のみ / 自社サービスの TLS とベンダーのポスト量子対応予定を確認する。",
+          "body": "12 月 2 日、NSA がポスト量子暗号への即時移行を促し、同夜 Amazon、Anthropic、Apple、Cloudflare、Google、Microsoft、OpenAI、Oracle の 8 社が移行加速を支持する共同声明を出した。12 月 3 日、Cloudflare は Project Quantum Leap を発表し、全面ポスト量子化の目標を 2029 年から 2027 年末へ前倒しした。2027 年第 1 四半期からポスト量子証明書を発行し、人的トラフィックの 73% はすでにポスト量子鍵交換を使っている。Tailscale v1.106 もポスト量子鍵交換を追加し、ドイツ連邦情報セキュリティ庁も大西洋横断の警告に加わった。MiniMax M4 も同日、一部の暗号方式を破れると主張した。CIRG の評価は、現行の暗号は安全で攻撃規模は「galactic（天文学的）」との見解を維持しており、慌てる必要はない。",
+          "title": "ポスト量子暗号への移行加速：Cloudflare が全面移行を 2027 年へ前倒し"
+        }
+      },
+      "is_new": false,
+      "level": "must",
+      "links": [
+        "https://blog.cloudflare.com/project-quantum-leap/",
+        "https://tailscale.com/blog/pqc-key-exchange"
+      ],
+      "sources": [
+        "Cloudflare",
+        "Hacker News",
+        "Tailscale",
+        "Google News"
+      ],
+      "title": "后量子加密升级潮：Cloudflare 把全面迁移提前到 2027 年",
+      "plugins": {
+        "momentum": {
+          "score": 59
+        },
+        "tickers": {
+          "entities": [
+            {
+              "type": "ticker",
+              "name": "MSFT"
+            },
+            {
+              "type": "ticker",
+              "name": "GOOGL"
+            },
+            {
+              "type": "ticker",
+              "name": "AMZN"
+            },
+            {
+              "type": "ticker",
+              "name": "ORCL"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "action": "仅记录：听证会已开完，等 12 月 17 日 Lutnick 是否出席。",
+      "body": "12 月 3 日（美东时间），黄仁勋出席参议院银行委员会听证会，历时 3 小时以上，首次公开作证；当庭承认“装有我们芯片的电脑正被走私（至中国）”，与此前否认口径反转，归咎于供应链“泄漏”；否认向 Alice Huang 泄露机密、否认 Megaspeed 转运证据；两党议员一致质疑其坦率与判断力；委员会授权主席在商务部长 Lutnick 12 月 17 日不出席时发出传票。",
+      "i18n": {
+        "en": {
+          "action": "Just record: the hearing is done — watch whether Lutnick appears on December 17.",
+          "body": "On December 3 (US Eastern time), Jensen Huang testified before the Senate Banking Committee for over three hours, his first public testimony. Under oath he admitted that 'computers with our chips in it' are being smuggled (to China), reversing his earlier denials, and blamed supply-chain 'leakages'. He denied sharing confidential information with Alice Huang and denied evidence that Megaspeed diverted chips. Senators from both parties questioned his candor and judgment. The committee authorized its chair to subpoena Commerce Secretary Howard Lutnick if he does not appear on December 17.",
+          "title": "Jensen Huang's Senate hearing: admits chip smuggling under oath"
+        },
+        "ja": {
+          "action": "記録のみ。公聴会は終了し、12 月 17 日に Lutnick が出席するかどうかを見守る。",
+          "body": "12 月 3 日（米東部時間）、黄仁勲は上院銀行委員会の公聴会に出席し、3 時間以上にわたり初めて公開証言した。宣誓のもとで「当社のチップを積んだコンピュータが密輸されている（中国へ）」と認め、これまでの否定から方針転換し、サプライチェーンの「漏れ」を理由に挙げた。Alice Huang への機密情報の提供や Megaspeed による転用は否定した。両党の議員がそろって同氏の率直さと判断力を疑問視した。委員会は、商務長官 Howard Lutnick が 12 月 17 日に出席しない場合、委員長に召喚状の発行を認めた。",
+          "title": "黄仁勲の上院公聴会：チップ密輸を宣誓のもとで認める"
+        }
+      },
+      "is_new": false,
+      "level": "must",
+      "links": [
+        "https://www.aljazeera.com/news/2026/12/3/nvidia-ceo-jensen-huang-testifies-before-us-senate-key-takeaways",
+        "https://www.wsj.com/politics/policy/the-six-key-takeaways-from-jensen-huangs-capitol-hill-grilling-7a01c1a4",
+        "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/"
+      ],
+      "sources": [
+        "Al Jazeera",
+        "The Wall Street Journal",
+        "TechCrunch",
+        "Google News"
+      ],
+      "title": "黄仁勋参议院听证会：当庭承认芯片走私",
+      "plugins": {
+        "momentum": {
+          "score": 68
+        }
+      }
+    },
+    {
+      "action": "仅记录：物理 AI 方向值得跟踪，权重明年 1 月再看。",
+      "body": "12 月 3 日，Mistral 发布 Crash Dynamics（Crashtral），首个物理基础模型：用 4 万多次整车碰撞仿真（8 款车型）预训练，29M–1.5B 参数三档，数秒内预测正面碰撞中的车身变形、应力与塑性应变；自称 1.5B 单模型比 8 个单车型专家模型位移误差低 2.7%、塑性应变误差低 4.8%；权重 2027 年 1 月在 Hugging Face 开源，Stellantis 正在用自家数据评估；论文 12 月 2 日上 arXiv（arXiv:2612.04257）。",
+      "i18n": {
+        "en": {
+          "action": "Just record: a physics-AI direction worth tracking — revisit when weights drop in January.",
+          "body": "On December 3, Mistral released Crash Dynamics (Crashtral), its first physics foundation model: pretrained on 40,000+ full-vehicle crash simulations across eight vehicle designs, in three sizes from 29M to 1.5B parameters, predicting frontal-impact deformation, stress and plastic strain in seconds. Mistral says the single 1.5B model beats eight per-vehicle specialist models by 2.7% on displacement error and 4.8% on plastic-strain error. Weights go open on Hugging Face in January 2027; Stellantis is evaluating it on its own data. The paper went to arXiv on December 2 (arXiv:2612.04257).",
+          "title": "Mistral launches Crashtral: the first physics foundation model for vehicle crashes"
+        },
+        "ja": {
+          "action": "記録のみ。物理 AI の方向性として追う価値あり。重みが出る 1 月に再確認する。",
+          "body": "12 月 3 日、Mistral は Crash Dynamics（Crashtral）を発表した。初の物理基盤モデルで、8 車種の実車衝突シミュレーション 4 万回以上で事前学習し、2,900 万〜15 億パラメータの 3 サイズを用意。正面衝突時の車体変形・応力・塑性ひずみを数秒で予測する。Mistral によると、15 億パラメータの単一モデルは 8 台の車種別専門モデルより変位誤差で 2.7%、塑性ひずみ誤差で 4.8% 優れる。重みは 2027 年 1 月に Hugging Face で公開予定で、Stellantis が自社データで評価中。論文は 12 月 2 日に arXiv へ投稿された（arXiv:2612.04257）。",
+          "title": "Mistral、Crashtral を発表：自動車衝突の物理基盤モデル"
+        }
+      },
+      "is_new": true,
+      "level": "watch",
+      "links": [
+        "https://mistral.ai/news/mistral-crash-dynamics/",
+        "https://www.neoteo.com/en/what-mistrals-crashtral-can-predict-about-car-crashes"
+      ],
+      "sources": [
+        "Mistral",
+        "Hacker News",
+        "Google News"
+      ],
+      "title": "Mistral 发布 Crashtral：首个汽车碰撞物理基础模型",
+      "plugins": {
+        "momentum": {
+          "score": 41
+        }
+      }
+    },
+    {
+      "action": "试用观察：人在日本可直接用，值得上手看一眼协作画布。",
+      "body": "12 月 3 日，Google Labs 推出 Pillowfort，基于 Gemini 4 家族的实验性游戏创作画布：可从想法、草图或 remix 他人游戏起手，做 2D/3D 可玩游戏，支持多人协作批注、暂停实时圈改；与《纪念碑谷》开发商 ustwo、plai 等合作开发；即日起向美国、印度、日本、墨西哥、尼日利亚、巴基斯坦、菲律宾 18 岁以上用户开放，其他地区候补；数月后可直发 Google Playground。",
+      "i18n": {
+        "en": {
+          "action": "Try it: available in Japan right away — worth a hands-on look at the collaborative canvas.",
+          "body": "On December 3, Google Labs launched Pillowfort, an experimental game-creation canvas built on the Gemini 4 family: start from an idea, a sketch or a remix of someone else's game to make playable 2D/3D games, with collaborative annotation and pause-to-circle edits in real time. It was co-developed with Monument Valley maker ustwo, plai and others. Available now to users 18 and older in the US, India, Japan, Mexico, Nigeria, Pakistan and the Philippines, with a waitlist elsewhere; publishing straight to Google Playground comes in the coming months.",
+          "title": "Google Labs launches Pillowfort: build games together with Gemini 4"
+        },
+        "ja": {
+          "action": "試してみる。日本ではすぐ使えるので、共同制作キャンバスを触ってみる価値がある。",
+          "body": "12 月 3 日、Google Labs は Pillowfort を公開した。Gemini 4 ファミリーを基盤とする実験的なゲーム制作キャンバスで、アイデアやスケッチ、他人のゲームのリミックスから 2D／3D の遊べるゲームを作れる。共同注釈や一時停止しての丸囲み編集に対応。『Monument Valley』の ustwo や plai などと共同開発された。本日から米国、インド、日本、メキシコ、ナイジェリア、パキスタン、フィリピンの 18 歳以上に提供され、他地域はウェイティングリスト。数カ月後には Google Playground への直接公開も可能になる。",
+          "title": "Google Labs、Pillowfort を公開：Gemini 4 と協働でゲームを作る"
+        }
+      },
+      "is_new": true,
+      "level": "watch",
+      "links": [
+        "https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/",
+        "https://techcrunch.com/2026/12/03/googles-newest-app-is-a-collaborative-game-builder-pillowfort/"
+      ],
+      "sources": [
+        "Google Labs",
+        "TechCrunch",
+        "The Verge"
+      ],
+      "title": "Google Labs 推出 Pillowfort：与 Gemini 4 协作做游戏",
+      "plugins": {
+        "momentum": {
+          "score": 41
+        },
+        "tickers": {
+          "entities": [
+            {
+              "type": "ticker",
+              "name": "GOOGL"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "action": "试用：开发者工具 + agent 工作流，直接相关，值得装上试试。",
+      "body": "12 月 3 日，Mitchell Hashimoto 的 Superlogical 取消 Rex 候补名单，全面开放：免费、无需账号、可自托管；macOS 与 iOS/iPad 客户端 + Linux、Windows、FreeBSD 服务端；终端前端 + 常驻 multiplexer 后端合一，agent 可用 CLI、Lua 脚本与 OSC 7501/7577 协议驱动会话；10 月 5 日公测以来发出近 14 万份邀请；HN 首页第 6 位、203 分/77 评。",
+      "i18n": {
+        "en": {
+          "action": "Try it: developer tooling plus agent workflows — directly relevant, worth installing.",
+          "body": "On December 3, Mitchell Hashimoto's Superlogical dropped the Rex waitlist and opened it to everyone: free, no account needed, self-hostable. Native macOS and iOS/iPad clients plus Linux, Windows and FreeBSD servers; a terminal frontend combined with a persistent multiplexer backend, drivable by agents via CLI, Lua scripting and the OSC 7501/7577 protocols. Nearly 140,000 beta invites were sent since public testing began on October 5. #6 on the Hacker News front page with 203 points / 77 comments.",
+          "title": "Hashimoto's Rex terminal opens to everyone: a terminal built for agents"
+        },
+        "ja": {
+          "action": "試してみる。開発者ツールとエージェントワークフローに直結するので、入れてみる価値がある。",
+          "body": "12 月 3 日、Mitchell Hashimoto の Superlogical は Rex のウェイティングリストを撤廃し、全面開放した。無料、アカウント不要、セルフホスト可能。macOS と iOS／iPad のクライアントに加え、Linux、Windows、FreeBSD のサーバーを用意。ターミナルフロントエンドと常駐 multiplexer バックエンドを一体化し、CLI、Lua スクリプト、OSC 7501／7577 プロトコルでエージェントがセッションを操作できる。10 月 5 日の公開テスト開始以来、約 14 万件の招待を発行。Hacker News トップページ 6 位、203 ポイント／77 コメント。",
+          "title": "Hashimoto の Rex ターミナルが全面開放：エージェントのためのターミナル"
+        }
+      },
+      "is_new": true,
+      "level": "watch",
+      "links": [
+        "https://www.superlogical.com/updates/rex-available-to-everyone",
+        "https://lobste.rs/s/hfgpx2/rex_is_now_available_everyone"
+      ],
+      "sources": [
+        "Superlogical",
+        "Hacker News",
+        "Lobsters"
+      ],
+      "title": "Hashimoto 的 Rex 终端全面开放：为 agent 而生的终端",
+      "plugins": {
+        "momentum": {
+          "score": 41
+        }
+      }
+    },
+    {
+      "body": "Black Forest Labs 的 Flux 3.1 Image 出现在 HN 首页，Hugging Face 已有 flux-3-image-klein-comfy 相关仓库。单源信号，细节待确认。",
+      "i18n": {
+        "en": {
+          "body": "Black Forest Labs' Flux 3.1 Image appeared on the Hacker News front page; a flux-3-image-klein-comfy repository is already on Hugging Face. Single-source signal, details unconfirmed.",
+          "title": "Flux 3.1 Image surfaces on Hacker News"
+        },
+        "ja": {
+          "body": "Black Forest Labs の Flux 3.1 Image が Hacker News のトップページに登場。Hugging Face には flux-3-image-klein-comfy 関連のリポジトリがすでにある。単一ソースのシグナルで、詳細は未確認。",
+          "title": "Flux 3.1 Image が Hacker News に登場"
+        }
+      },
+      "is_new": true,
+      "level": "echo",
+      "links": [
+        "https://bfl.ai/blog/flux-3-1"
+      ],
+      "sources": [
+        "Hacker News"
+      ],
+      "title": "Flux 3.1 Image 登上 HN",
+      "plugins": {
+        "momentum": {
+          "score": 31
+        }
+      }
+    },
+    {
+      "body": "欧洲开源模型 Prelude 9B 登上 HN 首页，发布方为 OpenEuroLLM。单源信号，细节待确认。",
+      "i18n": {
+        "en": {
+          "body": "Prelude 9B, a European open model from OpenEuroLLM, reached the Hacker News front page. Single-source signal, details unconfirmed.",
+          "title": "Prelude 9B: a European open model appears on Hacker News"
+        },
+        "ja": {
+          "body": "OpenEuroLLM の欧州オープンモデル Prelude 9B が Hacker News のトップページに登場した。単一ソースのシグナルで、詳細は未確認。",
+          "title": "Prelude 9B：欧州のオープンモデルが Hacker News に登場"
+        }
+      },
+      "is_new": true,
+      "level": "echo",
+      "links": [
+        "https://openeurollm.eu/blog/prelude-announcement"
+      ],
+      "sources": [
+        "Hacker News"
+      ],
+      "title": "Prelude 9B：欧洲开源模型现身 HN",
+      "plugins": {
+        "momentum": {
+          "score": 31
+        }
+      }
+    }
+  ]
+}
