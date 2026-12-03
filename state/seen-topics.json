@@ -2479,7 +2479,7 @@
     {
       "name": "黎曼猜想证明声称（Claude 参与）",
       "first_seen": "2026-11-20",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "sources": [
         "Hacker News",
         "Scientific American",
@@ -2557,6 +2557,10 @@
         {
           "date": "2026-12-02",
           "grade": "watch"
+        },
+        {
+          "date": "2026-12-03",
+          "grade": "watch"
         }
       ],
       "review": {
@@ -2569,7 +2573,7 @@
     {
       "name": "Thinking Machines Lab Inkling 2 Mini",
       "first_seen": "2026-11-20",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "sources": [
         "Thinking Machines Lab",
         "Hugging Face",
@@ -2655,6 +2659,10 @@
         },
         {
           "date": "2026-12-02",
+          "grade": "watch"
+        },
+        {
+          "date": "2026-12-03",
           "grade": "watch"
         }
       ],
@@ -3210,7 +3218,7 @@
     {
       "name": "黄仁勋复职",
       "first_seen": "2026-11-24",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "sources": [
         "Hacker News",
         "CNBC",
@@ -3236,7 +3244,10 @@
         "Bloomberg",
         "Business Standard",
         "Moneycontrol",
-        "NYT"
+        "NYT",
+        "Reddit",
+        "Arab News",
+        "MoneyControl"
       ],
       "history": [
         {
@@ -3277,6 +3288,10 @@
         },
         {
           "date": "2026-12-02",
+          "grade": "must"
+        },
+        {
+          "date": "2026-12-03",
           "grade": "must"
         }
       ],
@@ -5005,7 +5020,7 @@
     {
       "name": "Anthropic 暂停前沿模型发布 + 后量子加密公告将至",
       "first_seen": "2026-11-30",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "sources": [
         "Reuters",
         "Anthropic 官方博客",
@@ -5022,7 +5037,8 @@
         "GitHub",
         "NSA",
         "Google News",
-        "The Block"
+        "The Block",
+        "Lobsters"
       ],
       "history": [
         {
@@ -5035,6 +5051,10 @@
         },
         {
           "date": "2026-12-02",
+          "grade": "must"
+        },
+        {
+          "date": "2026-12-03",
           "grade": "must"
         }
       ],
@@ -5269,7 +5289,7 @@
     {
       "name": "Amazon Ergo",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "sources": [
         "Hacker News",
         "Hugging Face",
@@ -5296,6 +5316,10 @@
         },
         {
           "date": "2026-12-02",
+          "grade": "watch"
+        },
+        {
+          "date": "2026-12-03",
           "grade": "watch"
         }
       ],
@@ -5460,7 +5484,7 @@
     {
       "name": "百度 Unlimited-SVG",
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "sources": [
         "GitHub",
         "Hugging Face",
@@ -5473,6 +5497,10 @@
         },
         {
           "date": "2026-12-02",
+          "grade": "watch"
+        },
+        {
+          "date": "2026-12-03",
           "grade": "watch"
         }
       ],
@@ -5532,17 +5560,23 @@
     {
       "name": "桑德斯宣布 AI 为国家紧急状态",
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "sources": [
         "Axios",
         "TechCrunch",
         "The Guardian",
         "The Hill",
-        "X"
+        "X",
+        "Reddit",
+        "Al Jazeera"
       ],
       "history": [
         {
           "date": "2026-12-02",
+          "grade": "must"
+        },
+        {
+          "date": "2026-12-03",
           "grade": "must"
         }
       ],
@@ -5556,7 +5590,7 @@
     {
       "name": "SubQ Savant 4M 上下文推理模型",
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "sources": [
         "Hacker News",
         "BusinessWire",
@@ -5566,6 +5600,10 @@
       "history": [
         {
           "date": "2026-12-02",
+          "grade": "must"
+        },
+        {
+          "date": "2026-12-03",
           "grade": "must"
         }
       ],
@@ -5579,13 +5617,17 @@
     {
       "name": "Lumine2 游戏 agent",
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "sources": [
         "Hugging Face"
       ],
       "history": [
         {
           "date": "2026-12-02",
+          "grade": "echo"
+        },
+        {
+          "date": "2026-12-03",
           "grade": "echo"
         }
       ],
@@ -5616,6 +5658,180 @@
         "result": null,
         "checked_on": null,
         "_first_seen": "2026-12-02"
+      }
+    },
+    {
+      "name": "英伟达×SpaceX Kyber Galaxy 轨道数据中心",
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "sources": [
+        "Hacker News",
+        "NVIDIA",
+        "TechCrunch"
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "grade": "must"
+        }
+      ],
+      "review": {
+        "due": null,
+        "result": null,
+        "checked_on": null,
+        "_first_seen": "2026-12-03"
+      }
+    },
+    {
+      "name": "Jeff Dean Discovery Loop 12 亿美元种子轮",
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "sources": [
+        "Reuters",
+        "TechCrunch",
+        "Hacker News",
+        "Reddit"
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "grade": "must"
+        }
+      ],
+      "review": {
+        "due": null,
+        "result": null,
+        "checked_on": null,
+        "_first_seen": "2026-12-03"
+      }
+    },
+    {
+      "name": "Google Gemini 4 Live / Live Translate",
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "sources": [
+        "Google",
+        "The Verge",
+        "Ars Technica",
+        "The Decoder"
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "grade": "must"
+        }
+      ],
+      "review": {
+        "due": null,
+        "result": null,
+        "checked_on": null,
+        "_first_seen": "2026-12-03"
+      }
+    },
+    {
+      "name": "nvdriver 开源 Rust NVIDIA 驱动",
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "sources": [
+        "GitHub",
+        "Hacker News",
+        "Cybernews"
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "grade": "must"
+        }
+      ],
+      "review": {
+        "due": null,
+        "result": null,
+        "checked_on": null,
+        "_first_seen": "2026-12-03"
+      }
+    },
+    {
+      "name": "Xbox 兼容层集群 xcl / VIctory",
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "sources": [
+        "GitHub",
+        "DEV",
+        "CodeSource"
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "grade": "watch"
+        }
+      ],
+      "review": {
+        "due": null,
+        "result": null,
+        "checked_on": null,
+        "_first_seen": "2026-12-03"
+      }
+    },
+    {
+      "name": "llm.asm 纯汇编裸机跑模型",
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "sources": [
+        "GitHub",
+        "Reddit"
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "grade": "watch"
+        }
+      ],
+      "review": {
+        "due": null,
+        "result": null,
+        "checked_on": null,
+        "_first_seen": "2026-12-03"
+      }
+    },
+    {
+      "name": "OpenAI 与 SpaceX 新协议：GPT-6 留在 Grok Build",
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "sources": [
+        "TechCrunch",
+        "Reuters"
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "grade": "watch"
+        }
+      ],
+      "review": {
+        "due": null,
+        "result": null,
+        "checked_on": null,
+        "_first_seen": "2026-12-03"
+      }
+    },
+    {
+      "name": "forma 纯 Rust 无头 Blender",
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "sources": [
+        "GitHub"
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "grade": "echo"
+        }
+      ],
+      "review": {
+        "due": null,
+        "result": null,
+        "checked_on": null,
+        "_first_seen": "2026-12-03"
       }
     }
   ]

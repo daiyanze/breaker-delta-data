@@ -1,0 +1,307 @@
+{
+  "date": "2026-12-03",
+  "items": [
+    {
+      "action": "写 tweet / 深入研究：轨道算力是 AI 基建的新边疆，值得一篇观察 tweet。",
+      "body": "12 月 1–2 日，英伟达在 GTC 华盛顿发布 Space Computing 平台与 Kyber Galaxy 轨道数据中心基础设施，与 SpaceX 联合设计：单系统 72 颗 Rubin GPU + 36 颗 Vera CPU（NVL72），太阳能供电、辐射冷却，搭载于 SpaceX Starmind 卫星进入低轨道；英伟达称 2027 年向客户提供，SpaceX 预计首批轨道数据中心 2027 年三季度开始发射。TechCrunch 称 SpaceX 计划每年向太空发射价值 190 亿美元的芯片；FCC 已批准其部署最多 100 万颗轨道数据中心卫星。HN 444 分/1,223 评。",
+      "i18n": {
+        "en": {
+          "action": "Write a tweet / dig deeper: orbital compute is AI infrastructure's new frontier — worth an observation tweet.",
+          "body": "On December 1–2, Nvidia unveiled its Space Computing platform and Kyber Galaxy orbital data-center infrastructure at GTC Washington, codesigned with SpaceX: one system packs 72 Rubin GPUs and 36 Vera CPUs (NVL72), solar-powered and radiatively cooled, hosted on SpaceX Starmind satellites in low Earth orbit. Nvidia says it will be available to customers in 2027, and SpaceX expects the first orbital data centers to start launching in Q3 2027. TechCrunch reports SpaceX plans to launch $19 billion worth of chips into space every year; the FCC has approved deployment of up to one million orbital data-center satellites. 444 points / 1,223 comments on HN.",
+          "title": "Nvidia × SpaceX: Kyber Galaxy takes AI data centers to orbit"
+        },
+        "ja": {
+          "action": "ツイートを書く / 深掘りする。軌道コンピューティングは AI インフラの新たなフロンティア。観察ツイートに値する。",
+          "body": "12 月 1〜2 日、エヌビディアは GTC ワシントンで Space Computing プラットフォームと Kyber Galaxy 軌道データセンター基盤を発表。SpaceX との共同設計で、1 システムに Rubin GPU 72 基と Vera CPU 36 基（NVL72）を搭載し、太陽光発電と放射冷却で、SpaceX の Starmind 衛星に載せて低軌道へ送る。エヌビディアは 2027 年に顧客へ提供するとし、SpaceX は 2027 年第 3 四半期から初の軌道データセンターの打ち上げ開始を見込む。TechCrunch によると SpaceX は毎年 190 億ドル相当のチップを宇宙へ打ち上げる計画で、FCC は最大 100 万基の軌道データセンター衛星の展開を承認済み。HN で 444 ポイント／1,223 コメント。",
+          "title": "エヌビディア×SpaceX。Kyber Galaxy が AI データセンターを宇宙へ"
+        }
+      },
+      "is_new": true,
+      "level": "must",
+      "links": [
+        "https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex",
+        "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
+        "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880"
+      ],
+      "sources": [
+        "Hacker News",
+        "NVIDIA",
+        "TechCrunch"
+      ],
+      "title": "英伟达×SpaceX：Kyber Galaxy 把 AI 数据中心送上太空",
+      "plugins": {
+        "momentum": {
+          "score": 69
+        },
+        "tickers": {
+          "entities": [
+            {
+              "type": "ticker",
+              "name": "NVDA"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "action": "写 tweet：传奇班底 + 天价种子轮，值得一篇观察 tweet。",
+      "body": "12 月 2 日，前谷歌首席科学家 Jeff Dean 共同创立的 AI 实验室 Discovery Loop 宣布完成 12 亿美元超额认购种子轮，Radical Ventures 与 Khosla Ventures 领投，Alphabet、Lightspeed、Kleiner Perkins 等参投，200 多位个人投资者加入；据称是史上最大种子轮之一。公司 2026 年 8 月由 Dean、Sanjay Ghemawat、Oriol Vinyals、Quoc Le 四人创立，现有 43 人，目标是用 AI 加速科学发现；公司博客称 3 个月内跑了 5,000 多轮 agent 驱动的改进循环、人均产出提高 10 倍。路透、TechCrunch、彭博法律均报道；HN 81 分/42 评，Reddit r/artificial 亦有讨论。",
+      "i18n": {
+        "en": {
+          "action": "Write a tweet: a legendary team plus a sky-high seed round — worth an observation tweet.",
+          "body": "On December 2, Discovery Loop, the AI lab co-founded by former Google chief scientist Jeff Dean, announced a $1.2 billion oversubscribed seed round led by Radical Ventures and Khosla Ventures, with Alphabet, Lightspeed and Kleiner Perkins participating alongside more than 200 individual investors — reportedly one of the largest seed rounds ever. Founded in August 2026 by Dean, Sanjay Ghemawat, Oriol Vinyals and Quoc Le, the 43-person lab aims to use AI to accelerate scientific discovery; its blog claims 5,000+ agent-driven improvement loops in three months and 10x output per person. Covered by Reuters, TechCrunch and Bloomberg Law; 81 points / 42 comments on HN, with discussion on Reddit r/artificial.",
+          "title": "Jeff Dean's new lab Discovery Loop raises a $1.2B seed round"
+        },
+        "ja": {
+          "action": "ツイートを書く。伝説的な顔ぶれと破格のシードラウンド。観察ツイートに値する。",
+          "body": "12 月 2 日、元 Google 首席科学者ジェフ・ディーン氏が共同創業した AI 研究所 Discovery Loop は、12 億ドルのシードラウンド（募集超過）を完了したと発表した。Radical Ventures と Khosla Ventures が主導し、Alphabet、Lightspeed、Kleiner Perkins などが参加、個人投資家も 200 人超。史上最大級のシードラウンドの一つとされる。2026 年 8 月にディーン氏、サンジェイ・ゲマワット氏、オリオル・ビニャルス氏、クオック・レ氏の 4 人で創業、現在 43 人。AI による科学発見の加速が目標で、同社ブログは 3 カ月でエージェント主導の改善ループを 5,000 回以上回し、1 人あたりの生産性が 10 倍になったとしている。ロイター、TechCrunch、Bloomberg Law が報道。HN で 81 ポイント／42 コメント、Reddit の r/artificial でも議論に。",
+          "title": "ジェフ・ディーン氏の新研究所 Discovery Loop、12 億ドルのシード調達"
+        }
+      },
+      "is_new": true,
+      "level": "must",
+      "links": [
+        "https://www.reuters.com/technology/ex-google-chief-scientist-jeff-deans-ai-startup-discovery-loop-raises-12-billion-2026-12-02/",
+        "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/",
+        "https://www.discoveryloop.com/blog/our-seed-round/"
+      ],
+      "sources": [
+        "Reuters",
+        "TechCrunch",
+        "Hacker News",
+        "Reddit"
+      ],
+      "title": "Jeff Dean 新实验室 Discovery Loop 拿下 12 亿美元种子轮",
+      "plugins": {
+        "momentum": {
+          "score": 46
+        },
+        "tickers": {
+          "entities": [
+            {
+              "type": "ticker",
+              "name": "GOOGL"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "action": "写 tweet / 深入研究：实时语音 agent 的延迟门槛又被推低一档。",
+      "body": "12 月 2 日，谷歌发布实时语音模型 Gemini 4 Live 与 Gemini 4 Live Translate：首段音频延迟 0.39 秒，是 Gemini 3.8 Live 的 3 倍多；高思考档位下 Tau Voice v2 得分 79.6%（前代 65.1%）；Live Translate 支持 70 多种语言实时语音翻译，等待时间从 3 秒多降至 2 秒内；新增 2,000 多个预设声音、自定义声音复制与主动视频等能力。已在 Gemini 应用、翻译、Meet、AI Studio 与 Live API 上线，并将用于 12 月 10 日发售的智能眼镜。The Verge、Ars Technica、The Decoder 同日报导。",
+      "i18n": {
+        "en": {
+          "action": "Write a tweet / dig deeper: the latency bar for real-time voice agents just dropped another notch.",
+          "body": "On December 2, Google released the real-time voice models Gemini 4 Live and Gemini 4 Live Translate: first audio arrives in 0.39 seconds, over 3x faster than Gemini 3.8 Live; at the high thinking level it scores 79.6% on Tau Voice v2 (vs 65.1% for its predecessor); Live Translate covers 70+ languages for live speech translation, cutting the wait from over three seconds to under two; and the release adds 2,000+ preset voices, custom voice replication and proactive video. Live in the Gemini app, Translate, Meet, AI Studio and the Live API, and coming to smart glasses on sale December 10. Covered the same day by The Verge, Ars Technica and The Decoder.",
+          "title": "Google launches Gemini 4 Live: voice replies in 0.39s, over 3x faster"
+        },
+        "ja": {
+          "action": "ツイートを書く / 深掘りする。リアルタイム音声エージェントの遅延の壁がまた一段下がった。",
+          "body": "12 月 2 日、Google はリアルタイム音声モデル Gemini 4 Live と Gemini 4 Live Translate を発表した。最初の音声までの遅延は 0.39 秒で、Gemini 3.8 Live の 3 倍以上高速。高思考レベルでは Tau Voice v2 で 79.6%（前世代は 65.1%）。Live Translate は 70 以上の言語でリアルタイム音声翻訳に対応し、待ち時間を 3 秒超から 2 秒未満に短縮。2,000 以上のプリセット音声、カスタム音声複製、プロアクティブ動画などの機能も追加された。Gemini アプリ、翻訳、Meet、AI Studio、Live API で提供開始。12 月 10 日発売のスマートグラスにも搭載される。同日、The Verge、Ars Technica、The Decoder が報じた。",
+          "title": "Google が Gemini 4 Live を発表。音声応答 0.39 秒で 3 倍以上高速に"
+        }
+      },
+      "is_new": true,
+      "level": "must",
+      "links": [
+        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+        "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
+        "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/"
+      ],
+      "sources": [
+        "Google",
+        "The Verge",
+        "Ars Technica",
+        "The Decoder"
+      ],
+      "title": "谷歌发布 Gemini 4 Live：语音回应 0.39 秒，快 3 倍多",
+      "plugins": {
+        "momentum": {
+          "score": 46
+        },
+        "tickers": {
+          "entities": [
+            {
+              "type": "ticker",
+              "name": "GOOGL"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "action": "深入研究：先看审计再决定是否跟进，勿直接上生产机。",
+      "body": "Eric Hartford 的 QuixiAI 11 月 27 日公开 nvdriver：用 no_std Rust 重写 NVIDIA Linux 内核驱动，目标是无需改动 CUDA、PyTorch 与 nvidia-smi 即可替换官方闭源驱动，并去掉官方驱动的消费级限制（GPU 直连、NVENC 会话数等）。12 月 1 日单日 +2,241 stars 居 GitHub 日榜首位，5 天达 5,908 stars；11 月 30 日 HN 帖 907 分/451 评。但两份独立审计指出争议：自述“clean-room”，其 agent 规则却要求先反编译官方驱动二进制；README 称 77/77 CUDA 对等、V100 内存带宽高 26.2%，而仓库自带账本写明“尚未实现 GPU 执行”、功能未经验证。作者称仅在 8 块 Tesla V100 上验证。",
+      "i18n": {
+        "en": {
+          "action": "Dig deeper: read the audits before following up — don't put it on a production machine.",
+          "body": "QuixiAI, Eric Hartford's org, published nvdriver on November 27: a no_std Rust rewrite of Nvidia's Linux kernel driver, aiming to replace the proprietary driver with no changes to CUDA, PyTorch or nvidia-smi, while dropping the proprietary driver's consumer-tier limits (GPU-to-GPU transfers, NVENC session counts and more). It gained 2,241 stars on December 1 alone, topping GitHub's daily chart, reaching 5,908 stars in 5 days; its November 30 HN thread drew 907 points / 451 comments. But two independent audits dispute the claims: despite calling itself 'clean-room', its agent rules instruct contributors to decompile Nvidia's driver binary first; the README claims 77/77 CUDA parity and 26.2% higher V100 memory bandwidth, while the repo's own ledger states GPU execution is 'not yet implemented' and functionality is unverified. The author says testing covered only eight Tesla V100 cards.",
+          "title": "nvdriver: an open-source Rust rewrite of Nvidia's driver — 5,908 stars in 5 days, but its 'clean-room' claim is disputed"
+        },
+        "ja": {
+          "action": "深掘りする。監査を読んでから追うこと。本番機には載せないこと。",
+          "body": "エリック・ハートフォード氏の QuixiAI は 11 月 27 日、nvdriver を公開した。no_std Rust による NVIDIA Linux カーネルドライバの書き換えで、CUDA、PyTorch、nvidia-smi を変更せずに公式の非公開ドライバを置き換え、GPU 間転送や NVENC セッション数などの民生向け制限を外すことを狙う。12 月 1 日の 1 日だけで 2,241 スターを獲得して GitHub 日間首位となり、5 日で 5,908 スターに到達。11 月 30 日の HN スレッドは 907 ポイント／451 コメント。だが 2 件の独立監査が主張に疑問を呈している。「クリーンルーム」と自称しながら、エージェント向け規則は公式ドライバのバイナリを先に逆コンパイルするよう指示している。README は 77/77 の CUDA 互換と V100 のメモリ帯域 26.2% 向上をうたうが、リポジトリ内の台帳は「GPU 実行は未実装」で機能は未検証と記す。作者によれば検証は Tesla V100 8 枚のみ。",
+          "title": "nvdriver。NVIDIA ドライバのオープンソース Rust 書き換え、5 日で 5,908 スター。ただし「クリーンルーム」主張に疑問符"
+        }
+      },
+      "is_new": true,
+      "level": "must",
+      "links": [
+        "https://github.com/QuixiAI/nvdriver",
+        "https://cybernews.com/tech/developer-reverse-engineers-nvidia-driver-unlocks-more-performance/",
+        "https://www.solosoft.dev/post/nvdriver-audit-clean-room-claims-measured/"
+      ],
+      "sources": [
+        "GitHub",
+        "Hacker News",
+        "Cybernews"
+      ],
+      "title": "nvdriver：开源 Rust 重写 NVIDIA 驱动，5 天 5,908 stars，但“clean-room”说法遭质疑",
+      "plugins": {
+        "momentum": {
+          "score": 41
+        },
+        "tickers": {
+          "entities": [
+            {
+              "type": "ticker",
+              "name": "NVDA"
+            },
+            {
+              "type": "ticker",
+              "name": "TSLA"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "action": "仅记录：系统级兼容层现象，关注后续可玩性进展。",
+      "body": "11 月 29 日，GitHub 热榜前 8 名中有 5 个是 Xbox Series 兼容层仓库，合计 41,000+ stars：xcl-dev/xcl（9,068 stars，11 月 20 日创建，Rust 编写的 Wine/Proton 风格兼容层，原生运行 Xbox Series X|S 游戏代码、把 RDNA2 着色器重编译为 DXIL，已可玩《我的世界》预览版与《圣兽之王》）、Marvisak/VIctory（11 月 29 日时 14,226 stars，GTA VI 已能启动到序章）、portwatch-vi（8,240 stars，进度追踪器）等。xcl 本周新增约 554 stars（GitTrend），增速已放缓；多家报道提醒：仓库不含游戏文件与解密工具，GTA VI 相关承诺多为假货。",
+      "i18n": {
+        "en": {
+          "action": "Just record it: a systems-level compatibility-layer phenomenon — watch for playability progress.",
+          "body": "On November 29, five of the top eight GitHub trending repositories were Xbox Series compatibility layers, with 41,000+ stars combined: xcl-dev/xcl (9,068 stars, created November 20 — a Wine/Proton-style layer in Rust that runs Xbox Series X|S game code natively and recompiles RDNA2 shaders to DXIL; Minecraft Preview and Unicorn Overlord are already playable), Marvisak/VIctory (14,226 stars as of November 29; GTA VI already boots to the prologue) and portwatch-vi (8,240 stars, a progress tracker), among others. xcl gained about 554 stars this week (GitTrend) and its growth has slowed; several reports warn the repos contain no game files or decryption tools, and most GTA VI promises elsewhere are fakes.",
+          "title": "Xbox compatibility-layer cluster tops GitHub trending: xcl leads, aiming to bring GTA VI to PC"
+        },
+        "ja": {
+          "action": "記録のみ。システムレベルの互換層現象として、遊べるようになる進展を追う。",
+          "body": "11 月 29 日、GitHub トレンド上位 8 件のうち 5 件が Xbox Series 互換層のリポジトリで、合計 41,000 スター超。xcl-dev/xcl（9,068 スター、11 月 20 日作成。Wine／Proton 風の互換層を Rust で実装し、Xbox Series X|S のゲームコードをネイティブ実行、RDNA2 シェーダを DXIL に再コンパイル。Minecraft Preview と Unicorn Overlord がすでに遊べる）、Marvisak/VIctory（11 月 29 日時点で 14,226 スター。GTA VI がプロローグまで起動）、portwatch-vi（8,240 スター、進捗トラッカー）など。xcl は今週約 554 スター増（GitTrend）で伸びは鈍化。複数の報道は、リポジトリにゲームファイルや復号ツールは含まれず、GTA VI 関連のうたい文句の多くは偽物だと注意を促している。",
+          "title": "Xbox 互換層クラスタが GitHub トレンドを席巻。xcl が先頭、GTA VI の PC 移植を目指す"
+        }
+      },
+      "is_new": true,
+      "level": "watch",
+      "links": [
+        "https://github.com/xcl-dev/xcl",
+        "https://codesource.io/blog/inside-victory-xcl-xbox-series-compatibility-layers-windows",
+        "https://dev.to/githubopensource/run-xbox-series-games-on-pc-open-source-rust-compatibility-layer-13lj"
+      ],
+      "sources": [
+        "GitHub",
+        "DEV",
+        "CodeSource"
+      ],
+      "title": "Xbox 兼容层集群冲上 GitHub 热榜：xcl 领衔，目标 GTA VI 上 PC",
+      "plugins": {
+        "momentum": {
+          "score": 41
+        }
+      }
+    },
+    {
+      "action": "深入研究：汇编裸机推理的极限演示，等独立复现再跟进。",
+      "body": "alesha-pro 的 llm.asm：用 100% 纯 x86-64 NASM 汇编写出 Qwen3-0.6B 推理（12KB）、可启动裸机 OS（22KB）与从零手写 Mini-GPT 训练器（32KB），零 C、零 libc、零依赖；GitHub 8 天 5,259 stars。同日 r/LocalLLaMA 热帖首位是同类作品：发帖者称用单个 528KB 纯汇编 UEFI 文件在 RTX 3090 上裸机启动 Qwen3.6-35B-A3B（64K 上下文），自称比 llama.cpp CUDA 快 44%；该帖 406 票/78 评论。数字均为作者自报，未经独立验证。",
+      "i18n": {
+        "en": {
+          "action": "Dig deeper: a bare-metal assembly inference showcase — wait for independent reproduction before following up.",
+          "body": "alesha-pro's llm.asm packs Qwen3-0.6B inference (12KB), a bootable bare-metal OS (22KB) and a from-scratch Mini-GPT trainer (32KB) into 100% pure x86-64 NASM assembly — zero C, zero libc, zero dependencies; 5,259 stars on GitHub in 8 days. The same day, the top post on r/LocalLLaMA showed a kindred project: its author claims a single 528KB pure-assembly UEFI file boots Qwen3.6-35B-A3B (64K context) bare-metal on an RTX 3090, 44% faster than llama.cpp CUDA; the post drew 406 upvotes / 78 comments. All figures are the authors' own claims, unverified independently.",
+          "title": "llm.asm: bare-metal models in pure assembly — Qwen3.6-35B in a 528KB UEFI file"
+        },
+        "ja": {
+          "action": "深掘りする。アセンブリによるベアメタル推論の限界デモ。独立した再現を待ってから追う。",
+          "body": "alesha-pro の llm.asm は、Qwen3-0.6B の推論（12KB）、起動可能なベアメタル OS（22KB）、ゼロから手書きの Mini-GPT トレーナー（32KB）を 100% 純粋な x86-64 NASM アセンブリで実装。C なし、libc なし、依存関係なし。GitHub で 8 日間に 5,259 スター。同日、r/LocalLLaMA のトップ投稿は同系統の作品で、投稿者によれば 528KB の純アセンブリ UEFI ファイル 1 個で RTX 3090 上に Qwen3.6-35B-A3B（64K コンテキスト）をベアメタル起動し、llama.cpp CUDA より 44% 高速だという。同投稿は 406 票／78 コメント。数字はいずれも作者の自己申告で、独立検証はされていない。",
+          "title": "llm.asm。純アセンブリでベアメタル推論。Qwen3.6-35B を 528KB の UEFI ファイルに"
+        }
+      },
+      "is_new": true,
+      "level": "watch",
+      "links": [
+        "https://github.com/alesha-pro/llm.asm",
+        "https://www.reddit.com/r/LocalLLaMA/comments/1ybh30x/i_deleted_linux_nvidiako_cuda_c_and_libc_and/"
+      ],
+      "sources": [
+        "GitHub",
+        "Reddit"
+      ],
+      "title": "llm.asm：纯汇编裸机跑模型，Qwen3.6-35B 塞进 528KB UEFI 文件",
+      "plugins": {
+        "momentum": {
+          "score": 69
+        }
+      }
+    },
+    {
+      "action": "仅记录：开发者工具链的最大不确定性解除。",
+      "body": "12 月 2 日，OpenAI 宣布与 SpaceX 达成新协议，OpenAI 模型继续留在 Grok Build（原 Cursor）内，并向更多开发者与企业扩大 Astra 模型接入；Grok Build 确认 GPT-6 全家（含 GPT-6.2 Astra 与 Sol）均可继续使用。反转了 8 月的断供决定：SpaceX 8 月以 600 亿美元收购 Cursor 后，OpenAI 以“无法确信 SpaceX 遵守使用条款”为由通知终止合作、原定 11 月 12 日断供，后延期至今。新协议附加更严格的模型与输出使用保护。TechCrunch、路透均报道；双方随后在 X 上确认。",
+      "i18n": {
+        "en": {
+          "action": "Just record it: the biggest uncertainty over the developer toolchain is lifted.",
+          "body": "On December 2, OpenAI announced a new agreement with SpaceX keeping OpenAI models inside Grok Build (formerly Cursor) and expanding access to its Astra models to more developers and businesses; Grok Build confirmed the full GPT-6 family (including GPT-6.2 Astra and Sol) remains available. It reverses the August cutoff decision: after SpaceX acquired Cursor for $60 billion in August, OpenAI notified it of termination — citing doubts SpaceX would comply with its terms — with a November 12 cutoff that was later extended. The new deal adds stricter protections on how models and outputs may be used. Reported by TechCrunch and Reuters; both sides then confirmed on X.",
+          "title": "OpenAI and SpaceX strike a new deal: the full GPT-6 family stays in Grok Build"
+        },
+        "ja": {
+          "action": "記録のみ。開発者ツールチェーンをめぐる最大の不確実性が解消された。",
+          "body": "12 月 2 日、OpenAI は SpaceX との新協定を発表。OpenAI のモデルは Grok Build（旧 Cursor）内に残り、Astra モデルへのアクセスはより多くの開発者と企業に拡大される。Grok Build は GPT-6 ファミリー全種（GPT-6.2 Astra と Sol を含む）が引き続き利用可能だと確認した。8 月の打ち切り決定の反転だ。SpaceX が 8 月に 600 億ドルで Cursor を買収した後、OpenAI は SpaceX が利用規約を順守すると確信できないとして契約終了を通告し、11 月 12 日の打ち切りを予定したが、その後延期されていた。新協定にはモデルと出力の利用に関するより厳しい保護措置が付く。TechCrunch とロイターが報道。両社はその後 X で確認した。",
+          "title": "OpenAI と SpaceX が新協定。GPT-6 ファミリー全種が Grok Build に残留"
+        }
+      },
+      "is_new": false,
+      "level": "watch",
+      "links": [
+        "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
+        "https://www.channelnewsasia.com/business/openai-reverses-plan-cut-spacex-owned-grok-build-access-its-models-6600696"
+      ],
+      "sources": [
+        "TechCrunch",
+        "Reuters"
+      ],
+      "title": "OpenAI 与 SpaceX 达成新协议：GPT-6 全家继续留在 Grok Build",
+      "plugins": {
+        "momentum": {
+          "score": 36
+        }
+      }
+    },
+    {
+      "action": "仅记录。",
+      "body": "wrong-nebula/forma 当日上线即获 2,245 stars：1.2MB 纯 Rust 重写的无头 Blender，3D B-rep 建模引擎 + CLI + MCP 服务器，面向 AI agent。GitHub 单源新面孔。",
+      "i18n": {
+        "en": {
+          "action": "Just record it.",
+          "body": "wrong-nebula/forma gained 2,245 stars on its first day: a 1.2MB pure-Rust rewrite of headless Blender — a 3D B-rep modeling engine with a CLI and an MCP server, built for AI agents. A single-source new face from GitHub.",
+          "title": "forma: a 1.2MB pure-Rust rewrite of headless Blender, built for AI agents"
+        },
+        "ja": {
+          "action": "記録のみ。",
+          "body": "wrong-nebula/forma は公開初日に 2,245 スターを獲得。1.2MB の純 Rust によるヘッドレス Blender の書き換えで、3D B-rep モデリングエンジン、CLI、MCP サーバーを備え、AI エージェント向けに作られた。GitHub 単一ソースの新顔。",
+          "title": "forma。1.2MB の純 Rust によるヘッドレス Blender 書き換え、AI エージェント向け"
+        }
+      },
+      "is_new": true,
+      "level": "echo",
+      "links": [
+        "https://github.com/wrong-nebula/forma"
+      ],
+      "sources": [
+        "GitHub"
+      ],
+      "title": "forma：1.2MB 纯 Rust 重写无头 Blender，面向 AI agent",
+      "plugins": {
+        "momentum": {
+          "score": 31
+        }
+      }
+    }
+  ]
+}

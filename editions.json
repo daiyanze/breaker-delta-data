@@ -40,10 +40,11 @@
     "2026-12-01-morning.json",
     "2026-12-02-evening.json",
     "2026-12-02-morning.json",
+    "2026-12-03-evening.json",
     "2026-12-03-morning.json"
   ],
   "plugin_pages": [
     "momentum"
   ],
-  "updated_at": "2026-12-02T21:10:27Z"
+  "updated_at": "2026-12-03T09:10:25Z"
 }
