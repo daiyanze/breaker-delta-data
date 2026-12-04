@@ -3250,7 +3250,9 @@
         "MoneyControl",
         "The Wall Street Journal",
         "The Times",
-        "CNN"
+        "CNN",
+        "The Atlantic",
+        "Wikipedia"
       ],
       "history": [
         {
@@ -3299,6 +3301,10 @@
         },
         {
           "date": "2026-12-03",
+          "grade": "must"
+        },
+        {
+          "date": "2026-12-04",
           "grade": "must"
         },
         {
@@ -5081,6 +5087,10 @@
         {
           "date": "2026-12-04",
           "grade": "must"
+        },
+        {
+          "date": "2026-12-04",
+          "grade": "must"
         }
       ],
       "review": {
@@ -5468,16 +5478,24 @@
     {
       "name": "OpenAI 融资遇阻",
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-04",
       "sources": [
         "Financial Times",
         "CoinDesk",
         "The Decoder",
-        "Bloomberg"
+        "Bloomberg",
+        "The Wall Street Journal",
+        "CNBC",
+        "BBC",
+        "Yahoo Finance"
       ],
       "history": [
         {
           "date": "2026-12-02",
+          "grade": "must"
+        },
+        {
+          "date": "2026-12-04",
           "grade": "must"
         }
       ],
@@ -5868,6 +5886,10 @@
         {
           "date": "2026-12-04",
           "grade": "must"
+        },
+        {
+          "date": "2026-12-04",
+          "grade": "watch"
         }
       ],
       "review": {
@@ -5981,7 +6003,8 @@
       "last_seen": "2026-12-04",
       "sources": [
         "Hacker News",
-        "Hugging Face"
+        "Hugging Face",
+        "The Decoder"
       ],
       "history": [
         {
@@ -5991,6 +6014,10 @@
         {
           "date": "2026-12-04",
           "grade": "echo"
+        },
+        {
+          "date": "2026-12-04",
+          "grade": "watch"
         }
       ],
       "review": {
@@ -6035,6 +6062,10 @@
         "X"
       ],
       "history": [
+        {
+          "date": "2026-12-04",
+          "grade": "must"
+        },
         {
           "date": "2026-12-04",
           "grade": "must"
@@ -6101,6 +6132,51 @@
         {
           "date": "2026-12-04",
           "grade": "echo"
+        }
+      ],
+      "review": {
+        "due": null,
+        "result": null,
+        "checked_on": null,
+        "_first_seen": "2026-12-04"
+      }
+    },
+    {
+      "name": "美国银行被曝向 Reddit 与 X 分享客户社保号",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "sources": [
+        "Hacker News",
+        "TechCrunch",
+        "Mastodon"
+      ],
+      "history": [
+        {
+          "date": "2026-12-04",
+          "grade": "watch"
+        }
+      ],
+      "review": {
+        "due": null,
+        "result": null,
+        "checked_on": null,
+        "_first_seen": "2026-12-04"
+      }
+    },
+    {
+      "name": "比尔·盖茨致国会公开信",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "sources": [
+        "Gates Notes",
+        "X",
+        "The Decoder",
+        "Yahoo Finance"
+      ],
+      "history": [
+        {
+          "date": "2026-12-04",
+          "grade": "watch"
         }
       ],
       "review": {

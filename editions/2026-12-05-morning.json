@@ -1,0 +1,297 @@
+{
+  "date": "2026-12-05",
+  "items": [
+    {
+      "action": "写 tweet / 深入研究：OpenAI 收入停滞是「AI 泡沫」论的关键新证据，值得一篇观察 tweet；注意信源为 WSJ 知情人士、OpenAI 未置评。",
+      "body": "12 月 4 日《华尔街日报》独家：OpenAI 11 月底年化收入约 500 亿美元，与 9 月底基本持平，比内部第四季度预期低近 20%；知情人士称主因是 GPT-6.2 反响平平，消费与企业用户支出均不及预期；OpenAI 未置评。这是 12 月 2 日「融资遇阻」话题的延续：$20B 轮难产、目标估值从 $1.4T+ 下调至 $1.25T。市场反应：纳指周五跌超 2%（盘前期货一度跌 2.6%），英伟达跌 8%，软银东京跌 7%，IREN 跌 10%；Anthropic 股价亦随板块下滑，此前较 $83 发行价一度涨 45%。OpenAI 已签下到 2030 年底约 7,500 亿美元算力承诺，收入停滞令其上市计划承压。",
+      "i18n": {
+        "en": {
+          "action": "Write a tweet / dig deeper: stalled OpenAI revenue is key new evidence for the 'AI bubble' case — worth an observation tweet. Note the source is WSJ's people familiar with the matter, and OpenAI did not comment.",
+          "body": "On December 4, The Wall Street Journal reported that OpenAI ended November with about $50 billion in annualized revenue — roughly flat since the end of September and nearly 20% below its internal fourth-quarter outlook — with people familiar with the matter blaming the lackluster debut of GPT-6.2; OpenAI did not comment. It extends the December 2 'fundraising stalls' thread: the $20B round is struggling and the target valuation was cut to $1.25T. Markets reacted on Friday: the Nasdaq slid more than 2% (futures were down 2.6% premarket), Nvidia fell 8%, SoftBank dropped 7% in Tokyo, and IREN plunged 10%; Anthropic shares slid with the sector after rallying to 45% above its $83 IPO price. OpenAI has signed about $750 billion in computing commitments through the end of the decade, so stalled revenue pressures its listing plans.",
+          "title": "OpenAI misses internal revenue targets as AI stocks slide"
+        },
+        "ja": {
+          "action": "ツイートを書く / 深掘りする。OpenAIの売上停滞は「AIバブル」論の重要な新証拠であり、観察ツイートに値する。情報源はWSJの関係者で、OpenAIはコメントしていないことに注意。",
+          "body": "12月4日、ウォール・ストリート・ジャーナルは、OpenAIの11月末の年換算売上が約500億ドルで、9月末とほぼ横ばい、社内の第4四半期見通しを約20%下回ったと報じた。関係者によると主因はGPT-6.2の不発で、OpenAIはコメントしていない。12月2日の「資金調達難航」の続きでもある。200億ドルの調達は難航し、目標評価額は1.25兆ドルに引き下げられた。市場は金曜日に反応し、ナスダックは2%以上下落（先物は寄り前2.6%安）、エヌビディアは8%安、ソフトバンクは東京で7%安、IRENは10%急落した。アンソロピック株も、IPO価格83ドルから一時45%高まで反発した後に連れ安した。OpenAIは2030年末までに約7,500億ドルのコンピューティング契約を結んでおり、売上の停滞は上場計画への圧力になる。",
+          "title": "OpenAI、内部の売上目標に届かず　AI株が全面安"
+        }
+      },
+      "is_new": true,
+      "level": "must",
+      "links": [
+        "https://www.wsj.com/tech/ai/anthropic-ipo-openai-funding-a98add56",
+        "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB6S0h5TkF2WHhrbUdzb0RrVFdpYm9MLXRDbWtIS1pzLVBkeThLV0NJRVU4UVVvVlIzVlRsTXROaU03STkyaUphZ000ODFmcWI4QkNVQkFKVXBYYkU?oc=5"
+      ],
+      "sources": [
+        "The Wall Street Journal",
+        "CNBC",
+        "BBC",
+        "Yahoo Finance"
+      ],
+      "title": "OpenAI 收入未达内部目标，AI 股集体下挫",
+      "plugins": {
+        "momentum": {
+          "score": 46
+        },
+        "tickers": {
+          "entities": [
+            {
+              "type": "ticker",
+              "name": "NVDA"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "action": "仅记录：等 12 月 17 日 Lutnick 节点再跟进。",
+      "body": "12 月 3 日参议院银行委员会公开听证后，质疑继续发酵：TechCrunch 12 月 4 日长文称听证让英伟达的麻烦更大；《华尔街日报》称议员质疑这位事必躬亲的 CEO 为何错过这么多危险信号；《大西洋月刊》称「黄仁勋的神话正在瓦解」；参议员 Warren 称其在听证会上 demonstrably lied，将启动向司法部移交程序；CNN 曝其 2019 年至今年初持有高级安全许可。市场亦受拖累：英伟达周五跌 8%。维基热读 Jensen Huang 第 9 位。下一节点仍是 12 月 17 日：商务部长 Lutnick 出席与否。",
+      "i18n": {
+        "en": {
+          "action": "Just record: wait for the December 17 Lutnick node before following up.",
+          "body": "After the December 3 Senate Banking Committee hearing, scrutiny kept building: TechCrunch wrote on December 4 that the testimony 'has made Nvidia's mess a lot bigger'; The Wall Street Journal asked how the hands-on CEO missed so many red flags; The Atlantic declared 'The Myth of Jensen Huang Is Unraveling'; Senator Warren said he 'demonstrably lied' at the hearing and will start a Justice Department referral; CNN reported he held a high-level security clearance from 2019 until earlier this year. Nvidia fell 8% on Friday. Jensen Huang ranked 9th on Wikipedia's most-read list. The next node is still December 17: whether Commerce Secretary Lutnick shows up.",
+          "title": "Huang hearing fallout: bipartisan doubts grow, Warren seeks DOJ referral"
+        },
+        "ja": {
+          "action": "記録のみ。12月17日のラトニック氏の節目を待ってから追う。",
+          "body": "12月3日の上院銀行委員会の公開公聴会後、追及は続いた。TechCrunchは12月4日、証言がエヌビディアの問題をさらに大きくしたと書いた。ウォール・ストリート・ジャーナルは、細部まで把握するCEOがなぜこれほど多くの危険信号を見逃したのかと問い、The Atlanticは「黄仁勲の神話が崩れつつある」とした。ウォーレン上院議員は公聴会で同氏が「明らかに嘘をついた」として司法省への送致手続きを始めると述べた。CNNは、同氏が2019年から今年初めまで高度な安全許可を持っていたと報じた。エヌビディア株は金曜日に8%下落した。ウィキペディアの閲覧数ランキングでジェンスン・フアンは第9位。次の節目は12月17日で、ラトニック商務長官が出席するかどうかが焦点。",
+          "title": "黄仁勲氏の公聴会余波：両党の疑念が拡大、ウォーレン氏は司法省への送致を求める"
+        }
+      },
+      "is_new": false,
+      "level": "must",
+      "links": [
+        "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+        "https://www.wsj.com/articles/lawmakers-question-how-nvidias-hands-on-ceo-missed-so-many-red-flags-c8a90ed7"
+      ],
+      "sources": [
+        "TechCrunch",
+        "The Wall Street Journal",
+        "The Atlantic",
+        "CNN",
+        "Wikipedia"
+      ],
+      "title": "黄仁勋参议院听证后续：两党质疑升级，Warren 要求移交司法部",
+      "plugins": {
+        "momentum": {
+          "score": 72
+        },
+        "tickers": {
+          "entities": [
+            {
+              "type": "ticker",
+              "name": "NVDA"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "action": "写 tweet / 深入研究：首个可本地跑的 Qwen4 权重，热度仍在爬升，值得一篇观察 tweet；注意参数口径——35B 是主参数，完整检查点约 57B。",
+      "body": "阿里巴巴 Qwen4 首个开源权重继续发酵：Hugging Face likes 从上线当日 2,392 涨到 4,035，仍居热榜第 1；HF 12 月 4 日发官方博客「Welcome Qwen 4」；r/LocalLLaMA 主帖 724 条评论、实测帖 332 条，RTX 6000 上 100+ tokens/秒、M5 MacBook 84+ 的早期数据被反复引用；Artificial Analysis 智力指数 25 分，为 150B 参数以下最高（Mistral Large 4 为 26、Qwen3.8-Flash-Next 为 28）；12 月 4 日上架 OpenRouter；unsloth GGUF 量化版 1,328 likes。",
+      "i18n": {
+        "en": {
+          "action": "Write a tweet / dig deeper: the first locally runnable Qwen4 weights, still climbing — worth an observation tweet. Mind the parameter counting: 35B is the main network; the full checkpoint is about 57B.",
+          "body": "Alibaba's first open Qwen4 weights keep climbing: Hugging Face likes rose from 2,392 on launch day to 4,035, still No. 1 on trending; Hugging Face published an official launch post, 'Welcome Qwen 4,' on December 4; the r/LocalLLaMA launch thread drew 724 comments and the benchmarks thread 332, with early reports of 100+ tokens/sec on an RTX 6000 and 84+ on an M5 MacBook; Artificial Analysis gives it 25 on the Intelligence Index — the highest under 150B parameters (Mistral Large 4 scores 26, Qwen3.8-Flash-Next 28); it listed on OpenRouter on December 4; unsloth's GGUF build has 1,328 likes.",
+          "title": "Qwen4-35B-A3B: Hugging Face likes pass 4,000; r/LocalLLaMA thread hits 724 comments"
+        },
+        "ja": {
+          "action": "ツイートを書く / 深掘りする。ローカルで動かせる初のQwen4重みで、熱はまだ上昇中。観察ツイートに値する。パラメータ数の数え方に注意——35Bは主ネットワークで、チェックポイント全体は約57B。",
+          "body": "アリババ初のオープンなQwen4重みは上昇を続けている。Hugging Faceのlikesは公開当日の2,392から4,035に増え、トレンド1位を維持。Hugging Faceは12月4日に公式ブログ「Welcome Qwen 4」を公開した。r/LocalLLaMAの公開スレッドは724コメント、ベンチマークのスレッドは332コメントで、RTX 6000で毎秒100トークン以上、M5 MacBookで84以上という初期報告が引用されている。Artificial Analysisの知能指数は25で、150Bパラメータ未満では最高（Mistral Large 4は26、Qwen3.8-Flash-Nextは28）。12月4日にOpenRouterにも上場し、unslothのGGUF版は1,328 likesを集めている。",
+          "title": "Qwen4-35B-A3B：Hugging Faceのlikesが4,000を突破、r/LocalLLaMAのスレッドは724コメント"
+        }
+      },
+      "is_new": false,
+      "level": "must",
+      "links": [
+        "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+        "https://news.ycombinator.com/item?id=50755448",
+        "https://huggingface.co/blog/qwen4"
+      ],
+      "sources": [
+        "Hugging Face",
+        "Hacker News",
+        "Reddit",
+        "X"
+      ],
+      "title": "Qwen4-35B-A3B：HF likes 破 4,000，Reddit 实测帖 724 评",
+      "plugins": {
+        "momentum": {
+          "score": 46
+        },
+        "tickers": {
+          "entities": [
+            {
+              "type": "ticker",
+              "name": "BABA"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "action": "仅记录：等 Anthropic 的后量子公告与 12 月 17 日听证再跟进。",
+      "body": "Anthropic 暂停前沿模型发布引出的后量子加密话题继续发酵：HN 新帖「AI 是否重新发现了 NSA 自 2015 年已知的密码攻击？」552 分/359 评；「Got PQC?」自查站 265 分/142 评；Lobsters 上 NSA 公告帖 187 分/118 评；The Verge 12 月 3 日发「加密末日谣言」降温文，称现行加密仍安全；但市场已反应：比特币跌破 50,000 美元，WSJ 称与加密安全担忧有关；Anthropic 另发「用蜜罐 token 封存 AI agent」研究。",
+      "i18n": {
+        "en": {
+          "action": "Just record: wait for Anthropic's post-quantum announcement and the December 17 hearing before following up.",
+          "body": "The post-quantum thread sparked by Anthropic's pause on frontier releases keeps fermenting: a new Hacker News post, 'Did AI rediscover a cryptographic attack NSA had known since 2015?', reached 552 points / 359 comments; the 'Got PQC?' self-check site hit 265 points / 142 comments; the NSA advisory thread scored 187 on Lobsters; The Verge published a December 3 cooler, 'Rumors of the encryption AI apocalypse keep coming,' saying current encryption is still safe. Markets reacted anyway: Bitcoin fell below $50,000, which The Wall Street Journal tied to encryption-security concerns. Anthropic separately published research on containing AI agents with honeytokens.",
+          "title": "Post-quantum crypto: HN asks if AI 'rediscovered' a 2015 NSA-known attack; Bitcoin drops below $50,000"
+        },
+        "ja": {
+          "action": "記録のみ。Anthropicのポスト量子に関する発表と12月17日の公聴会を待ってから追う。",
+          "body": "Anthropicのフロンティアモデル発表の一時停止をきっかけにしたポスト量子暗号の話題は発酵を続けている。Hacker Newsの新投稿「AIはNSAが2015年から知っていた暗号攻撃を再発見したのか」は552ポイント／359コメントに達した。自己診断サイト「Got PQC?」は265ポイント／142コメント。LobstersではNSA勧告のスレッドが187ポイント。The Vergeは12月3日に「暗号の黙示録の噂は絶えない」とする冷静な記事を出し、現行の暗号は依然安全とした。それでも市場は反応し、ビットコインは5万ドルを割り込み、ウォール・ストリート・ジャーナルは暗号の安全性への懸念と結びつけた。Anthropicは別途、ハニートークンでAIエージェントを封じ込める研究を発表した。",
+          "title": "ポスト量子暗号：AIが「NSAが2015年から知っていた攻撃を再発見したのか」とHNで議論、ビットコインは5万ドル割れ"
+        }
+      },
+      "is_new": false,
+      "level": "must",
+      "links": [
+        "https://an.dywa.ng/ecc.html",
+        "https://www.gotpqc.com",
+        "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors"
+      ],
+      "sources": [
+        "Hacker News",
+        "Lobsters",
+        "The Verge",
+        "Google News"
+      ],
+      "title": "后量子加密：HN 新帖追问 AI 是否「重新发现」NSA 已知攻击，比特币跌破 5 万美元",
+      "plugins": {
+        "momentum": {
+          "score": 68
+        }
+      }
+    },
+    {
+      "action": "仅记录：图像编辑赛道的新价格锚，留意后续实测对比。",
+      "body": "Black Forest Labs 12 月 3 日发布 FLUX 3.1 Image（The Decoder 12 月 4 日报道）：1MP 图像生成或编辑约 3 秒，fast 模式 $0.015/张、quality 模式 $0.030/张；新增笔刷遮罩编辑，遮罩外像素不动；图内文字可改写翻译、保持原字体；最高 16MP 输出。Hugging Face 上 flux-3-image-klein-comfy 仓库 4,078 likes、822,055 下载。注意：权重仅企业授权，未公开下载。",
+      "i18n": {
+        "en": {
+          "action": "Just record: a new price anchor for the image-editing race — watch for hands-on comparisons.",
+          "body": "Black Forest Labs launched FLUX 3.1 Image on December 3 (covered by The Decoder on December 4): a 1MP image generates or edits in about 3 seconds, at $0.015 per image in fast mode and $0.030 in quality mode; new brush-mask editing leaves pixels outside the mask untouched; text inside images can be rewritten or translated while keeping the original lettering; output up to 16MP. On Hugging Face, the flux-3-image-klein-comfy repo has 4,078 likes and 822,055 downloads. Note: weights are enterprise-licensed only, not a public download.",
+          "title": "FLUX 3.1 Image: 3-second 1MP edits at $0.015 per image"
+        },
+        "ja": {
+          "action": "記録のみ。画像編集競争における新たな価格の目安として、実測比較を待つ。",
+          "body": "Black Forest Labsは12月3日にFLUX 3.1 Imageを発表した（The Decoderが12月4日に報道）。1MPの画像を約3秒で生成・編集でき、fastモードは1枚0.015ドル、qualityモードは0.030ドル。新たにブラシによるマスク編集が加わり、マスク外のピクセルはそのまま残る。画像内の文字は元の書体を保ったまま書き換え・翻訳でき、最大16MPまで出力できる。Hugging Faceではflux-3-image-klein-comfyリポジトリが4,078 likes、822,055ダウンロード。注意：重みは企業向けライセンスのみで、公開ダウンロードはない。",
+          "title": "FLUX 3.1 Image：1MP画像を3秒で編集、1枚0.015ドル"
+        }
+      },
+      "is_new": false,
+      "level": "watch",
+      "links": [
+        "https://the-decoder.com/black-forest-labs-launches-flux-3-1-image-with-three-second-1-megapixel-edits-starting-at-0-015/",
+        "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy"
+      ],
+      "sources": [
+        "The Decoder",
+        "Hugging Face"
+      ],
+      "title": "FLUX 3.1 Image：3 秒改 1MP 图，$0.015 一张",
+      "plugins": {
+        "momentum": {
+          "score": 36
+        }
+      }
+    },
+    {
+      "action": "仅记录：等独立实测或新来源再判断。",
+      "body": "纯 Rust 重写的无头 Blender（1.2MB，3D B-rep 建模引擎 + CLI + MCP，面向 AI agent）继续涨：GitHub 从 12 月 4 日晚报的 6,223 stars 涨到 7,503，约 12 小时新增 1,280；仓库创建仅 2 天。本期未见新独立来源，等级由 🔥 降为 👀。",
+      "i18n": {
+        "en": {
+          "action": "Just record: wait for independent hands-on tests or a new source before judging.",
+          "body": "The pure-Rust headless Blender rewrite (1.2MB, a 3D B-rep modeling engine + CLI + MCP, built for AI agents) keeps growing: GitHub stars rose from 6,223 at the December 4 evening edition to 7,503 — about 1,280 in 12 hours — just 2 days after creation. No new independent source appeared this edition, so the grade steps down from must-see to watch.",
+          "title": "forma: 7,503 stars in 2 days, still climbing but no new source"
+        },
+        "ja": {
+          "action": "記録のみ。独立した実測や新たなソースが出てから判断する。",
+          "body": "純Rustで書き直したヘッドレスBlender（1.2MB、3D B-repモデリングエンジン＋CLI＋MCP、AIエージェント向け）は伸び続けている。GitHubのstarsは12月4日夕刊の6,223から7,503へ、約12時間で約1,280増えた。公開からわずか2日。今期は新たな独立ソースが現れなかったため、評価を必見から注目へ下げる。",
+          "title": "forma：2日で7,503 stars、伸びは続くが新ソースなし"
+        }
+      },
+      "is_new": false,
+      "level": "watch",
+      "links": [
+        "https://github.com/wrong-nebula/forma"
+      ],
+      "sources": [
+        "GitHub"
+      ],
+      "title": "forma：2 天 7,503 stars，增速仍高但无新源",
+      "plugins": {
+        "momentum": {
+          "score": 31
+        }
+      }
+    },
+    {
+      "action": "仅记录：隐私与追踪脚本的老问题在 AI 时代的新案例，留意银行回应。",
+      "body": "TechCrunch 12 月 3 日独家：逾六家美国银行的在线开户表单通过第三方追踪脚本，把申请人社保号、邮箱、电话发给 Reddit、X 等广告巨头——即使表单从未提交。Hacker News 讨论帖 564 分/219 评登首页；Mastodon 也在讨论。研究方 Melurna 称问题出在表单内置的追踪代码。",
+      "i18n": {
+        "en": {
+          "action": "Just record: an old privacy-and-tracking-script problem in a new AI-era case — watch for bank responses.",
+          "body": "A TechCrunch exclusive on December 3: online sign-up forms at more than half a dozen US banks sent applicants' Social Security numbers, emails and phone numbers to advertising giants including Reddit and X through third-party tracking scripts — even when the form was never submitted. The Hacker News discussion reached 564 points / 219 comments on the front page; Mastodon is discussing it too. The researchers at Melurna blame tracking code built into the forms.",
+          "title": "US banks found sharing customers' Social Security numbers with Reddit and X"
+        },
+        "ja": {
+          "action": "記録のみ。プライバシーと追跡スクリプトの古い問題がAI時代に現れた新たな事例として、銀行側の対応を待つ。",
+          "body": "TechCrunchの12月3日の独占報道によると、6行以上の米銀のオンライン申込フォームが、サードパーティの追跡スクリプトを通じて、申込者の社会保障番号やメールアドレス、電話番号をRedditやXなどの広告大手に送っていた。フォームが送信されなかった場合でも送られていた。Hacker Newsの議論は564ポイント／219コメントでトップページに載り、Mastodonでも議論されている。調査したMelurnaは、フォームに組み込まれた追跡コードが原因だとしている。",
+          "title": "米銀が顧客の社会保障番号をRedditやXと共有していたと判明"
+        }
+      },
+      "is_new": true,
+      "level": "watch",
+      "links": [
+        "https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/",
+        "https://techcrunch.com/2026/12/03/us-banks-are-sharing-social-security-numbers-with-advertising-giants-reddit-and-x/"
+      ],
+      "sources": [
+        "Hacker News",
+        "TechCrunch",
+        "Mastodon"
+      ],
+      "title": "美国银行被曝向 Reddit 与 X 分享客户社保号",
+      "plugins": {
+        "momentum": {
+          "score": 52
+        }
+      }
+    },
+    {
+      "action": "仅记录：AI 治理从行业自律转向立法议程的标志，留意 2027 年 1 月新国会是否接招。",
+      "body": "12 月 4 日，盖茨在 Gates Notes 发表致国会公开信《A bipartisan AI agenda for the first 100 days》，呼吁新一届国会把 AI 列为最高优先，提出七点议程：国会内部用 AI、公共服务试点、设立 AI 政策单一问责点、为就业冲击做准备、要求先进模型发布前提交安全评估、保护使用 AI 伴侣的儿童、加强生物与网络安全。他警告 AI 很快将在多数任务上超越人类，「许多岗位会消失，有些是永久的」；Challenger 报告称 11 月有 20,992 人裁员归因于 AI，占当月总数 28%。信件在 X 上发布，The Decoder、雅虎财经等跟进。",
+      "i18n": {
+        "en": {
+          "action": "Just record: a marker of AI governance moving from industry self-regulation to a legislative agenda — watch whether the new Congress picks it up in January 2027.",
+          "body": "On December 4, Gates published an open letter on Gates Notes, 'A bipartisan AI agenda for the first 100 days,' urging the incoming Congress to make AI its highest priority, with a seven-point agenda: using AI inside congressional offices, public-service pilots, a single point of accountability for AI policy, preparing for labor-market disruption, pre-release safety evaluations for advanced models, protecting children who use AI companions, and stronger bio- and cybersecurity. He warned AI will soon beat people at most tasks: 'Many jobs will disappear, some permanently.' A Challenger report cited 20,992 US job cuts in November attributed to AI — 28% of the month's total. The letter was announced on X; The Decoder and Yahoo Finance followed up.",
+          "title": "Bill Gates's open letter to Congress: make AI the incoming Congress's top priority"
+        },
+        "ja": {
+          "action": "記録のみ。AIガバナンスが業界の自主規制から立法の議題へ移る節目として、2027年1月の新議会が取り上げるかどうかを見る。",
+          "body": "12月4日、ゲイツはGates Notesに公開書簡「A bipartisan AI agenda for the first 100 days」を発表し、次期議会にAIを最優先課題とするよう求め、7項目の議程を示した。議会内でのAI活用、公共サービスの試行、AI政策の単一の責任体制、労働市場への衝撃への備え、先進モデルの公開前安全評価、AIコンパニオンを使う子どもの保護、バイオ・サイバーセキュリティの強化である。AIはまもなくほとんどのタスクで人間を上回ると警告し、「多くの仕事が消え、中には恒久的なものもある」と述べた。Challengerの報告によると、11月の米国の人員削減のうち20,992人がAIに起因し、月間全体の28%を占めた。書簡はXで発表され、The DecoderやYahoo Financeが続報した。",
+          "title": "ビル・ゲイツの議会への公開書簡：AIを次期議会の最優先課題に"
+        }
+      },
+      "is_new": true,
+      "level": "watch",
+      "links": [
+        "https://www.businesstoday.in/technology/news/story/bill-gates-calls-on-congress-to-act-on-ai-flags-job-losses-child-safety-and-security-risks-571318-2026-12-04",
+        "https://the-decoder.com/bill-gates-warns-an-unprecedented-wave-of-ai-cyberattacks-will-hit-banks-and-hospitals-before-ai-code-secures-them/"
+      ],
+      "sources": [
+        "Gates Notes",
+        "X",
+        "The Decoder",
+        "Yahoo Finance"
+      ],
+      "title": "比尔·盖茨致国会公开信：把 AI 列为新一届国会最高优先",
+      "plugins": {
+        "momentum": {
+          "score": 46
+        }
+      }
+    }
+  ]
+}

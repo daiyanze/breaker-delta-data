@@ -34,9 +34,21 @@
             },
             {
               "label": {
-                "zh": "#2 llm.asm：纯汇编裸机跑模型，Qwen3.6-35B 塞进 528KB UEFI 文件",
-                "en": "#2 llm.asm：纯汇编裸机跑模型，Qwen3.6-35B 塞进 528KB UEFI 文件",
-                "ja": "#2 llm.asm：纯汇编裸机跑模型，Qwen3.6-35B 塞进 528KB UEFI 文件"
+                "zh": "#2 黄仁勋 / Nvidia 风波",
+                "en": "#2 黄仁勋 / Nvidia 风波",
+                "ja": "#2 黄仁勋 / Nvidia 风波"
+              },
+              "format": {
+                "zh": "动量 72 · 浪高 176",
+                "en": "Momentum 72 · heat 176",
+                "ja": "勢い 72 · 浪高 176"
+              }
+            },
+            {
+              "label": {
+                "zh": "#3 llm.asm：纯汇编裸机跑模型，Qwen3.6-35B 塞进 528KB UEFI 文件",
+                "en": "#3 llm.asm：纯汇编裸机跑模型，Qwen3.6-35B 塞进 528KB UEFI 文件",
+                "ja": "#3 llm.asm：纯汇编裸机跑模型，Qwen3.6-35B 塞进 528KB UEFI 文件"
               },
               "format": {
                 "zh": "动量 69 · 浪高 111",
@@ -46,9 +58,9 @@
             },
             {
               "label": {
-                "zh": "#3 黄仁勋 / Nvidia 风波",
-                "en": "#3 黄仁勋 / Nvidia 风波",
-                "ja": "#3 黄仁勋 / Nvidia 风波"
+                "zh": "#4 后量子加密：HN 新帖追问 AI 是否「重新发现」NSA 已知攻击，比特币跌破 5 万美元",
+                "en": "#4 后量子加密：HN 新帖追问 AI 是否「重新发现」NSA 已知攻击，比特币跌破 5 万美元",
+                "ja": "#4 后量子加密：HN 新帖追问 AI 是否「重新发现」NSA 已知攻击，比特币跌破 5 万美元"
               },
               "format": {
                 "zh": "动量 68 · 浪高 164",
@@ -58,9 +70,9 @@
             },
             {
               "label": {
-                "zh": "#4 forma：1.2MB 纯 Rust 无头 Blender，一天 6,223 stars",
-                "en": "#4 forma：1.2MB 纯 Rust 无头 Blender，一天 6,223 stars",
-                "ja": "#4 forma：1.2MB 纯 Rust 无头 Blender，一天 6,223 stars"
+                "zh": "#5 forma：1.2MB 纯 Rust 无头 Blender，一天 6,223 stars",
+                "en": "#5 forma：1.2MB 纯 Rust 无头 Blender，一天 6,223 stars",
+                "ja": "#5 forma：1.2MB 纯 Rust 无头 Blender，一天 6,223 stars"
               },
               "format": {
                 "zh": "动量 67 · 浪高 144",
@@ -70,9 +82,9 @@
             },
             {
               "label": {
-                "zh": "#5 GPT-6 Astra 主导标准模型格点证明：50 年难题出现新解法",
-                "en": "#5 GPT-6 Astra 主导标准模型格点证明：50 年难题出现新解法",
-                "ja": "#5 GPT-6 Astra 主导标准模型格点证明：50 年难题出现新解法"
+                "zh": "#6 GPT-6 Astra 主导标准模型格点证明：50 年难题出现新解法",
+                "en": "#6 GPT-6 Astra 主导标准模型格点证明：50 年难题出现新解法",
+                "ja": "#6 GPT-6 Astra 主导标准模型格点证明：50 年难题出现新解法"
               },
               "format": {
                 "zh": "动量 66 · 浪高 126",
@@ -82,9 +94,9 @@
             },
             {
               "label": {
-                "zh": "#6 黎曼猜想证明声称：无新决定性进展，降为关注",
-                "en": "#6 黎曼猜想证明声称：无新决定性进展，降为关注",
-                "ja": "#6 黎曼猜想证明声称：无新决定性进展，降为关注"
+                "zh": "#7 黎曼猜想证明声称：无新决定性进展，降为关注",
+                "en": "#7 黎曼猜想证明声称：无新决定性进展，降为关注",
+                "ja": "#7 黎曼猜想证明声称：无新决定性进展，降为关注"
               },
               "format": {
                 "zh": "动量 63 · 浪高 134",
@@ -94,26 +106,14 @@
             },
             {
               "label": {
-                "zh": "#7 Anthropic IPO",
-                "en": "#7 Anthropic IPO",
-                "ja": "#7 Anthropic IPO"
+                "zh": "#8 Anthropic IPO",
+                "en": "#8 Anthropic IPO",
+                "ja": "#8 Anthropic IPO"
               },
               "format": {
                 "zh": "动量 63 · 浪高 63",
                 "en": "Momentum 63 · heat 63",
                 "ja": "勢い 63 · 浪高 63"
-              }
-            },
-            {
-              "label": {
-                "zh": "#8 后量子加密升级潮：Cloudflare 把全面迁移提前到 2027 年",
-                "en": "#8 后量子加密升级潮：Cloudflare 把全面迁移提前到 2027 年",
-                "ja": "#8 后量子加密升级潮：Cloudflare 把全面迁移提前到 2027 年"
-              },
-              "format": {
-                "zh": "动量 59 · 浪高 156",
-                "en": "Momentum 59 · heat 156",
-                "ja": "勢い 59 · 浪高 156"
               }
             },
             {
@@ -291,9 +291,21 @@
             },
             {
               "label": {
-                "zh": "#2 llm.asm：纯汇编裸机跑模型，Qwen3.6-35B 塞进 528KB UEFI 文件",
-                "en": "#2 llm.asm：纯汇编裸机跑模型，Qwen3.6-35B 塞进 528KB UEFI 文件",
-                "ja": "#2 llm.asm：纯汇编裸机跑模型，Qwen3.6-35B 塞进 528KB UEFI 文件"
+                "zh": "#2 黄仁勋 / Nvidia 风波",
+                "en": "#2 黄仁勋 / Nvidia 风波",
+                "ja": "#2 黄仁勋 / Nvidia 风波"
+              },
+              "format": {
+                "zh": "动量 72 · 浪高 176",
+                "en": "Momentum 72 · heat 176",
+                "ja": "勢い 72 · 浪高 176"
+              }
+            },
+            {
+              "label": {
+                "zh": "#3 llm.asm：纯汇编裸机跑模型，Qwen3.6-35B 塞进 528KB UEFI 文件",
+                "en": "#3 llm.asm：纯汇编裸机跑模型，Qwen3.6-35B 塞进 528KB UEFI 文件",
+                "ja": "#3 llm.asm：纯汇编裸机跑模型，Qwen3.6-35B 塞进 528KB UEFI 文件"
               },
               "format": {
                 "zh": "动量 69 · 浪高 111",
@@ -303,9 +315,9 @@
             },
             {
               "label": {
-                "zh": "#3 黄仁勋 / Nvidia 风波",
-                "en": "#3 黄仁勋 / Nvidia 风波",
-                "ja": "#3 黄仁勋 / Nvidia 风波"
+                "zh": "#4 后量子加密：HN 新帖追问 AI 是否「重新发现」NSA 已知攻击，比特币跌破 5 万美元",
+                "en": "#4 后量子加密：HN 新帖追问 AI 是否「重新发现」NSA 已知攻击，比特币跌破 5 万美元",
+                "ja": "#4 后量子加密：HN 新帖追问 AI 是否「重新发现」NSA 已知攻击，比特币跌破 5 万美元"
               },
               "format": {
                 "zh": "动量 68 · 浪高 164",
@@ -315,9 +327,9 @@
             },
             {
               "label": {
-                "zh": "#4 forma：1.2MB 纯 Rust 无头 Blender，一天 6,223 stars",
-                "en": "#4 forma：1.2MB 纯 Rust 无头 Blender，一天 6,223 stars",
-                "ja": "#4 forma：1.2MB 纯 Rust 无头 Blender，一天 6,223 stars"
+                "zh": "#5 forma：1.2MB 纯 Rust 无头 Blender，一天 6,223 stars",
+                "en": "#5 forma：1.2MB 纯 Rust 无头 Blender，一天 6,223 stars",
+                "ja": "#5 forma：1.2MB 纯 Rust 无头 Blender，一天 6,223 stars"
               },
               "format": {
                 "zh": "动量 67 · 浪高 144",
@@ -327,9 +339,9 @@
             },
             {
               "label": {
-                "zh": "#5 GPT-6 Astra 主导标准模型格点证明：50 年难题出现新解法",
-                "en": "#5 GPT-6 Astra 主导标准模型格点证明：50 年难题出现新解法",
-                "ja": "#5 GPT-6 Astra 主导标准模型格点证明：50 年难题出现新解法"
+                "zh": "#6 GPT-6 Astra 主导标准模型格点证明：50 年难题出现新解法",
+                "en": "#6 GPT-6 Astra 主导标准模型格点证明：50 年难题出现新解法",
+                "ja": "#6 GPT-6 Astra 主导标准模型格点证明：50 年难题出现新解法"
               },
               "format": {
                 "zh": "动量 66 · 浪高 126",
@@ -339,9 +351,9 @@
             },
             {
               "label": {
-                "zh": "#6 黎曼猜想证明声称：无新决定性进展，降为关注",
-                "en": "#6 黎曼猜想证明声称：无新决定性进展，降为关注",
-                "ja": "#6 黎曼猜想证明声称：无新决定性进展，降为关注"
+                "zh": "#7 黎曼猜想证明声称：无新决定性进展，降为关注",
+                "en": "#7 黎曼猜想证明声称：无新决定性进展，降为关注",
+                "ja": "#7 黎曼猜想证明声称：无新决定性进展，降为关注"
               },
               "format": {
                 "zh": "动量 63 · 浪高 134",
@@ -351,26 +363,14 @@
             },
             {
               "label": {
-                "zh": "#7 Anthropic IPO",
-                "en": "#7 Anthropic IPO",
-                "ja": "#7 Anthropic IPO"
+                "zh": "#8 Anthropic IPO",
+                "en": "#8 Anthropic IPO",
+                "ja": "#8 Anthropic IPO"
               },
               "format": {
                 "zh": "动量 63 · 浪高 63",
                 "en": "Momentum 63 · heat 63",
                 "ja": "勢い 63 · 浪高 63"
-              }
-            },
-            {
-              "label": {
-                "zh": "#8 后量子加密升级潮：Cloudflare 把全面迁移提前到 2027 年",
-                "en": "#8 后量子加密升级潮：Cloudflare 把全面迁移提前到 2027 年",
-                "ja": "#8 后量子加密升级潮：Cloudflare 把全面迁移提前到 2027 年"
-              },
-              "format": {
-                "zh": "动量 59 · 浪高 156",
-                "en": "Momentum 59 · heat 156",
-                "ja": "勢い 59 · 浪高 156"
               }
             },
             {
@@ -548,9 +548,21 @@
             },
             {
               "label": {
-                "zh": "#2 llm.asm：纯汇编裸机跑模型，Qwen3.6-35B 塞进 528KB UEFI 文件",
-                "en": "#2 llm.asm：纯汇编裸机跑模型，Qwen3.6-35B 塞进 528KB UEFI 文件",
-                "ja": "#2 llm.asm：纯汇编裸机跑模型，Qwen3.6-35B 塞进 528KB UEFI 文件"
+                "zh": "#2 黄仁勋 / Nvidia 风波",
+                "en": "#2 黄仁勋 / Nvidia 风波",
+                "ja": "#2 黄仁勋 / Nvidia 风波"
+              },
+              "format": {
+                "zh": "动量 72 · 浪高 176",
+                "en": "Momentum 72 · heat 176",
+                "ja": "勢い 72 · 浪高 176"
+              }
+            },
+            {
+              "label": {
+                "zh": "#3 llm.asm：纯汇编裸机跑模型，Qwen3.6-35B 塞进 528KB UEFI 文件",
+                "en": "#3 llm.asm：纯汇编裸机跑模型，Qwen3.6-35B 塞进 528KB UEFI 文件",
+                "ja": "#3 llm.asm：纯汇编裸机跑模型，Qwen3.6-35B 塞进 528KB UEFI 文件"
               },
               "format": {
                 "zh": "动量 69 · 浪高 111",
@@ -560,9 +572,9 @@
             },
             {
               "label": {
-                "zh": "#3 黄仁勋 / Nvidia 风波",
-                "en": "#3 黄仁勋 / Nvidia 风波",
-                "ja": "#3 黄仁勋 / Nvidia 风波"
+                "zh": "#4 后量子加密：HN 新帖追问 AI 是否「重新发现」NSA 已知攻击，比特币跌破 5 万美元",
+                "en": "#4 后量子加密：HN 新帖追问 AI 是否「重新发现」NSA 已知攻击，比特币跌破 5 万美元",
+                "ja": "#4 后量子加密：HN 新帖追问 AI 是否「重新发现」NSA 已知攻击，比特币跌破 5 万美元"
               },
               "format": {
                 "zh": "动量 68 · 浪高 164",
@@ -572,9 +584,9 @@
             },
             {
               "label": {
-                "zh": "#4 forma：1.2MB 纯 Rust 无头 Blender，一天 6,223 stars",
-                "en": "#4 forma：1.2MB 纯 Rust 无头 Blender，一天 6,223 stars",
-                "ja": "#4 forma：1.2MB 纯 Rust 无头 Blender，一天 6,223 stars"
+                "zh": "#5 forma：1.2MB 纯 Rust 无头 Blender，一天 6,223 stars",
+                "en": "#5 forma：1.2MB 纯 Rust 无头 Blender，一天 6,223 stars",
+                "ja": "#5 forma：1.2MB 纯 Rust 无头 Blender，一天 6,223 stars"
               },
               "format": {
                 "zh": "动量 67 · 浪高 144",
@@ -584,9 +596,9 @@
             },
             {
               "label": {
-                "zh": "#5 GPT-6 Astra 主导标准模型格点证明：50 年难题出现新解法",
-                "en": "#5 GPT-6 Astra 主导标准模型格点证明：50 年难题出现新解法",
-                "ja": "#5 GPT-6 Astra 主导标准模型格点证明：50 年难题出现新解法"
+                "zh": "#6 GPT-6 Astra 主导标准模型格点证明：50 年难题出现新解法",
+                "en": "#6 GPT-6 Astra 主导标准模型格点证明：50 年难题出现新解法",
+                "ja": "#6 GPT-6 Astra 主导标准模型格点证明：50 年难题出现新解法"
               },
               "format": {
                 "zh": "动量 66 · 浪高 126",
@@ -596,9 +608,9 @@
             },
             {
               "label": {
-                "zh": "#6 黎曼猜想证明声称：无新决定性进展，降为关注",
-                "en": "#6 黎曼猜想证明声称：无新决定性进展，降为关注",
-                "ja": "#6 黎曼猜想证明声称：无新决定性进展，降为关注"
+                "zh": "#7 黎曼猜想证明声称：无新决定性进展，降为关注",
+                "en": "#7 黎曼猜想证明声称：无新决定性进展，降为关注",
+                "ja": "#7 黎曼猜想证明声称：无新决定性进展，降为关注"
               },
               "format": {
                 "zh": "动量 63 · 浪高 134",
@@ -608,26 +620,14 @@
             },
             {
               "label": {
-                "zh": "#7 Anthropic IPO",
-                "en": "#7 Anthropic IPO",
-                "ja": "#7 Anthropic IPO"
+                "zh": "#8 Anthropic IPO",
+                "en": "#8 Anthropic IPO",
+                "ja": "#8 Anthropic IPO"
               },
               "format": {
                 "zh": "动量 63 · 浪高 63",
                 "en": "Momentum 63 · heat 63",
                 "ja": "勢い 63 · 浪高 63"
-              }
-            },
-            {
-              "label": {
-                "zh": "#8 后量子加密升级潮：Cloudflare 把全面迁移提前到 2027 年",
-                "en": "#8 后量子加密升级潮：Cloudflare 把全面迁移提前到 2027 年",
-                "ja": "#8 后量子加密升级潮：Cloudflare 把全面迁移提前到 2027 年"
-              },
-              "format": {
-                "zh": "动量 59 · 浪高 156",
-                "en": "Momentum 59 · heat 156",
-                "ja": "勢い 59 · 浪高 156"
               }
             },
             {
