@@ -3218,7 +3218,7 @@
     {
       "name": "黄仁勋复职",
       "first_seen": "2026-11-24",
-      "last_seen": "2026-12-03",
+      "last_seen": "2026-12-04",
       "sources": [
         "Hacker News",
         "CNBC",
@@ -3248,7 +3248,9 @@
         "Reddit",
         "Arab News",
         "MoneyControl",
-        "The Wall Street Journal"
+        "The Wall Street Journal",
+        "The Times",
+        "CNN"
       ],
       "history": [
         {
@@ -3298,6 +3300,10 @@
         {
           "date": "2026-12-03",
           "grade": "must"
+        },
+        {
+          "date": "2026-12-04",
+          "grade": "must"
         }
       ],
       "review": {
@@ -3310,7 +3316,7 @@
     {
       "name": "GLM-5.4",
       "first_seen": "2026-11-24",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-04",
       "sources": [
         "Hacker News",
         "The Decoder",
@@ -3319,7 +3325,8 @@
         "X",
         "目录站",
         "OpenRouter",
-        "Mistral"
+        "Mistral",
+        "Z.ai"
       ],
       "history": [
         {
@@ -3336,6 +3343,10 @@
         },
         {
           "date": "2026-12-02",
+          "grade": "must"
+        },
+        {
+          "date": "2026-12-04",
           "grade": "must"
         }
       ],
@@ -5025,7 +5036,7 @@
     {
       "name": "Anthropic 暂停前沿模型发布 + 后量子加密公告将至",
       "first_seen": "2026-11-30",
-      "last_seen": "2026-12-03",
+      "last_seen": "2026-12-04",
       "sources": [
         "Reuters",
         "Anthropic 官方博客",
@@ -5065,6 +5076,10 @@
         },
         {
           "date": "2026-12-03",
+          "grade": "must"
+        },
+        {
+          "date": "2026-12-04",
           "grade": "must"
         }
       ],
@@ -5299,7 +5314,7 @@
     {
       "name": "Amazon Ergo",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-03",
+      "last_seen": "2026-12-04",
       "sources": [
         "Hacker News",
         "Hugging Face",
@@ -5330,6 +5345,10 @@
         },
         {
           "date": "2026-12-03",
+          "grade": "watch"
+        },
+        {
+          "date": "2026-12-04",
           "grade": "watch"
         }
       ],
@@ -5494,7 +5513,7 @@
     {
       "name": "百度 Unlimited-SVG",
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-03",
+      "last_seen": "2026-12-04",
       "sources": [
         "GitHub",
         "Hugging Face",
@@ -5511,6 +5530,10 @@
         },
         {
           "date": "2026-12-03",
+          "grade": "watch"
+        },
+        {
+          "date": "2026-12-04",
           "grade": "watch"
         }
       ],
@@ -5741,7 +5764,7 @@
     {
       "name": "nvdriver 开源 Rust NVIDIA 驱动",
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
+      "last_seen": "2026-12-04",
       "sources": [
         "GitHub",
         "Hacker News",
@@ -5750,6 +5773,10 @@
       "history": [
         {
           "date": "2026-12-03",
+          "grade": "must"
+        },
+        {
+          "date": "2026-12-04",
           "grade": "must"
         }
       ],
@@ -5827,14 +5854,20 @@
     {
       "name": "forma 纯 Rust 无头 Blender",
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
+      "last_seen": "2026-12-04",
       "sources": [
-        "GitHub"
+        "GitHub",
+        "Draftship",
+        "AI Frontier Post"
       ],
       "history": [
         {
           "date": "2026-12-03",
           "grade": "echo"
+        },
+        {
+          "date": "2026-12-04",
+          "grade": "must"
         }
       ],
       "review": {
@@ -5847,16 +5880,21 @@
     {
       "name": "MiniMax M4",
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
+      "last_seen": "2026-12-04",
       "sources": [
         "Hacker News",
         "OpenRouter",
         "Bloomberg",
-        "X"
+        "X",
+        "Product Hunt"
       ],
       "history": [
         {
           "date": "2026-12-03",
+          "grade": "must"
+        },
+        {
+          "date": "2026-12-04",
           "grade": "must"
         }
       ],
@@ -5914,7 +5952,7 @@
     {
       "name": "Rex 终端全面开放",
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
+      "last_seen": "2026-12-04",
       "sources": [
         "Superlogical",
         "Hacker News",
@@ -5924,6 +5962,10 @@
         {
           "date": "2026-12-03",
           "grade": "watch"
+        },
+        {
+          "date": "2026-12-04",
+          "grade": "must"
         }
       ],
       "review": {
@@ -5936,13 +5978,18 @@
     {
       "name": "Flux 3.1 Image",
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
+      "last_seen": "2026-12-04",
       "sources": [
-        "Hacker News"
+        "Hacker News",
+        "Hugging Face"
       ],
       "history": [
         {
           "date": "2026-12-03",
+          "grade": "echo"
+        },
+        {
+          "date": "2026-12-04",
           "grade": "echo"
         }
       ],
@@ -5956,13 +6003,17 @@
     {
       "name": "Prelude 9B",
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
+      "last_seen": "2026-12-04",
       "sources": [
         "Hacker News"
       ],
       "history": [
         {
           "date": "2026-12-03",
+          "grade": "echo"
+        },
+        {
+          "date": "2026-12-04",
           "grade": "echo"
         }
       ],
@@ -5971,6 +6022,92 @@
         "result": null,
         "checked_on": null,
         "_first_seen": "2026-12-03"
+      }
+    },
+    {
+      "name": "Qwen4-35B-A3B",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "sources": [
+        "Hugging Face",
+        "Hacker News",
+        "Reddit",
+        "X"
+      ],
+      "history": [
+        {
+          "date": "2026-12-04",
+          "grade": "must"
+        }
+      ],
+      "review": {
+        "due": null,
+        "result": null,
+        "checked_on": null,
+        "_first_seen": "2026-12-04"
+      }
+    },
+    {
+      "name": "Cognition 780亿美元估值 + Baseten 300亿美元",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "sources": [
+        "TechCrunch",
+        "Bloomberg",
+        "Latent Space"
+      ],
+      "history": [
+        {
+          "date": "2026-12-04",
+          "grade": "must"
+        }
+      ],
+      "review": {
+        "due": null,
+        "result": null,
+        "checked_on": null,
+        "_first_seen": "2026-12-04"
+      }
+    },
+    {
+      "name": "Flint 1.1",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "sources": [
+        "OpenRouter",
+        "Hugging Face"
+      ],
+      "history": [
+        {
+          "date": "2026-12-04",
+          "grade": "watch"
+        }
+      ],
+      "review": {
+        "due": null,
+        "result": null,
+        "checked_on": null,
+        "_first_seen": "2026-12-04"
+      }
+    },
+    {
+      "name": "WSM",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "sources": [
+        "GitHub"
+      ],
+      "history": [
+        {
+          "date": "2026-12-04",
+          "grade": "echo"
+        }
+      ],
+      "review": {
+        "due": null,
+        "result": null,
+        "checked_on": null,
+        "_first_seen": "2026-12-04"
       }
     }
   ]

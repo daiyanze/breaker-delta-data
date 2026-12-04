@@ -58,9 +58,21 @@
             },
             {
               "label": {
-                "zh": "#4 GPT-6 Astra 主导标准模型格点证明：50 年难题出现新解法",
-                "en": "#4 GPT-6 Astra 主导标准模型格点证明：50 年难题出现新解法",
-                "ja": "#4 GPT-6 Astra 主导标准模型格点证明：50 年难题出现新解法"
+                "zh": "#4 forma：1.2MB 纯 Rust 无头 Blender，一天 6,223 stars",
+                "en": "#4 forma：1.2MB 纯 Rust 无头 Blender，一天 6,223 stars",
+                "ja": "#4 forma：1.2MB 纯 Rust 无头 Blender，一天 6,223 stars"
+              },
+              "format": {
+                "zh": "动量 67 · 浪高 144",
+                "en": "Momentum 67 · heat 144",
+                "ja": "勢い 67 · 浪高 144"
+              }
+            },
+            {
+              "label": {
+                "zh": "#5 GPT-6 Astra 主导标准模型格点证明：50 年难题出现新解法",
+                "en": "#5 GPT-6 Astra 主导标准模型格点证明：50 年难题出现新解法",
+                "ja": "#5 GPT-6 Astra 主导标准模型格点证明：50 年难题出现新解法"
               },
               "format": {
                 "zh": "动量 66 · 浪高 126",
@@ -70,9 +82,9 @@
             },
             {
               "label": {
-                "zh": "#5 黎曼猜想证明声称：无新决定性进展，降为关注",
-                "en": "#5 黎曼猜想证明声称：无新决定性进展，降为关注",
-                "ja": "#5 黎曼猜想证明声称：无新决定性进展，降为关注"
+                "zh": "#6 黎曼猜想证明声称：无新决定性进展，降为关注",
+                "en": "#6 黎曼猜想证明声称：无新决定性进展，降为关注",
+                "ja": "#6 黎曼猜想证明声称：无新决定性进展，降为关注"
               },
               "format": {
                 "zh": "动量 63 · 浪高 134",
@@ -82,9 +94,9 @@
             },
             {
               "label": {
-                "zh": "#6 Anthropic IPO",
-                "en": "#6 Anthropic IPO",
-                "ja": "#6 Anthropic IPO"
+                "zh": "#7 Anthropic IPO",
+                "en": "#7 Anthropic IPO",
+                "ja": "#7 Anthropic IPO"
               },
               "format": {
                 "zh": "动量 63 · 浪高 63",
@@ -94,9 +106,9 @@
             },
             {
               "label": {
-                "zh": "#7 后量子加密升级潮：Cloudflare 把全面迁移提前到 2027 年",
-                "en": "#7 后量子加密升级潮：Cloudflare 把全面迁移提前到 2027 年",
-                "ja": "#7 后量子加密升级潮：Cloudflare 把全面迁移提前到 2027 年"
+                "zh": "#8 后量子加密升级潮：Cloudflare 把全面迁移提前到 2027 年",
+                "en": "#8 后量子加密升级潮：Cloudflare 把全面迁移提前到 2027 年",
+                "ja": "#8 后量子加密升级潮：Cloudflare 把全面迁移提前到 2027 年"
               },
               "format": {
                 "zh": "动量 59 · 浪高 156",
@@ -106,9 +118,9 @@
             },
             {
               "label": {
-                "zh": "#8 HD Moore 金丝雀实验：OpenRouter 下架 3 家供应商、125 个端点取消零保留资格",
-                "en": "#8 HD Moore 金丝雀实验：OpenRouter 下架 3 家供应商、125 个端点取消零保留资格",
-                "ja": "#8 HD Moore 金丝雀实验：OpenRouter 下架 3 家供应商、125 个端点取消零保留资格"
+                "zh": "#9 HD Moore 金丝雀实验：OpenRouter 下架 3 家供应商、125 个端点取消零保留资格",
+                "en": "#9 HD Moore 金丝雀实验：OpenRouter 下架 3 家供应商、125 个端点取消零保留资格",
+                "ja": "#9 HD Moore 金丝雀实验：OpenRouter 下架 3 家供应商、125 个端点取消零保留资格"
               },
               "format": {
                 "zh": "动量 57 · 浪高 164",
@@ -118,9 +130,9 @@
             },
             {
               "label": {
-                "zh": "#9 亚马逊发布首个自研开权重模型 Ergo：1.1T 参数，专为 coding agent 而生",
-                "en": "#9 亚马逊发布首个自研开权重模型 Ergo：1.1T 参数，专为 coding agent 而生",
-                "ja": "#9 亚马逊发布首个自研开权重模型 Ergo：1.1T 参数，专为 coding agent 而生"
+                "zh": "#10 亚马逊发布首个自研开权重模型 Ergo：1.1T 参数，专为 coding agent 而生",
+                "en": "#10 亚马逊发布首个自研开权重模型 Ergo：1.1T 参数，专为 coding agent 而生",
+                "ja": "#10 亚马逊发布首个自研开权重模型 Ergo：1.1T 参数，专为 coding agent 而生"
               },
               "format": {
                 "zh": "动量 56 · 浪高 297",
@@ -130,9 +142,9 @@
             },
             {
               "label": {
-                "zh": "#10 Gemini 4 Neon 发布：AA 智力指数 61 排第三，$3/$15 定价，对标 Opus 5.5",
-                "en": "#10 Gemini 4 Neon 发布：AA 智力指数 61 排第三，$3/$15 定价，对标 Opus 5.5",
-                "ja": "#10 Gemini 4 Neon 发布：AA 智力指数 61 排第三，$3/$15 定价，对标 Opus 5.5"
+                "zh": "#11 Gemini 4 Neon 发布：AA 智力指数 61 排第三，$3/$15 定价，对标 Opus 5.5",
+                "en": "#11 Gemini 4 Neon 发布：AA 智力指数 61 排第三，$3/$15 定价，对标 Opus 5.5",
+                "ja": "#11 Gemini 4 Neon 发布：AA 智力指数 61 排第三，$3/$15 定价，对标 Opus 5.5"
               },
               "format": {
                 "zh": "动量 56 · 浪高 249",
@@ -142,9 +154,9 @@
             },
             {
               "label": {
-                "zh": "#11 OpenAI 发布 GPT-6.2 Astra 与 Sol：上线即遭首批差评，口碑两极",
-                "en": "#11 OpenAI 发布 GPT-6.2 Astra 与 Sol：上线即遭首批差评，口碑两极",
-                "ja": "#11 OpenAI 发布 GPT-6.2 Astra 与 Sol：上线即遭首批差评，口碑两极"
+                "zh": "#12 OpenAI 发布 GPT-6.2 Astra 与 Sol：上线即遭首批差评，口碑两极",
+                "en": "#12 OpenAI 发布 GPT-6.2 Astra 与 Sol：上线即遭首批差评，口碑两极",
+                "ja": "#12 OpenAI 发布 GPT-6.2 Astra 与 Sol：上线即遭首批差评，口碑两极"
               },
               "format": {
                 "zh": "动量 56 · 浪高 229",
@@ -154,9 +166,9 @@
             },
             {
               "label": {
-                "zh": "#12 GLM-5.4：Z.ai 首个循环 Transformer 旗舰，750B 参数号称可比 2T–3T",
-                "en": "#12 GLM-5.4：Z.ai 首个循环 Transformer 旗舰，750B 参数号称可比 2T–3T",
-                "ja": "#12 GLM-5.4：Z.ai 首个循环 Transformer 旗舰，750B 参数号称可比 2T–3T"
+                "zh": "#13 GLM-5.4：Z.ai 首个循环 Transformer 旗舰，750B 参数号称可比 2T–3T",
+                "en": "#13 GLM-5.4：Z.ai 首个循环 Transformer 旗舰，750B 参数号称可比 2T–3T",
+                "ja": "#13 GLM-5.4：Z.ai 首个循环 Transformer 旗舰，750B 参数号称可比 2T–3T"
               },
               "format": {
                 "zh": "动量 56 · 浪高 229",
@@ -166,9 +178,9 @@
             },
             {
               "label": {
-                "zh": "#13 美国收紧 AI 芯片远程访问管制：5 国列高风险，海外数据中心 90 天内须申请许可",
-                "en": "#13 美国收紧 AI 芯片远程访问管制：5 国列高风险，海外数据中心 90 天内须申请许可",
-                "ja": "#13 美国收紧 AI 芯片远程访问管制：5 国列高风险，海外数据中心 90 天内须申请许可"
+                "zh": "#14 美国收紧 AI 芯片远程访问管制：5 国列高风险，海外数据中心 90 天内须申请许可",
+                "en": "#14 美国收紧 AI 芯片远程访问管制：5 国列高风险，海外数据中心 90 天内须申请许可",
+                "ja": "#14 美国收紧 AI 芯片远程访问管制：5 国列高风险，海外数据中心 90 天内须申请许可"
               },
               "format": {
                 "zh": "动量 56 · 浪高 221",
@@ -178,9 +190,9 @@
             },
             {
               "label": {
-                "zh": "#14 Tidal 全面封禁 AI 生成音乐：12 月 9 日起删 2,900 万首",
-                "en": "#14 Tidal 全面封禁 AI 生成音乐：12 月 9 日起删 2,900 万首",
-                "ja": "#14 Tidal 全面封禁 AI 生成音乐：12 月 9 日起删 2,900 万首"
+                "zh": "#15 Tidal 全面封禁 AI 生成音乐：12 月 9 日起删 2,900 万首",
+                "en": "#15 Tidal 全面封禁 AI 生成音乐：12 月 9 日起删 2,900 万首",
+                "ja": "#15 Tidal 全面封禁 AI 生成音乐：12 月 9 日起删 2,900 万首"
               },
               "format": {
                 "zh": "动量 56 · 浪高 211",
@@ -190,9 +202,9 @@
             },
             {
               "label": {
-                "zh": "#15 Amazon Ergo 持续发酵：HN 1,435 分，美国开权重评分第一",
-                "en": "#15 Amazon Ergo 持续发酵：HN 1,435 分，美国开权重评分第一",
-                "ja": "#15 Amazon Ergo 持续发酵：HN 1,435 分，美国开权重评分第一"
+                "zh": "#16 Amazon Ergo 持续发酵：HN 1,435 分，美国开权重评分第一",
+                "en": "#16 Amazon Ergo 持续发酵：HN 1,435 分，美国开权重评分第一",
+                "ja": "#16 Amazon Ergo 持续发酵：HN 1,435 分，美国开权重评分第一"
               },
               "format": {
                 "zh": "动量 56 · 浪高 204",
@@ -202,9 +214,9 @@
             },
             {
               "label": {
-                "zh": "#16 Meta Muse Charm $299 开售：只能让 Muse agent 自己下单买",
-                "en": "#16 Meta Muse Charm $299 开售：只能让 Muse agent 自己下单买",
-                "ja": "#16 Meta Muse Charm $299 开售：只能让 Muse agent 自己下单买"
+                "zh": "#17 Meta Muse Charm $299 开售：只能让 Muse agent 自己下单买",
+                "en": "#17 Meta Muse Charm $299 开售：只能让 Muse agent 自己下单买",
+                "ja": "#17 Meta Muse Charm $299 开售：只能让 Muse agent 自己下单买"
               },
               "format": {
                 "zh": "动量 56 · 浪高 199",
@@ -214,9 +226,9 @@
             },
             {
               "label": {
-                "zh": "#17 Claude Artifacts 变桌面 App：11 月 24 日上线“Install as app”，X 官方帖 9 小时 4.6 万赞",
-                "en": "#17 Claude Artifacts 变桌面 App：11 月 24 日上线“Install as app”，X 官方帖 9 小时 4.6 万赞",
-                "ja": "#17 Claude Artifacts 变桌面 App：11 月 24 日上线“Install as app”，X 官方帖 9 小时 4.6 万赞"
+                "zh": "#18 Claude Artifacts 变桌面 App：11 月 24 日上线“Install as app”，X 官方帖 9 小时 4.6 万赞",
+                "en": "#18 Claude Artifacts 变桌面 App：11 月 24 日上线“Install as app”，X 官方帖 9 小时 4.6 万赞",
+                "ja": "#18 Claude Artifacts 变桌面 App：11 月 24 日上线“Install as app”，X 官方帖 9 小时 4.6 万赞"
               },
               "format": {
                 "zh": "动量 56 · 浪高 196",
@@ -226,9 +238,9 @@
             },
             {
               "label": {
-                "zh": "#18 哈佛研究：美国 403 个超大规模数据中心用电约等于密歇根州全年",
-                "en": "#18 哈佛研究：美国 403 个超大规模数据中心用电约等于密歇根州全年",
-                "ja": "#18 哈佛研究：美国 403 个超大规模数据中心用电约等于密歇根州全年"
+                "zh": "#19 哈佛研究：美国 403 个超大规模数据中心用电约等于密歇根州全年",
+                "en": "#19 哈佛研究：美国 403 个超大规模数据中心用电约等于密歇根州全年",
+                "ja": "#19 哈佛研究：美国 403 个超大规模数据中心用电约等于密歇根州全年"
               },
               "format": {
                 "zh": "动量 56 · 浪高 191",
@@ -238,26 +250,14 @@
             },
             {
               "label": {
-                "zh": "#19 黎曼猜想：WIRED、经济学人、Ars 新一波报道，Alpöge 承认发布失误",
-                "en": "#19 黎曼猜想：WIRED、经济学人、Ars 新一波报道，Alpöge 承认发布失误",
-                "ja": "#19 黎曼猜想：WIRED、经济学人、Ars 新一波报道，Alpöge 承认发布失误"
+                "zh": "#20 黎曼猜想：WIRED、经济学人、Ars 新一波报道，Alpöge 承认发布失误",
+                "en": "#20 黎曼猜想：WIRED、经济学人、Ars 新一波报道，Alpöge 承认发布失误",
+                "ja": "#20 黎曼猜想：WIRED、经济学人、Ars 新一波报道，Alpöge 承认发布失误"
               },
               "format": {
                 "zh": "动量 56 · 浪高 186",
                 "en": "Momentum 56 · heat 186",
                 "ja": "勢い 56 · 浪高 186"
-              }
-            },
-            {
-              "label": {
-                "zh": "#20 OpenAI 反诉苹果：指控窃取商业秘密、胁迫供应商",
-                "en": "#20 OpenAI 反诉苹果：指控窃取商业秘密、胁迫供应商",
-                "ja": "#20 OpenAI 反诉苹果：指控窃取商业秘密、胁迫供应商"
-              },
-              "format": {
-                "zh": "动量 51 · 浪高 217",
-                "en": "Momentum 51 · heat 217",
-                "ja": "勢い 51 · 浪高 217"
               }
             }
           ]
@@ -315,9 +315,21 @@
             },
             {
               "label": {
-                "zh": "#4 GPT-6 Astra 主导标准模型格点证明：50 年难题出现新解法",
-                "en": "#4 GPT-6 Astra 主导标准模型格点证明：50 年难题出现新解法",
-                "ja": "#4 GPT-6 Astra 主导标准模型格点证明：50 年难题出现新解法"
+                "zh": "#4 forma：1.2MB 纯 Rust 无头 Blender，一天 6,223 stars",
+                "en": "#4 forma：1.2MB 纯 Rust 无头 Blender，一天 6,223 stars",
+                "ja": "#4 forma：1.2MB 纯 Rust 无头 Blender，一天 6,223 stars"
+              },
+              "format": {
+                "zh": "动量 67 · 浪高 144",
+                "en": "Momentum 67 · heat 144",
+                "ja": "勢い 67 · 浪高 144"
+              }
+            },
+            {
+              "label": {
+                "zh": "#5 GPT-6 Astra 主导标准模型格点证明：50 年难题出现新解法",
+                "en": "#5 GPT-6 Astra 主导标准模型格点证明：50 年难题出现新解法",
+                "ja": "#5 GPT-6 Astra 主导标准模型格点证明：50 年难题出现新解法"
               },
               "format": {
                 "zh": "动量 66 · 浪高 126",
@@ -327,9 +339,9 @@
             },
             {
               "label": {
-                "zh": "#5 黎曼猜想证明声称：无新决定性进展，降为关注",
-                "en": "#5 黎曼猜想证明声称：无新决定性进展，降为关注",
-                "ja": "#5 黎曼猜想证明声称：无新决定性进展，降为关注"
+                "zh": "#6 黎曼猜想证明声称：无新决定性进展，降为关注",
+                "en": "#6 黎曼猜想证明声称：无新决定性进展，降为关注",
+                "ja": "#6 黎曼猜想证明声称：无新决定性进展，降为关注"
               },
               "format": {
                 "zh": "动量 63 · 浪高 134",
@@ -339,9 +351,9 @@
             },
             {
               "label": {
-                "zh": "#6 Anthropic IPO",
-                "en": "#6 Anthropic IPO",
-                "ja": "#6 Anthropic IPO"
+                "zh": "#7 Anthropic IPO",
+                "en": "#7 Anthropic IPO",
+                "ja": "#7 Anthropic IPO"
               },
               "format": {
                 "zh": "动量 63 · 浪高 63",
@@ -351,9 +363,9 @@
             },
             {
               "label": {
-                "zh": "#7 后量子加密升级潮：Cloudflare 把全面迁移提前到 2027 年",
-                "en": "#7 后量子加密升级潮：Cloudflare 把全面迁移提前到 2027 年",
-                "ja": "#7 后量子加密升级潮：Cloudflare 把全面迁移提前到 2027 年"
+                "zh": "#8 后量子加密升级潮：Cloudflare 把全面迁移提前到 2027 年",
+                "en": "#8 后量子加密升级潮：Cloudflare 把全面迁移提前到 2027 年",
+                "ja": "#8 后量子加密升级潮：Cloudflare 把全面迁移提前到 2027 年"
               },
               "format": {
                 "zh": "动量 59 · 浪高 156",
@@ -363,9 +375,9 @@
             },
             {
               "label": {
-                "zh": "#8 HD Moore 金丝雀实验：OpenRouter 下架 3 家供应商、125 个端点取消零保留资格",
-                "en": "#8 HD Moore 金丝雀实验：OpenRouter 下架 3 家供应商、125 个端点取消零保留资格",
-                "ja": "#8 HD Moore 金丝雀实验：OpenRouter 下架 3 家供应商、125 个端点取消零保留资格"
+                "zh": "#9 HD Moore 金丝雀实验：OpenRouter 下架 3 家供应商、125 个端点取消零保留资格",
+                "en": "#9 HD Moore 金丝雀实验：OpenRouter 下架 3 家供应商、125 个端点取消零保留资格",
+                "ja": "#9 HD Moore 金丝雀实验：OpenRouter 下架 3 家供应商、125 个端点取消零保留资格"
               },
               "format": {
                 "zh": "动量 57 · 浪高 164",
@@ -375,9 +387,9 @@
             },
             {
               "label": {
-                "zh": "#9 亚马逊发布首个自研开权重模型 Ergo：1.1T 参数，专为 coding agent 而生",
-                "en": "#9 亚马逊发布首个自研开权重模型 Ergo：1.1T 参数，专为 coding agent 而生",
-                "ja": "#9 亚马逊发布首个自研开权重模型 Ergo：1.1T 参数，专为 coding agent 而生"
+                "zh": "#10 亚马逊发布首个自研开权重模型 Ergo：1.1T 参数，专为 coding agent 而生",
+                "en": "#10 亚马逊发布首个自研开权重模型 Ergo：1.1T 参数，专为 coding agent 而生",
+                "ja": "#10 亚马逊发布首个自研开权重模型 Ergo：1.1T 参数，专为 coding agent 而生"
               },
               "format": {
                 "zh": "动量 56 · 浪高 297",
@@ -387,9 +399,9 @@
             },
             {
               "label": {
-                "zh": "#10 Gemini 4 Neon 发布：AA 智力指数 61 排第三，$3/$15 定价，对标 Opus 5.5",
-                "en": "#10 Gemini 4 Neon 发布：AA 智力指数 61 排第三，$3/$15 定价，对标 Opus 5.5",
-                "ja": "#10 Gemini 4 Neon 发布：AA 智力指数 61 排第三，$3/$15 定价，对标 Opus 5.5"
+                "zh": "#11 Gemini 4 Neon 发布：AA 智力指数 61 排第三，$3/$15 定价，对标 Opus 5.5",
+                "en": "#11 Gemini 4 Neon 发布：AA 智力指数 61 排第三，$3/$15 定价，对标 Opus 5.5",
+                "ja": "#11 Gemini 4 Neon 发布：AA 智力指数 61 排第三，$3/$15 定价，对标 Opus 5.5"
               },
               "format": {
                 "zh": "动量 56 · 浪高 249",
@@ -399,9 +411,9 @@
             },
             {
               "label": {
-                "zh": "#11 OpenAI 发布 GPT-6.2 Astra 与 Sol：上线即遭首批差评，口碑两极",
-                "en": "#11 OpenAI 发布 GPT-6.2 Astra 与 Sol：上线即遭首批差评，口碑两极",
-                "ja": "#11 OpenAI 发布 GPT-6.2 Astra 与 Sol：上线即遭首批差评，口碑两极"
+                "zh": "#12 OpenAI 发布 GPT-6.2 Astra 与 Sol：上线即遭首批差评，口碑两极",
+                "en": "#12 OpenAI 发布 GPT-6.2 Astra 与 Sol：上线即遭首批差评，口碑两极",
+                "ja": "#12 OpenAI 发布 GPT-6.2 Astra 与 Sol：上线即遭首批差评，口碑两极"
               },
               "format": {
                 "zh": "动量 56 · 浪高 229",
@@ -411,9 +423,9 @@
             },
             {
               "label": {
-                "zh": "#12 GLM-5.4：Z.ai 首个循环 Transformer 旗舰，750B 参数号称可比 2T–3T",
-                "en": "#12 GLM-5.4：Z.ai 首个循环 Transformer 旗舰，750B 参数号称可比 2T–3T",
-                "ja": "#12 GLM-5.4：Z.ai 首个循环 Transformer 旗舰，750B 参数号称可比 2T–3T"
+                "zh": "#13 GLM-5.4：Z.ai 首个循环 Transformer 旗舰，750B 参数号称可比 2T–3T",
+                "en": "#13 GLM-5.4：Z.ai 首个循环 Transformer 旗舰，750B 参数号称可比 2T–3T",
+                "ja": "#13 GLM-5.4：Z.ai 首个循环 Transformer 旗舰，750B 参数号称可比 2T–3T"
               },
               "format": {
                 "zh": "动量 56 · 浪高 229",
@@ -423,9 +435,9 @@
             },
             {
               "label": {
-                "zh": "#13 美国收紧 AI 芯片远程访问管制：5 国列高风险，海外数据中心 90 天内须申请许可",
-                "en": "#13 美国收紧 AI 芯片远程访问管制：5 国列高风险，海外数据中心 90 天内须申请许可",
-                "ja": "#13 美国收紧 AI 芯片远程访问管制：5 国列高风险，海外数据中心 90 天内须申请许可"
+                "zh": "#14 美国收紧 AI 芯片远程访问管制：5 国列高风险，海外数据中心 90 天内须申请许可",
+                "en": "#14 美国收紧 AI 芯片远程访问管制：5 国列高风险，海外数据中心 90 天内须申请许可",
+                "ja": "#14 美国收紧 AI 芯片远程访问管制：5 国列高风险，海外数据中心 90 天内须申请许可"
               },
               "format": {
                 "zh": "动量 56 · 浪高 221",
@@ -435,9 +447,9 @@
             },
             {
               "label": {
-                "zh": "#14 Tidal 全面封禁 AI 生成音乐：12 月 9 日起删 2,900 万首",
-                "en": "#14 Tidal 全面封禁 AI 生成音乐：12 月 9 日起删 2,900 万首",
-                "ja": "#14 Tidal 全面封禁 AI 生成音乐：12 月 9 日起删 2,900 万首"
+                "zh": "#15 Tidal 全面封禁 AI 生成音乐：12 月 9 日起删 2,900 万首",
+                "en": "#15 Tidal 全面封禁 AI 生成音乐：12 月 9 日起删 2,900 万首",
+                "ja": "#15 Tidal 全面封禁 AI 生成音乐：12 月 9 日起删 2,900 万首"
               },
               "format": {
                 "zh": "动量 56 · 浪高 211",
@@ -447,9 +459,9 @@
             },
             {
               "label": {
-                "zh": "#15 Amazon Ergo 持续发酵：HN 1,435 分，美国开权重评分第一",
-                "en": "#15 Amazon Ergo 持续发酵：HN 1,435 分，美国开权重评分第一",
-                "ja": "#15 Amazon Ergo 持续发酵：HN 1,435 分，美国开权重评分第一"
+                "zh": "#16 Amazon Ergo 持续发酵：HN 1,435 分，美国开权重评分第一",
+                "en": "#16 Amazon Ergo 持续发酵：HN 1,435 分，美国开权重评分第一",
+                "ja": "#16 Amazon Ergo 持续发酵：HN 1,435 分，美国开权重评分第一"
               },
               "format": {
                 "zh": "动量 56 · 浪高 204",
@@ -459,9 +471,9 @@
             },
             {
               "label": {
-                "zh": "#16 Meta Muse Charm $299 开售：只能让 Muse agent 自己下单买",
-                "en": "#16 Meta Muse Charm $299 开售：只能让 Muse agent 自己下单买",
-                "ja": "#16 Meta Muse Charm $299 开售：只能让 Muse agent 自己下单买"
+                "zh": "#17 Meta Muse Charm $299 开售：只能让 Muse agent 自己下单买",
+                "en": "#17 Meta Muse Charm $299 开售：只能让 Muse agent 自己下单买",
+                "ja": "#17 Meta Muse Charm $299 开售：只能让 Muse agent 自己下单买"
               },
               "format": {
                 "zh": "动量 56 · 浪高 199",
@@ -471,9 +483,9 @@
             },
             {
               "label": {
-                "zh": "#17 Claude Artifacts 变桌面 App：11 月 24 日上线“Install as app”，X 官方帖 9 小时 4.6 万赞",
-                "en": "#17 Claude Artifacts 变桌面 App：11 月 24 日上线“Install as app”，X 官方帖 9 小时 4.6 万赞",
-                "ja": "#17 Claude Artifacts 变桌面 App：11 月 24 日上线“Install as app”，X 官方帖 9 小时 4.6 万赞"
+                "zh": "#18 Claude Artifacts 变桌面 App：11 月 24 日上线“Install as app”，X 官方帖 9 小时 4.6 万赞",
+                "en": "#18 Claude Artifacts 变桌面 App：11 月 24 日上线“Install as app”，X 官方帖 9 小时 4.6 万赞",
+                "ja": "#18 Claude Artifacts 变桌面 App：11 月 24 日上线“Install as app”，X 官方帖 9 小时 4.6 万赞"
               },
               "format": {
                 "zh": "动量 56 · 浪高 196",
@@ -483,9 +495,9 @@
             },
             {
               "label": {
-                "zh": "#18 哈佛研究：美国 403 个超大规模数据中心用电约等于密歇根州全年",
-                "en": "#18 哈佛研究：美国 403 个超大规模数据中心用电约等于密歇根州全年",
-                "ja": "#18 哈佛研究：美国 403 个超大规模数据中心用电约等于密歇根州全年"
+                "zh": "#19 哈佛研究：美国 403 个超大规模数据中心用电约等于密歇根州全年",
+                "en": "#19 哈佛研究：美国 403 个超大规模数据中心用电约等于密歇根州全年",
+                "ja": "#19 哈佛研究：美国 403 个超大规模数据中心用电约等于密歇根州全年"
               },
               "format": {
                 "zh": "动量 56 · 浪高 191",
@@ -495,26 +507,14 @@
             },
             {
               "label": {
-                "zh": "#19 黎曼猜想：WIRED、经济学人、Ars 新一波报道，Alpöge 承认发布失误",
-                "en": "#19 黎曼猜想：WIRED、经济学人、Ars 新一波报道，Alpöge 承认发布失误",
-                "ja": "#19 黎曼猜想：WIRED、经济学人、Ars 新一波报道，Alpöge 承认发布失误"
+                "zh": "#20 黎曼猜想：WIRED、经济学人、Ars 新一波报道，Alpöge 承认发布失误",
+                "en": "#20 黎曼猜想：WIRED、经济学人、Ars 新一波报道，Alpöge 承认发布失误",
+                "ja": "#20 黎曼猜想：WIRED、经济学人、Ars 新一波报道，Alpöge 承认发布失误"
               },
               "format": {
                 "zh": "动量 56 · 浪高 186",
                 "en": "Momentum 56 · heat 186",
                 "ja": "勢い 56 · 浪高 186"
-              }
-            },
-            {
-              "label": {
-                "zh": "#20 OpenAI 反诉苹果：指控窃取商业秘密、胁迫供应商",
-                "en": "#20 OpenAI 反诉苹果：指控窃取商业秘密、胁迫供应商",
-                "ja": "#20 OpenAI 反诉苹果：指控窃取商业秘密、胁迫供应商"
-              },
-              "format": {
-                "zh": "动量 51 · 浪高 217",
-                "en": "Momentum 51 · heat 217",
-                "ja": "勢い 51 · 浪高 217"
               }
             }
           ]
@@ -572,9 +572,21 @@
             },
             {
               "label": {
-                "zh": "#4 GPT-6 Astra 主导标准模型格点证明：50 年难题出现新解法",
-                "en": "#4 GPT-6 Astra 主导标准模型格点证明：50 年难题出现新解法",
-                "ja": "#4 GPT-6 Astra 主导标准模型格点证明：50 年难题出现新解法"
+                "zh": "#4 forma：1.2MB 纯 Rust 无头 Blender，一天 6,223 stars",
+                "en": "#4 forma：1.2MB 纯 Rust 无头 Blender，一天 6,223 stars",
+                "ja": "#4 forma：1.2MB 纯 Rust 无头 Blender，一天 6,223 stars"
+              },
+              "format": {
+                "zh": "动量 67 · 浪高 144",
+                "en": "Momentum 67 · heat 144",
+                "ja": "勢い 67 · 浪高 144"
+              }
+            },
+            {
+              "label": {
+                "zh": "#5 GPT-6 Astra 主导标准模型格点证明：50 年难题出现新解法",
+                "en": "#5 GPT-6 Astra 主导标准模型格点证明：50 年难题出现新解法",
+                "ja": "#5 GPT-6 Astra 主导标准模型格点证明：50 年难题出现新解法"
               },
               "format": {
                 "zh": "动量 66 · 浪高 126",
@@ -584,9 +596,9 @@
             },
             {
               "label": {
-                "zh": "#5 黎曼猜想证明声称：无新决定性进展，降为关注",
-                "en": "#5 黎曼猜想证明声称：无新决定性进展，降为关注",
-                "ja": "#5 黎曼猜想证明声称：无新决定性进展，降为关注"
+                "zh": "#6 黎曼猜想证明声称：无新决定性进展，降为关注",
+                "en": "#6 黎曼猜想证明声称：无新决定性进展，降为关注",
+                "ja": "#6 黎曼猜想证明声称：无新决定性进展，降为关注"
               },
               "format": {
                 "zh": "动量 63 · 浪高 134",
@@ -596,9 +608,9 @@
             },
             {
               "label": {
-                "zh": "#6 Anthropic IPO",
-                "en": "#6 Anthropic IPO",
-                "ja": "#6 Anthropic IPO"
+                "zh": "#7 Anthropic IPO",
+                "en": "#7 Anthropic IPO",
+                "ja": "#7 Anthropic IPO"
               },
               "format": {
                 "zh": "动量 63 · 浪高 63",
@@ -608,9 +620,9 @@
             },
             {
               "label": {
-                "zh": "#7 后量子加密升级潮：Cloudflare 把全面迁移提前到 2027 年",
-                "en": "#7 后量子加密升级潮：Cloudflare 把全面迁移提前到 2027 年",
-                "ja": "#7 后量子加密升级潮：Cloudflare 把全面迁移提前到 2027 年"
+                "zh": "#8 后量子加密升级潮：Cloudflare 把全面迁移提前到 2027 年",
+                "en": "#8 后量子加密升级潮：Cloudflare 把全面迁移提前到 2027 年",
+                "ja": "#8 后量子加密升级潮：Cloudflare 把全面迁移提前到 2027 年"
               },
               "format": {
                 "zh": "动量 59 · 浪高 156",
@@ -620,9 +632,9 @@
             },
             {
               "label": {
-                "zh": "#8 HD Moore 金丝雀实验：OpenRouter 下架 3 家供应商、125 个端点取消零保留资格",
-                "en": "#8 HD Moore 金丝雀实验：OpenRouter 下架 3 家供应商、125 个端点取消零保留资格",
-                "ja": "#8 HD Moore 金丝雀实验：OpenRouter 下架 3 家供应商、125 个端点取消零保留资格"
+                "zh": "#9 HD Moore 金丝雀实验：OpenRouter 下架 3 家供应商、125 个端点取消零保留资格",
+                "en": "#9 HD Moore 金丝雀实验：OpenRouter 下架 3 家供应商、125 个端点取消零保留资格",
+                "ja": "#9 HD Moore 金丝雀实验：OpenRouter 下架 3 家供应商、125 个端点取消零保留资格"
               },
               "format": {
                 "zh": "动量 57 · 浪高 164",
@@ -632,9 +644,9 @@
             },
             {
               "label": {
-                "zh": "#9 亚马逊发布首个自研开权重模型 Ergo：1.1T 参数，专为 coding agent 而生",
-                "en": "#9 亚马逊发布首个自研开权重模型 Ergo：1.1T 参数，专为 coding agent 而生",
-                "ja": "#9 亚马逊发布首个自研开权重模型 Ergo：1.1T 参数，专为 coding agent 而生"
+                "zh": "#10 亚马逊发布首个自研开权重模型 Ergo：1.1T 参数，专为 coding agent 而生",
+                "en": "#10 亚马逊发布首个自研开权重模型 Ergo：1.1T 参数，专为 coding agent 而生",
+                "ja": "#10 亚马逊发布首个自研开权重模型 Ergo：1.1T 参数，专为 coding agent 而生"
               },
               "format": {
                 "zh": "动量 56 · 浪高 297",
@@ -644,9 +656,9 @@
             },
             {
               "label": {
-                "zh": "#10 Gemini 4 Neon 发布：AA 智力指数 61 排第三，$3/$15 定价，对标 Opus 5.5",
-                "en": "#10 Gemini 4 Neon 发布：AA 智力指数 61 排第三，$3/$15 定价，对标 Opus 5.5",
-                "ja": "#10 Gemini 4 Neon 发布：AA 智力指数 61 排第三，$3/$15 定价，对标 Opus 5.5"
+                "zh": "#11 Gemini 4 Neon 发布：AA 智力指数 61 排第三，$3/$15 定价，对标 Opus 5.5",
+                "en": "#11 Gemini 4 Neon 发布：AA 智力指数 61 排第三，$3/$15 定价，对标 Opus 5.5",
+                "ja": "#11 Gemini 4 Neon 发布：AA 智力指数 61 排第三，$3/$15 定价，对标 Opus 5.5"
               },
               "format": {
                 "zh": "动量 56 · 浪高 249",
@@ -656,9 +668,9 @@
             },
             {
               "label": {
-                "zh": "#11 OpenAI 发布 GPT-6.2 Astra 与 Sol：上线即遭首批差评，口碑两极",
-                "en": "#11 OpenAI 发布 GPT-6.2 Astra 与 Sol：上线即遭首批差评，口碑两极",
-                "ja": "#11 OpenAI 发布 GPT-6.2 Astra 与 Sol：上线即遭首批差评，口碑两极"
+                "zh": "#12 OpenAI 发布 GPT-6.2 Astra 与 Sol：上线即遭首批差评，口碑两极",
+                "en": "#12 OpenAI 发布 GPT-6.2 Astra 与 Sol：上线即遭首批差评，口碑两极",
+                "ja": "#12 OpenAI 发布 GPT-6.2 Astra 与 Sol：上线即遭首批差评，口碑两极"
               },
               "format": {
                 "zh": "动量 56 · 浪高 229",
@@ -668,9 +680,9 @@
             },
             {
               "label": {
-                "zh": "#12 GLM-5.4：Z.ai 首个循环 Transformer 旗舰，750B 参数号称可比 2T–3T",
-                "en": "#12 GLM-5.4：Z.ai 首个循环 Transformer 旗舰，750B 参数号称可比 2T–3T",
-                "ja": "#12 GLM-5.4：Z.ai 首个循环 Transformer 旗舰，750B 参数号称可比 2T–3T"
+                "zh": "#13 GLM-5.4：Z.ai 首个循环 Transformer 旗舰，750B 参数号称可比 2T–3T",
+                "en": "#13 GLM-5.4：Z.ai 首个循环 Transformer 旗舰，750B 参数号称可比 2T–3T",
+                "ja": "#13 GLM-5.4：Z.ai 首个循环 Transformer 旗舰，750B 参数号称可比 2T–3T"
               },
               "format": {
                 "zh": "动量 56 · 浪高 229",
@@ -680,9 +692,9 @@
             },
             {
               "label": {
-                "zh": "#13 美国收紧 AI 芯片远程访问管制：5 国列高风险，海外数据中心 90 天内须申请许可",
-                "en": "#13 美国收紧 AI 芯片远程访问管制：5 国列高风险，海外数据中心 90 天内须申请许可",
-                "ja": "#13 美国收紧 AI 芯片远程访问管制：5 国列高风险，海外数据中心 90 天内须申请许可"
+                "zh": "#14 美国收紧 AI 芯片远程访问管制：5 国列高风险，海外数据中心 90 天内须申请许可",
+                "en": "#14 美国收紧 AI 芯片远程访问管制：5 国列高风险，海外数据中心 90 天内须申请许可",
+                "ja": "#14 美国收紧 AI 芯片远程访问管制：5 国列高风险，海外数据中心 90 天内须申请许可"
               },
               "format": {
                 "zh": "动量 56 · 浪高 221",
@@ -692,9 +704,9 @@
             },
             {
               "label": {
-                "zh": "#14 Tidal 全面封禁 AI 生成音乐：12 月 9 日起删 2,900 万首",
-                "en": "#14 Tidal 全面封禁 AI 生成音乐：12 月 9 日起删 2,900 万首",
-                "ja": "#14 Tidal 全面封禁 AI 生成音乐：12 月 9 日起删 2,900 万首"
+                "zh": "#15 Tidal 全面封禁 AI 生成音乐：12 月 9 日起删 2,900 万首",
+                "en": "#15 Tidal 全面封禁 AI 生成音乐：12 月 9 日起删 2,900 万首",
+                "ja": "#15 Tidal 全面封禁 AI 生成音乐：12 月 9 日起删 2,900 万首"
               },
               "format": {
                 "zh": "动量 56 · 浪高 211",
@@ -704,9 +716,9 @@
             },
             {
               "label": {
-                "zh": "#15 Amazon Ergo 持续发酵：HN 1,435 分，美国开权重评分第一",
-                "en": "#15 Amazon Ergo 持续发酵：HN 1,435 分，美国开权重评分第一",
-                "ja": "#15 Amazon Ergo 持续发酵：HN 1,435 分，美国开权重评分第一"
+                "zh": "#16 Amazon Ergo 持续发酵：HN 1,435 分，美国开权重评分第一",
+                "en": "#16 Amazon Ergo 持续发酵：HN 1,435 分，美国开权重评分第一",
+                "ja": "#16 Amazon Ergo 持续发酵：HN 1,435 分，美国开权重评分第一"
               },
               "format": {
                 "zh": "动量 56 · 浪高 204",
@@ -716,9 +728,9 @@
             },
             {
               "label": {
-                "zh": "#16 Meta Muse Charm $299 开售：只能让 Muse agent 自己下单买",
-                "en": "#16 Meta Muse Charm $299 开售：只能让 Muse agent 自己下单买",
-                "ja": "#16 Meta Muse Charm $299 开售：只能让 Muse agent 自己下单买"
+                "zh": "#17 Meta Muse Charm $299 开售：只能让 Muse agent 自己下单买",
+                "en": "#17 Meta Muse Charm $299 开售：只能让 Muse agent 自己下单买",
+                "ja": "#17 Meta Muse Charm $299 开售：只能让 Muse agent 自己下单买"
               },
               "format": {
                 "zh": "动量 56 · 浪高 199",
@@ -728,9 +740,9 @@
             },
             {
               "label": {
-                "zh": "#17 Claude Artifacts 变桌面 App：11 月 24 日上线“Install as app”，X 官方帖 9 小时 4.6 万赞",
-                "en": "#17 Claude Artifacts 变桌面 App：11 月 24 日上线“Install as app”，X 官方帖 9 小时 4.6 万赞",
-                "ja": "#17 Claude Artifacts 变桌面 App：11 月 24 日上线“Install as app”，X 官方帖 9 小时 4.6 万赞"
+                "zh": "#18 Claude Artifacts 变桌面 App：11 月 24 日上线“Install as app”，X 官方帖 9 小时 4.6 万赞",
+                "en": "#18 Claude Artifacts 变桌面 App：11 月 24 日上线“Install as app”，X 官方帖 9 小时 4.6 万赞",
+                "ja": "#18 Claude Artifacts 变桌面 App：11 月 24 日上线“Install as app”，X 官方帖 9 小时 4.6 万赞"
               },
               "format": {
                 "zh": "动量 56 · 浪高 196",
@@ -740,9 +752,9 @@
             },
             {
               "label": {
-                "zh": "#18 哈佛研究：美国 403 个超大规模数据中心用电约等于密歇根州全年",
-                "en": "#18 哈佛研究：美国 403 个超大规模数据中心用电约等于密歇根州全年",
-                "ja": "#18 哈佛研究：美国 403 个超大规模数据中心用电约等于密歇根州全年"
+                "zh": "#19 哈佛研究：美国 403 个超大规模数据中心用电约等于密歇根州全年",
+                "en": "#19 哈佛研究：美国 403 个超大规模数据中心用电约等于密歇根州全年",
+                "ja": "#19 哈佛研究：美国 403 个超大规模数据中心用电约等于密歇根州全年"
               },
               "format": {
                 "zh": "动量 56 · 浪高 191",
@@ -752,26 +764,14 @@
             },
             {
               "label": {
-                "zh": "#19 黎曼猜想：WIRED、经济学人、Ars 新一波报道，Alpöge 承认发布失误",
-                "en": "#19 黎曼猜想：WIRED、经济学人、Ars 新一波报道，Alpöge 承认发布失误",
-                "ja": "#19 黎曼猜想：WIRED、经济学人、Ars 新一波报道，Alpöge 承认发布失误"
+                "zh": "#20 黎曼猜想：WIRED、经济学人、Ars 新一波报道，Alpöge 承认发布失误",
+                "en": "#20 黎曼猜想：WIRED、经济学人、Ars 新一波报道，Alpöge 承认发布失误",
+                "ja": "#20 黎曼猜想：WIRED、经济学人、Ars 新一波报道，Alpöge 承认发布失误"
               },
               "format": {
                 "zh": "动量 56 · 浪高 186",
                 "en": "Momentum 56 · heat 186",
                 "ja": "勢い 56 · 浪高 186"
-              }
-            },
-            {
-              "label": {
-                "zh": "#20 OpenAI 反诉苹果：指控窃取商业秘密、胁迫供应商",
-                "en": "#20 OpenAI 反诉苹果：指控窃取商业秘密、胁迫供应商",
-                "ja": "#20 OpenAI 反诉苹果：指控窃取商业秘密、胁迫供应商"
-              },
-              "format": {
-                "zh": "动量 51 · 浪高 217",
-                "en": "Momentum 51 · heat 217",
-                "ja": "勢い 51 · 浪高 217"
               }
             }
           ]

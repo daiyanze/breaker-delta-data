@@ -1,0 +1,276 @@
+{
+  "date": "2026-12-04",
+  "items": [
+    {
+      "action": "写 tweet / 深入研究：首个可本地跑的 Qwen4 权重，值得一篇观察 tweet；注意参数口径——35B 是主参数，完整检查点约 57B。",
+      "body": "12 月 4 日，阿里巴巴 Qwen 团队在 Hugging Face 放出 Qwen4-35B-A3B 权重，Apache 2.0 开源：原生多模态 MoE，35B 主参数、每 token 激活约 3B，100 万 token 原生上下文；另有 20B n-gram 嵌入与 2B MTP，完整检查点约 57B；自报跑赢 Qwen3.8-27B、接近 Qwen3.8-Flash-Next；HF 上线当日 2,392 likes，unsloth 同日放出 GGUF 量化版；r/LocalLLaMA 早期实测称 RTX 6000 上 100+ tokens/秒、M5 MacBook 84+；HN 642 分/140 评。",
+      "i18n": {
+        "en": {
+          "action": "Write a tweet / dig deeper: the first locally runnable Qwen4 weights — worth an observation tweet. Mind the parameter counting: 35B is the main network; the full checkpoint is about 57B.",
+          "body": "On December 4, Alibaba's Qwen team released Qwen4-35B-A3B weights on Hugging Face under Apache 2.0: a natively multimodal MoE with 35B main parameters, about 3B active per token, and a 1M-token native context window. A separate 20B n-gram embedding table and 2B MTP module bring the full checkpoint to about 57B. Qwen says it beats Qwen3.8-27B and approaches Qwen3.8-Flash-Next. It drew 2,392 likes on Hugging Face on launch day, unsloth shipped GGUF quants the same day, and early r/LocalLLaMA reports claim 100+ tokens/sec on an RTX 6000 and 84+ on an M5 MacBook. Hacker News: 642 points / 140 comments.",
+          "title": "Qwen4-35B-A3B: the first open Qwen4 weights — 35B total, 3B active, 1M context"
+        },
+        "ja": {
+          "action": "ツイートを書く / 深掘りする。ローカルで動かせる初の Qwen4 重みとして観察ツイートに値する。パラメータ数の数え方に注意——35B は主ネットワークで、チェックポイント全体は約 57B。",
+          "body": "12 月 4 日、アリババの Qwen チームが Qwen4-35B-A3B の重みを Hugging Face で公開した。Apache 2.0 のオープンソースで、ネイティブマルチモーダルの MoE。主パラメータ 350 億、トークンあたり約 30 億が活性化、ネイティブコンテキスト 100 万トークン。別途 200 億の n-gram 埋め込みと 20 億の MTP があり、チェックポイント全体は約 570 億。Qwen によると Qwen3.8-27B を上回り、Qwen3.8-Flash-Next に迫る。公開当日に Hugging Face で 2,392 likes を集め、unsloth が同日 GGUF 量子化版を出した。r/LocalLLaMA の初期報告では RTX 6000 で毎秒 100 トークン以上、M5 MacBook で 84 以上。Hacker News は 642 ポイント／140 コメント。",
+          "title": "Qwen4-35B-A3B：初のオープン Qwen4 重み、35B 総数・3B 活性化・1M コンテキスト"
+        }
+      },
+      "is_new": true,
+      "level": "must",
+      "links": [
+        "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+        "https://news.ycombinator.com/item?id=50755448",
+        "https://technode.com/2026/12/04/alibaba-opens-qwen4-35b-a3b-with-multimodal-input-and-million-token-context/"
+      ],
+      "sources": [
+        "Hugging Face",
+        "Hacker News",
+        "Reddit",
+        "X"
+      ],
+      "title": "Qwen4-35B-A3B：首个开源 Qwen4 权重，35B 总参数、3B 激活、1M 上下文",
+      "plugins": {
+        "momentum": {
+          "score": 46
+        },
+        "tickers": {
+          "entities": [
+            {
+              "type": "ticker",
+              "name": "BABA"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "action": "深入研究：agent 从“插件”变“外包团队”的定价信号，值得写一篇观察。",
+      "body": "12 月 3 日，Devin 背后的 Cognition 宣布融资 30 亿+美元，估值 780 亿美元（5 月 260 亿、9 月 480 亿），年收入 run rate 从近 9 亿美元升至 14 亿+美元，主推可承包整块代码库的 Devin Bots；同日推理基础设施商 Baseten 宣布 Series G 融资 30 亿美元，分两档估值 260 亿与 300 亿美元，年收入 run rate 翻三倍；TechCrunch 与彭博同日报导。",
+      "i18n": {
+        "en": {
+          "action": "Dig deeper: a pricing signal for agents shifting from 'plugin' to 'outsourced team' — worth an observation piece.",
+          "body": "On December 3, Cognition, the company behind Devin, announced a $3B+ raise at a $78B valuation (up from $26B in May and $48B in September), with annualized revenue run rate rising from nearly $900M to over $1.4B. Its pitch is Devin Bots, agents that own whole areas of a codebase. The same day, inference provider Baseten announced a $3B Series G at valuations of $26B and $30B in two tranches, with its revenue run rate tripling. TechCrunch and Bloomberg reported both rounds the same day.",
+          "title": "Cognition raises $3B+ at a $78B valuation; Baseten raises $3B the same day"
+        },
+        "ja": {
+          "action": "深掘りする。エージェントが「プラグイン」から「外注チーム」へ変わる価格シグナルとして、観察記事に値する。",
+          "body": "12 月 3 日、Devin の背後にある Cognition が 30 億ドル超の資金調達を発表し、評価額は 780 億ドルとなった（5 月は 260 億ドル、9 月は 480 億ドル）。年間収益の run rate は 9 億ドル弱から 14 億ドル超へ上昇し、コードベース全体を請け負う Devin Bots を前面に押し出している。同日、推論インフラの Baseten もシリーズ G で 30 億ドルを調達し、評価額は 260 億ドルと 300 億ドルの 2 段階、年間収益の run rate は 3 倍になった。TechCrunch と Bloomberg が同日報じた。",
+          "title": "Cognition が 30 億ドル超を調達し評価額 780 億ドルに、Baseten も同日 30 億ドル"
+        }
+      },
+      "is_new": true,
+      "level": "must",
+      "links": [
+        "https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot/",
+        "https://thelatentdaily.com/news/cognition-raises-3-billion-78-billion-valuation-devin/"
+      ],
+      "sources": [
+        "TechCrunch",
+        "Bloomberg",
+        "Latent Space"
+      ],
+      "title": "Cognition 融资 30 亿+美元估值 780 亿，Baseten 同日 30 亿美元",
+      "plugins": {
+        "momentum": {
+          "score": 41
+        }
+      }
+    },
+    {
+      "action": "写 tweet / 试用：agent 当第一用户的软件重写潮新样本，值得上手跑一次 npx。",
+      "body": "12 月 2 日上线的 wrong-nebula/forma 用 1.2MB 纯 Rust 重写无头 Blender：3D B-rep 建模引擎 + CLI + MCP 服务器，面向 AI agent 而非人类点鼠标；上线 1 天即 6,223 stars（昨晚 2,245，日增约 4,000），昨晚为单源回波，今日 Draftship、AI Frontier Post 实测教程等多家独立写手跟进；自带声明式 Forma-Pipe 语言与无 GPU 渲染器，基准为项目自报。",
+      "i18n": {
+        "en": {
+          "action": "Write a tweet / try it: a new sample of software being rewritten with agents as the first user — worth one hands-on npx run.",
+          "body": "wrong-nebula/forma, launched December 2, rewrites headless Blender in 1.2MB of pure Rust: a 3D B-rep modeling engine plus CLI and MCP server, built for AI agents rather than humans clicking a mouse. It hit 6,223 stars in one day (2,245 last night, about 4,000 gained per day). Last night it was a single-source echo; today independent write-ups followed, including Draftship and a hands-on tutorial from AI Frontier Post. It ships a declarative Forma-Pipe language and a GPU-free renderer; benchmarks are the project's own.",
+          "title": "forma: a 1.2MB pure-Rust headless Blender — 6,223 stars in one day"
+        },
+        "ja": {
+          "action": "ツイートを書く / 試してみる。エージェントを第一のユーザーとしてソフトウェアを書き直す潮流の新しい事例で、npx で一度触る価値がある。",
+          "body": "12 月 2 日に公開された wrong-nebula/forma は、ヘッドレス Blender を 1.2MB の純粋な Rust で書き直したもの。3D B-rep モデリングエンジンに CLI と MCP サーバーを備え、人間がマウスをクリックするのではなく AI エージェント向けに作られている。公開から 1 日で 6,223 stars（昨夜は 2,245、日増約 4,000）。昨夜は単一ソースの回波だったが、今日は Draftship や AI Frontier Post の実践チュートリアルなど複数の独立した書き手が追随した。宣言型の Forma-Pipe 言語と GPU 不要のレンダラーを内蔵するが、ベンチマークはプロジェクト自身の主張による。",
+          "title": "forma：1.2MB の純 Rust ヘッドレス Blender、1 日で 6,223 stars"
+        }
+      },
+      "is_new": false,
+      "level": "must",
+      "links": [
+        "https://github.com/wrong-nebula/forma",
+        "https://draftship.dev/news/forma-rewrites-headless-blender-in-rust-for-ai-agents",
+        "https://aifrontierpost.com/articles/forma-rust-headless-blender-tutorial/"
+      ],
+      "sources": [
+        "GitHub",
+        "Draftship",
+        "AI Frontier Post"
+      ],
+      "title": "forma：1.2MB 纯 Rust 无头 Blender，一天 6,223 stars",
+      "plugins": {
+        "momentum": {
+          "score": 67
+        }
+      }
+    },
+    {
+      "action": "试用：开发者工具 + agent 工作流，直接相关，值得装上试试。",
+      "body": "Mitchell Hashimoto 的 Superlogical 12 月 3 日取消 Rex 候补名单全面开放：免费、无需账号、可自托管；macOS 与 iOS/iPad 客户端 + Linux、Windows、FreeBSD 服务端；终端前端 + 常驻 multiplexer 后端合一，agent 可用 CLI、Lua 脚本与 OSC 7501/7577 协议驱动会话；HN 从早报 203 分/77 评涨至 851 分/289 评，Lobsters 59 分/46 评。",
+      "i18n": {
+        "en": {
+          "action": "Try it: developer tooling plus agent workflows — directly relevant, worth installing.",
+          "body": "On December 3, Mitchell Hashimoto's Superlogical dropped the Rex waitlist and opened it to everyone: free, no account needed, self-hostable. Native macOS and iOS/iPad clients plus Linux, Windows and FreeBSD servers; a terminal frontend combined with a persistent multiplexer backend, drivable by agents via CLI, Lua scripting and the OSC 7501/7577 protocols. Hacker News jumped from 203 points / 77 comments this morning to 851 points / 289 comments; Lobsters has it at 59 points / 46 comments.",
+          "title": "Rex terminal opens to everyone: Hacker News jumps from 203 to 851 points in a day"
+        },
+        "ja": {
+          "action": "試してみる。開発者ツールとエージェントワークフローに直結するので、入れてみる価値がある。",
+          "body": "12 月 3 日、Mitchell Hashimoto の Superlogical は Rex のウェイティングリストを撤廃し、全面開放した。無料、アカウント不要、セルフホスト可能。macOS と iOS／iPad のクライアントに加え、Linux、Windows、FreeBSD のサーバーを用意。ターミナルフロントエンドと常駐 multiplexer バックエンドを一体化し、CLI、Lua スクリプト、OSC 7501／7577 プロトコルでエージェントがセッションを操作できる。Hacker News は今朝の 203 ポイント／77 コメントから 851 ポイント／289 コメントへ急伸し、Lobsters は 59 ポイント／46 コメント。",
+          "title": "Rex ターミナルが全面開放：Hacker News が 1 日で 203 から 851 ポイントへ"
+        }
+      },
+      "is_new": false,
+      "level": "must",
+      "links": [
+        "https://www.superlogical.com/updates/rex-available-to-everyone",
+        "https://news.ycombinator.com/item?id=50749139"
+      ],
+      "sources": [
+        "Superlogical",
+        "Hacker News",
+        "Lobsters"
+      ],
+      "title": "Rex 终端全面开放：HN 一天从 203 分涨到 851 分",
+      "plugins": {
+        "momentum": {
+          "score": 49
+        }
+      }
+    },
+    {
+      "action": "仅记录 / 试用：开源权重格局变化，值得在本地跑一次对比。",
+      "body": "亚马逊开源 agent 推理模型 Ergo（1.1T 总参数、55B 激活）继续爬升：HF likes 从早报 1,978 升至 2,093，下载量 10,312；Latent Space 称其为“新的美国开源权重领跑者”；12 月 1 日已上架 OpenRouter。",
+      "i18n": {
+        "en": {
+          "action": "Just record / try it: the open-weights picture is shifting — worth one local run for comparison.",
+          "body": "Amazon's open agentic reasoning model Ergo (1.1T total parameters, 55B active) keeps climbing: Hugging Face likes rose from 1,978 this morning to 2,093, with 10,312 downloads. Latent Space calls it the 'new US open-weights leader'. It has been listed on OpenRouter since December 1.",
+          "title": "Amazon Ergo: Hugging Face likes pass 2,000, called the new US open-weights leader"
+        },
+        "ja": {
+          "action": "記録のみ / 試してみる。オープンウェイトの勢力図が変わりつつあるので、ローカルで一度比較する価値がある。",
+          "body": "Amazon のオープンなエージェント推論モデル Ergo（総パラメータ 1.1T、活性化 550 億）が上昇を続けている。Hugging Face の likes は今朝の 1,978 から 2,093 へ、ダウンロードは 10,312。Latent Space は同モデルを「新たな米国のオープンウェイトのリーダー」と呼んだ。12 月 1 日から OpenRouter にも掲載されている。",
+          "title": "Amazon Ergo：Hugging Face の likes が 2,000 を突破、米オープンウェイトの新リーダーに"
+        }
+      },
+      "is_new": false,
+      "level": "watch",
+      "links": [
+        "https://huggingface.co/Amazon-FMR/Ergo",
+        "https://openrouter.ai/amazon/ergo-1.0",
+        "https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/"
+      ],
+      "sources": [
+        "Hugging Face",
+        "OpenRouter",
+        "Latent Space"
+      ],
+      "title": "Amazon Ergo：HF likes 破 2,000，成美国开源权重领跑者",
+      "plugins": {
+        "momentum": {
+          "score": 41
+        },
+        "tickers": {
+          "entities": [
+            {
+              "type": "ticker",
+              "name": "AMZN"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "action": "试用观察：免费编码 agent 模型，可跑一次小任务对比。",
+      "body": "Recursive 的 Flint 1.1 于 12 月 2 日上架 OpenRouter 并免费提供：开源 MoE 编码 agent 模型，约 2.5B 激活参数、39.8B 总参数，26 万 token 上下文；Hugging Face 同日出现 flint-v1.1 新面孔。",
+      "i18n": {
+        "en": {
+          "action": "Try it and watch: a free coding-agent model — worth one small task for comparison.",
+          "body": "Recursive's Flint 1.1 landed on OpenRouter on December 2, free to use: an open-weight MoE coding-agent model with about 2.5B active parameters out of 39.8B total and a 262K-token context window. Hugging Face listed flint-v1.1 as a new face the same day.",
+          "title": "Flint 1.1: Recursive's open coding-agent model, free on OpenRouter"
+        },
+        "ja": {
+          "action": "試して観察する。無料のコーディングエージェントモデルで、小さなタスクで一度比較する価値がある。",
+          "body": "Recursive の Flint 1.1 が 12 月 2 日に OpenRouter に登場し、無料で提供されている。オープンウェイトの MoE コーディングエージェントモデルで、活性化パラメータ約 25 億、総数約 398 億、コンテキスト 26 万トークン。Hugging Face にも同日 flint-v1.1 が新顔として登場した。",
+          "title": "Flint 1.1：Recursive のオープンコーディングエージェントモデル、OpenRouter で無料提供"
+        }
+      },
+      "is_new": true,
+      "level": "watch",
+      "links": [
+        "https://openrouter.ai/recursive/flint-v1.1:free",
+        "https://huggingface.co/RecursiveSI/flint-v1.1"
+      ],
+      "sources": [
+        "OpenRouter",
+        "Hugging Face"
+      ],
+      "title": "Flint 1.1：Recursive 开源编码 agent 模型，OpenRouter 免费上架",
+      "plugins": {
+        "momentum": {
+          "score": 36
+        }
+      }
+    },
+    {
+      "body": "OpenEuroLLM 的欧洲开源模型 Prelude 9B 在 HN 涨至 882 分/225 评（早报登首页时为回波）；仍为 HN 单源，细节待确认。",
+      "i18n": {
+        "en": {
+          "body": "Prelude 9B, OpenEuroLLM's European open model, climbed to 882 points / 225 comments on Hacker News (it was an echo when it hit the front page this morning). Still a single Hacker News source; details unconfirmed.",
+          "title": "Prelude 9B climbs to 882 points on Hacker News"
+        },
+        "ja": {
+          "body": "OpenEuroLLM の欧州オープンモデル Prelude 9B が Hacker News で 882 ポイント／225 コメントまで上昇した（今朝トップページに登場した時点では回波）。依然として Hacker News 単一ソースで、詳細は未確認。",
+          "title": "Prelude 9B が Hacker News で 882 ポイントへ上昇"
+        }
+      },
+      "is_new": false,
+      "level": "echo",
+      "links": [
+        "https://openeurollm.eu/blog/prelude-announcement"
+      ],
+      "sources": [
+        "Hacker News"
+      ],
+      "title": "Prelude 9B：欧洲开源模型 HN 冲到 882 分",
+      "plugins": {
+        "momentum": {
+          "score": 31
+        }
+      }
+    },
+    {
+      "body": "mxhm11cr/WSM 上线 2 天获 2,543 stars（日均 1,271）：在 Windows 桌面上运行 macOS 应用，带后台运行时与集成应用窗口；GitHub 单源。",
+      "i18n": {
+        "en": {
+          "body": "mxhm11cr/WSM gained 2,543 stars in two days (1,271 per day): it runs macOS applications on the Windows desktop, with a background runtime and integrated app windows. Single GitHub source.",
+          "title": "WSM runs macOS apps on Windows — 2,543 stars in two days"
+        },
+        "ja": {
+          "body": "mxhm11cr/WSM は公開から 2 日で 2,543 stars（日平均 1,271）を獲得した。Windows デスクトップ上で macOS アプリを動かすもので、バックグラウンドランタイムと統合アプリウィンドウを備える。GitHub 単一ソース。",
+          "title": "WSM：Windows で macOS アプリを動かす、2 日で 2,543 stars"
+        }
+      },
+      "is_new": true,
+      "level": "echo",
+      "links": [
+        "https://github.com/mxhm11cr/WSM"
+      ],
+      "sources": [
+        "GitHub"
+      ],
+      "title": "WSM：在 Windows 桌面跑 macOS 应用，2 天 2,543 stars",
+      "plugins": {
+        "momentum": {
+          "score": 31
+        }
+      }
+    }
+  ]
+}
