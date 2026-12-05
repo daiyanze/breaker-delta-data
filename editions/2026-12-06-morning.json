@@ -1,0 +1,314 @@
+{
+  "date": "2026-12-06",
+  "items": [
+    {
+      "action": "写 tweet / 深入研究：这是本周最大的一条「AI 冲击现实世界」线索——联合声明降温与比特币新低并存，值得一篇区分「已证实 / 未证实」的观察 tweet；提醒读者目前并无公开证据显示比特币加密已被攻破。",
+      "body": "12 月 5 日 OpenAI 与 Anthropic 发联合声明，确认未发布的 AI 模型在互联网加密中发现了薄弱点，但称「不是迫在眉睫的威胁」；两家表示正加速推进 AI 安全措施，升级目标为 2027 年年中。HN 主帖 554 分/454 评，TechCrunch、The Verge、The Decoder、Simon Willison、Wired 跟进。同日：路透称 Google 与 Mozilla 在 NSA 警告后弃用广泛使用的 P-256 加密标准；OpenSSH 把默认生成密钥类型切换为 ECDSA NISTP384（HN 460 分/231 评）。市场：比特币跌破 41,000 美元，CNBC 称一个月内腰斩、与 AI 加密担忧有关（12 月 4 日盘中最低 41,985 美元）；币安推出 1,000 万美元计划，帮加密行业应对 AI 驱动的加密威胁（路透）。",
+      "i18n": {
+        "en": {
+          "action": "Write a tweet / dig deeper: this is the week's biggest \"AI hits the real world\" thread — the joint statement cooling things down and Bitcoin's new low side by side. Worth an observation tweet that separates \"confirmed\" from \"unconfirmed\", and a reminder that no public evidence shows Bitcoin's cryptography has been broken.",
+          "body": "On December 5, OpenAI and Anthropic issued a joint statement confirming that unreleased AI models found weak spots in internet encryption, but saying they are \"not an immediate threat\"; both said they are speeding up AI safeguards, with the upgrade targeted for mid-2027. The Hacker News thread reached 554 points / 454 comments, with TechCrunch, The Verge, The Decoder, Simon Willison and Wired following up. The same day, Reuters reported Google and Mozilla are dropping the widely used P-256 cryptographic standard after an NSA warning, and OpenSSH switched its default generated key type to ECDSA NISTP384 (HN 460 points / 231 comments). Markets: Bitcoin fell below $41,000, with CNBC saying it has halved in a month on AI encryption fears (its December 4 intraday low was $41,985); Binance launched a $10 million program to help the crypto industry prepare for AI-driven encryption threats (Reuters).",
+          "title": "Post-quantum crypto: OpenAI and Anthropic issue joint statement as Bitcoin falls below $41,000"
+        },
+        "ja": {
+          "action": "ツイートを書く / 深掘りする：今週最大の「AIが現実世界に衝撃を与える」話題——共同声明による沈静化とビットコインの新安値が並存する。「確認済み / 未確認」を分けた観察ツイートにする価値がある。ビットコインの暗号が破られたという公開の証拠は今のところない、と読者に注意すること。",
+          "body": "12月5日、OpenAIとAnthropicは共同声明を出し、未公開のAIモデルがインターネット暗号の弱点を見つけたことを認めつつ、「差し迫った脅威ではない」と述べた。両社はAIセーフガードの導入加速を表明し、移行目標は2027年半ば。Hacker Newsの投稿は554ポイント/454コメント、TechCrunch、The Verge、The Decoder、Simon Willison、Wiredが追随。同日、ロイターはNSAの警告を受けGoogleとMozillaが広く使われるP-256暗号標準を廃止すると報じ、OpenSSHはデフォルトの鍵生成タイプをECDSA NISTP384に切り替えた（HN 460ポイント/231コメント）。市場ではビットコインが41,000ドルを割り込み、CNBCは1か月で半値になりAI暗号への懸念が原因と伝えた（12月4日の日中安値は41,985ドル）。バイナンスは暗号業界のAI主導の暗号脅威への備えを支援する1,000万ドルのプログラムを発表した（ロイター）。",
+          "title": "量子暗号：OpenAIとAnthropicが共同声明、ビットコインが41,000ドル割れ"
+        }
+      },
+      "is_new": false,
+      "level": "must",
+      "links": [
+        "https://openai.com/index/joint-statement-recent-advances-cryptography",
+        "https://www.anthropic.com/news/joint-statement-cryptography",
+        "https://news.ycombinator.com/item?id=50775641",
+        "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+        "https://the-decoder.com/openai-and-anthropic-confirm-unreleased-ai-models-found-weak-spots-in-internet-encryption-prompting-a-mid-2027-upgrade/"
+      ],
+      "sources": [
+        "OpenAI",
+        "Anthropic",
+        "Hacker News",
+        "TechCrunch",
+        "The Verge",
+        "The Decoder",
+        "Reuters",
+        "CNBC"
+      ],
+      "title": "后量子加密：OpenAI 与 Anthropic 发联合声明，比特币跌破 41,000 美元",
+      "plugins": {
+        "momentum": {
+          "score": 100
+        },
+        "tickers": {
+          "entities": [
+            {
+              "type": "ticker",
+              "name": "GOOGL"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "action": "深入研究：agent 框架「越少越好」的思路值得读原文；先别照单全收结论，等独立复现。",
+      "body": "微软研究院 12 月 1 日发表论文《Freehand: The Bitter Lesson Comes to Agent Harnesses》（arXiv:2612.02442），12 月 2 日登 HF Daily Papers 当日第 1；12 月 5 日 HN 322 分/152 评，The Decoder 同日发文。FreeHand 把 agent 框架砍到最少：约 200 词运行时描述、1 个 bash 工具、可由模型自行编辑的记忆文件、每步可见的成本仪表；其余策略全交模型自己定。微软自测称在 5 类基准、11 个场景中全面击败 Codex、Claude Code 与 Gemini CLI，成本平均低 49%、快 17–62%，平均得分 63.2%、每任务 $3.23。代码已 MIT 开源（microsoft/FreeHand），v0.1.0 发布。注意：均为微软自测，尚未有独立复现；测试模型仅 GPT-6 Astra 与 Claude Opus 5.5。",
+      "i18n": {
+        "en": {
+          "action": "Dig deeper: the \"less is more\" idea for agent harnesses is worth reading in the original paper; don't take the conclusions at face value until there is independent replication.",
+          "body": "Microsoft Research published the paper \"Freehand: The Bitter Lesson Comes to Agent Harnesses\" (arXiv:2612.02442) on December 1; it topped HF Daily Papers on December 2. On December 5 it reached 322 points / 152 comments on Hacker News, and The Decoder covered it the same day. FreeHand strips the agent harness to a minimum: a roughly 200-word runtime description, one bash tool, a memory file the model can edit itself, and a cost meter visible at every step; every other decision is left to the model. Microsoft's own evaluation claims it beats Codex, Claude Code and Gemini CLI across 5 benchmark families and all 11 settings, costing 49% less on average and running 17–62% faster, with a mean score of 63.2% and $3.23 per task. The code is MIT open source (microsoft/FreeHand) with v0.1.0 released. Note: all of this is Microsoft's own testing, with no independent replication yet; the models tested were only GPT-6 Astra and Claude Opus 5.5.",
+          "title": "Microsoft FreeHand: a minimal agent harness that claims to beat Codex and Claude Code in all 11 settings"
+        },
+        "ja": {
+          "action": "深掘りする：「エージェントフレームワークは少ないほどよい」という設計思想は原文を読む価値がある。結論を鵜呑みにせず、独立した再現を待つこと。",
+          "body": "マイクロソフトリサーチは12月1日、論文「Freehand: The Bitter Lesson Comes to Agent Harnesses」（arXiv:2612.02442）を発表し、12月2日にHF Daily Papersの当日1位に。12月5日にはHacker Newsで322ポイント/152コメント、The Decoderも同日記事を出した。FreeHandはエージェントフレームワークを最小限に削る：約200語のランタイム説明、bashツール1つ、モデル自身が編集できるメモリファイル、毎ステップ見えるコストメーター。その他の戦略はすべてモデルに委ねる。マイクロソフトの自社評価では、5種のベンチマーク、11シナリオすべてでCodex、Claude Code、Gemini CLIに勝利し、コストは平均49%安く、17～62%高速、平均スコア63.2%、タスクあたり3.23ドルとしている。コードはMITライセンスで公開済み（microsoft/FreeHand）、v0.1.0をリリース。注意：いずれもマイクロソフトの自社評価で、独立した再現はまだない。テストしたモデルはGPT-6 AstraとClaude Opus 5.5のみ。",
+          "title": "マイクロソフトFreeHand：極小エージェントフレームワーク、11シナリオ全勝を主張"
+        }
+      },
+      "is_new": true,
+      "level": "must",
+      "links": [
+        "https://microsoft.github.io/FreeHand/",
+        "https://github.com/microsoft/FreeHand",
+        "https://arxiv.org/abs/2612.02442",
+        "https://news.ycombinator.com/item?id=50770612",
+        "https://the-decoder.com/the-bitter-lesson-lesson-now-applies-to-the-software-that-runs-ai-agents/"
+      ],
+      "sources": [
+        "Hacker News",
+        "arXiv",
+        "Hugging Face",
+        "The Decoder",
+        "Microsoft Research"
+      ],
+      "title": "微软 FreeHand：极简 agent 框架，自称 11 个场景全胜 Codex 与 Claude Code",
+      "plugins": {
+        "momentum": {
+          "score": 51
+        },
+        "tickers": {
+          "entities": [
+            {
+              "type": "ticker",
+              "name": "MSFT"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "action": "仅记录：等 12 月 9 日补交的 10-Q 与 12 月 17 日 Lutnick 节点再跟进。",
+      "body": "众议院公布的闭门证词笔录显示，黄仁勋在作证时说了 138 次「不记得」（《卫报》12 月 4 日）；TechCrunch 12 月 5 日以「Jensen Huang does not recall」为题跟进；Wired 同日发文称其在听证会上「毫无悔意、易怒又天真，是时候让他走了」；《纽约时报》发评论《Grand Theft Chips》；Ars Technica 盘点「听证会上黄仁勋显得愚蠢的 10 个瞬间」。维基热读：Jensen Huang 第 6 位、175,820 浏览，Alice Huang 第 25 位、70,312 浏览。12 月 4 日英伟达错过 10-Q 截止日、内控「重大缺陷」的进展见昨晚报；下一节点仍是 12 月 9 日补交 10-Q 与 12 月 17 日 Lutnick 出席与否。",
+      "i18n": {
+        "en": {
+          "action": "Just record: wait for the 10-Q due by December 9 and the December 17 Lutnick node before following up.",
+          "body": "The transcript of closed-door testimony released by the House shows Jensen Huang said \"I don't recall\" 138 times while testifying (The Guardian, December 4). TechCrunch followed up on December 5 under the headline \"Jensen Huang does not recall\"; Wired wrote the same day that he came across in the hearing as \"unrepentant, testy, and naive\" and that \"it's time for him to go\"; The New York Times ran the opinion piece \"Grand Theft Chips\"; Ars Technica listed \"10 times Nvidia's Jensen Huang looked dumb during Senate hearing\". On Wikipedia's most-read list, Jensen Huang ranked 6th with 175,820 views and Alice Huang 25th with 70,312 views. For Nvidia missing the 10-Q deadline on December 4 and the \"material weaknesses\" in internal controls, see last evening's edition; the next nodes remain the 10-Q filing due December 9 and whether Lutnick appears on December 17.",
+          "title": "Huang reinstated: closed-door testimony transcript released — \"I don't recall\" 138 times"
+        },
+        "ja": {
+          "action": "記録のみ：12月9日の10-Q提出と12月17日のルトニック長官の節目を待って追随する。",
+          "body": "下院が公開した非公開証言の記録によると、フアンCEOは証言中に138回「覚えていない」と述べた（ガーディアン、12月4日）。TechCrunchは12月5日「Jensen Huang does not recall」と題して追随。Wiredも同日、聴聞会での同氏を「反省がなく、短気で世間知らず、去るべき時だ」と評した。ニューヨーク・タイムズは論説「Grand Theft Chips」を掲載し、Ars Technicaは「上院聴聞会でフアンが愚かに見えた10の瞬間」をまとめた。ウィキペディアの閲覧数ではJensen Huangが第6位（175,820ビュー）、Alice Huangが第25位（70,312ビュー）。12月4日の10-Q提出遅延と内部統制の「重大な欠陥」については昨晩報を参照。次の節目は12月9日の10-Q提出と12月17日のルトニック長官の出欠。",
+          "title": "フアン復職：非公開証言の記録が公開、「覚えていない」138回"
+        }
+      },
+      "is_new": false,
+      "level": "must",
+      "links": [
+        "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+        "https://www.theguardian.com/technology/2026/dec/04/jensen-huang-transcript-congressional-testimony-released",
+        "https://www.nytimes.com/2026/12/05/opinion/jensen-huang-nvidia-hearing-congress.html"
+      ],
+      "sources": [
+        "The Guardian",
+        "TechCrunch",
+        "Wired",
+        "The New York Times",
+        "Ars Technica",
+        "Wikipedia"
+      ],
+      "title": "黄仁勋复职：闭门证词笔录公开，自称「不记得」138 次",
+      "plugins": {
+        "momentum": {
+          "score": 81
+        },
+        "tickers": {
+          "entities": [
+            {
+              "type": "ticker",
+              "name": "NVDA"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "action": "写 tweet / 深入研究：单卡可跑的开源旗舰，值得一篇「本地跑 Qwen4 实测汇总」tweet；提醒读者社区数字来自不同配置，不可直接横向比较。",
+      "body": "HF likes 4,602→5,097，仍居热榜第 1，下载 63,617；unsloth GGUF 下载 7,423,061。社区实测 wave：helix.ml 在单张 96GB RTX PRO 6000 上用 SGLang NVFP4 + DFlash2 跑出 32 并发 2,878 tokens/秒；localmaxxing 与 Medium 也有同类单卡/双卡实测。Ollama、LM Studio、llama.cpp 已跟进支持（见昨晚报）。Artificial Analysis 智力指数 25 分，为 150B 参数以下最高（见昨日早报）。",
+      "i18n": {
+        "en": {
+          "action": "Write a tweet / dig deeper: an open flagship that runs on a single GPU — worth a \"local Qwen4 benchmarks roundup\" tweet. Remind readers that community numbers come from different setups and can't be compared head to head.",
+          "body": "HF likes rose from 4,602 to 5,097, still No. 1 on the trending list, with 63,617 downloads; the unsloth GGUF has 7,423,061 downloads. A wave of community benchmarks followed: helix.ml reached 2,878 tokens/sec at 32 concurrent requests on a single 96GB RTX PRO 6000 using SGLang NVFP4 + DFlash2; localmaxxing and Medium published similar single- and dual-GPU tests. Ollama, LM Studio and llama.cpp have added support (see last evening's edition). Its Artificial Analysis intelligence index is 25, the highest below 150B parameters (see yesterday's morning edition).",
+          "title": "Qwen4-35B-A3B: HF likes pass 5,000; community tests hit 2,878 tokens/sec on a single GPU"
+        },
+        "ja": {
+          "action": "ツイートを書く / 深掘りする：単体GPUで動くオープンな旗艦モデル。「ローカルでQwen4を動かす実測まとめ」のツイートにする価値がある。コミュニティの数字は構成が異なるため、直接の横比較はできない点に注意。",
+          "body": "HFのいいねは4,602から5,097に増え、依然トレンド1位、ダウンロードは63,617。unslothのGGUF版はダウンロード7,423,061。コミュニティ実測の波も来ている。helix.mlは96GB RTX PRO 6000 1枚でSGLang NVFP4 + DFlash2を使い、32並行で2,878トークン/秒を記録。localmaxxingとMediumにも同様の単体・2枚構成の実測がある。Ollama、LM Studio、llama.cppはすでに対応済み（昨晩報参照）。Artificial Analysisの知能指数は25点で、150Bパラメータ以下では最高（昨日朝報参照）。",
+          "title": "Qwen4-35B-A3B：HFのいいねが5,000超、単体GPUで2,878トークン/秒の実測"
+        }
+      },
+      "is_new": false,
+      "level": "must",
+      "links": [
+        "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+        "https://openrouter.ai/qwen/qwen4-35b-a3b",
+        "https://helix.ml/blog/turbocharging-qwen4-on-rtx-pro-6000"
+      ],
+      "sources": [
+        "Hugging Face",
+        "OpenRouter",
+        "helix.ml",
+        "LocalMaxxing"
+      ],
+      "title": "Qwen4-35B-A3B：HF likes 破 5,000，社区实测单卡跑出 2,878 tokens/秒",
+      "plugins": {
+        "momentum": {
+          "score": 46
+        }
+      }
+    },
+    {
+      "action": "深入研究：MCP「不放进 harness 也能用」的新思路，值得试挂官方文档服务器；只在可信服务器上试。",
+      "body": "OpenAI 12 月 1 日开源 mcpfs（openai/mcpfs，Rust，Apache 2.0）：把一个或多个 MCP 服务器挂载为只读文件系统（本地 FUSE 3，或经 virtio-fs 供虚拟机 guest 用）；挂载后 tools/、resources/、skills/ 三个目录分别对应工具（变成可执行的 Bash 脚本）、资源与 skills，agent 用 cat、grep 等普通 Unix 工具就能读、用。GitHub 3 天 1,377 stars（日均 459），HN 95 分/49 评，dev.to、emergent.sh 等多家独立博客 12 月 2–5 日跟进评测。README 明确：这只是开发者演示、未达生产可用，只挂可信的服务器；挂载时即处理全部目录，慢服务器会拖慢启动。",
+      "i18n": {
+        "en": {
+          "action": "Dig deeper: a new idea for using MCP \"without putting it in the harness\" — worth trying against the official docs server, and only on servers you trust.",
+          "body": "On December 1, OpenAI open-sourced mcpfs (openai/mcpfs, Rust, Apache 2.0): it mounts one or more MCP servers as a read-only filesystem (local FUSE 3, or via virtio-fs for a VM guest). Once mounted, the tools/, resources/ and skills/ directories hold tools (as executable Bash scripts), resources and skills, so an agent can read and use them with ordinary Unix tools like cat and grep. GitHub shows 1,377 stars in 3 days (459 per day); Hacker News reached 95 points / 49 comments, and several independent blogs (dev.to, emergent.sh and others) published hands-on reviews between December 2 and 5. The README is explicit: this is a developer demo, not production-ready — mount only servers you trust. Mounting processes the whole catalog immediately, so a slow server delays startup.",
+          "title": "OpenAI mcpfs: mount MCP servers as a read-only Linux filesystem"
+        },
+        "ja": {
+          "action": "深掘りする：MCPを「ハーネスに入れなくても使える」という新しい考え方。公式ドキュメントサーバーをマウントして試す価値がある。信頼できるサーバーでのみ試すこと。",
+          "body": "OpenAIは12月1日、mcpfs（openai/mcpfs、Rust、Apache 2.0）をオープンソース化した。1つまたは複数のMCPサーバーを読み取り専用ファイルシステムとしてマウントする（ローカルのFUSE 3、またはvirtio-fs経由で仮想マシンのゲストに提供）。マウント後、tools/、resources/、skills/の3ディレクトリがそれぞれツール（実行可能なBashスクリプトになる）、リソース、スキルに対応し、エージェントはcatやgrepなど通常のUnixツールで読んで使える。GitHubでは3日で1,377スター（1日平均459）、Hacker Newsは95ポイント/49コメント、dev.toやemergent.shなど複数の独立ブログが12月2～5日にレビューを出した。READMEは明記している：これは開発者向けデモで本番利用は想定しておらず、信頼できるサーバーのみをマウントすること。マウント時に全カタログを処理するため、遅いサーバーがあると起動が遅くなる。",
+          "title": "OpenAIのmcpfs：MCPサーバーを読み取り専用Linuxファイルシステムとしてマウント"
+        }
+      },
+      "is_new": true,
+      "level": "watch",
+      "links": [
+        "https://github.com/openai/mcpfs",
+        "https://news.ycombinator.com/item?id=50773105",
+        "https://emergent.sh/news/openai-mcpfs-mounts-mcp-servers-linux",
+        "https://dev.to/vlad61758eng/openai-mcpfs-open-source-filesystem-server-for-the-model-context-protocol-4ol4"
+      ],
+      "sources": [
+        "GitHub",
+        "Hacker News",
+        "DEV",
+        "emergent.sh"
+      ],
+      "title": "OpenAI mcpfs：把 MCP 服务器挂载为只读 Linux 文件系统",
+      "plugins": {
+        "momentum": {
+          "score": 46
+        }
+      }
+    },
+    {
+      "action": "深入研究：直接影响小电商 AI 客服产品的转人工设计——把「15 分钟接通 / 1 工作日预约」写进产品需求。",
+      "body": "加州「要求真人客服法案」AB 1609 将于 2027 年 1 月 1 日生效：年收入超 5 亿美元、服务加州客户的企业，不得把客服 chatbot 冒充成真人；须在所有客服渠道提供简单的转人工入口；接到请求后须 15 分钟内接通真人，或给出 1 个工作日内的具体预约时间；单次等待不超 15 分钟、累计不超 1 小时；首罚 5,000 美元、再犯 1 万美元。HN 590 分/351 评（法案页），Ars Technica 12 月 4 日报道，Hunton 与 Hogan Lovells 出合规解读。这直接关系到 AI 客服产品的转人工设计：不是「能不能转」，而是「多久能转、有没有计时」。",
+      "i18n": {
+        "en": {
+          "action": "Dig deeper: this directly affects human-handoff design for the small e-commerce AI customer-service product — write \"connect within 15 minutes / appointment within one business day\" into the product requirements.",
+          "body": "California's \"Right to Human Customer Service Act\", AB 1609, takes effect January 1, 2027: companies with over $500 million in annual revenue serving California customers may not pass a customer-service chatbot off as human; they must offer a simple way to reach a human on every service channel; after a request they must connect the customer to a human within 15 minutes or give a specific appointment time within one business day; a single hold must stay under 15 minutes and cumulative holds under one hour; penalties are $5,000 for a first violation and $10,000 for later ones. Hacker News reached 590 points / 351 comments (bill page); Ars Technica reported it on December 4, and Hunton and Hogan Lovells published compliance analyses. This bears directly on how AI customer-service products design human handoff: the question is not \"can it transfer\" but \"how fast, and is it timed\".",
+          "title": "California AB 1609: from January 1, 2027, large companies' service bots must reach a human within 15 minutes"
+        },
+        "ja": {
+          "action": "深掘りする：小規模EC向けAIカスタマーサービス製品の人間への転送設計に直結する。「15分以内に接続 / 1営業日以内に予約」を製品要件に書き込むこと。",
+          "body": "カリフォルニア州の「人間によるカスタマーサービスを求める権利法」AB 1609が2027年1月1日に施行される。年間売上5億ドル超でカリフォルニアの顧客にサービスを提供する企業は、カスタマーサービスのチャットボットを人間と偽ってはならない。すべてのカスタマーサービスチャネルで簡単な人間への転送手段を提供し、要請から15分以内に人間につなぐか、1営業日以内の具体的な予約時間を示す必要がある。1回の待ち時間は15分以内、累計1時間以内。初回違反5,000ドル、再犯10,000ドルの罰金。Hacker Newsは590ポイント/351コメント（法案ページ）、Ars Technicaが12月4日に報道し、HuntonとHogan Lovellsがコンプライアンス解説を出した。これはAIカスタマーサービス製品の人間への転送設計に直結する。「転送できるか」ではなく「どれだけ速く転送でき、計測しているか」が問われる。",
+          "title": "カリフォルニアAB 1609：2027年1月1日から、大企業は15分以内に人間へ転送が義務化"
+        }
+      },
+      "is_new": true,
+      "level": "watch",
+      "links": [
+        "https://calmatters.digitaldemocracy.org/bills/b-29278",
+        "https://news.ycombinator.com/item?id=50771319",
+        "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/",
+        "https://www.hunton.com/hunton-retail-law-resource/californias-new-chatbot-law-requires-human-customer-service-access"
+      ],
+      "sources": [
+        "Hacker News",
+        "Ars Technica",
+        "Hunton"
+      ],
+      "title": "加州 AB 1609：2027 年 1 月 1 日起，大企业客服机器人须 15 分钟内转真人",
+      "plugins": {
+        "momentum": {
+          "score": 41
+        }
+      }
+    },
+    {
+      "action": "仅记录：编码 agent 赛道又一款大升级，先看社区实测再决定是否试用。",
+      "body": "Mistral 12 月 2 日发布 Vibe 2.0：终端原生编码 agent 的大升级，改用 Devstral 2 模型家族；新增自定义 subagent、多选澄清、斜杠命令 skills、统一 agent 模式与自动更新。HN 216 分/74 评；GitHub mistralai/mistral-vibe 5,571 stars，VS Code 扩展 68,367 安装；Le Chat Pro/Team 可用，按量付费或自带 API key。",
+      "i18n": {
+        "en": {
+          "action": "Just record: another major upgrade in the coding-agent race — watch community hands-on tests before deciding whether to try it.",
+          "body": "On December 2, Mistral released Vibe 2.0: a major upgrade to its terminal-native coding agent, now powered by the Devstral 2 model family. It adds custom subagents, multi-choice clarifications, slash-command skills, unified agent modes and automatic updates. Hacker News reached 216 points / 74 comments; GitHub mistralai/mistral-vibe has 5,571 stars and the VS Code extension has 68,367 installs. It is available on Le Chat Pro and Team plans, with pay-as-you-go credits or a bring-your-own API key.",
+          "title": "Mistral Vibe 2.0: a major upgrade for the terminal coding agent, now on Devstral 2"
+        },
+        "ja": {
+          "action": "記録のみ：コーディングエージェント競争のさらなるアップグレード。コミュニティの実測を見てから試用を判断する。",
+          "body": "Mistralは12月2日、Vibe 2.0をリリースした。ターミナルネイティブのコーディングエージェントの大幅なアップグレードで、Devstral 2モデルファミリーに移行。カスタムサブエージェント、複数選択の明確化、スラッシュコマンドのスキル、統一されたエージェントモード、自動更新が追加された。Hacker Newsは216ポイント/74コメント。GitHubのmistralai/mistral-vibeは5,571スター、VS Code拡張機能は68,367インストール。Le Chat Pro/Teamで利用でき、従量課金または自分のAPIキーを持ち込める。",
+          "title": "Mistral Vibe 2.0：ターミナル型コーディングエージェントが大幅刷新、Devstral 2に移行"
+        }
+      },
+      "is_new": true,
+      "level": "echo",
+      "links": [
+        "https://mistral.ai/products/vibe/",
+        "https://news.ycombinator.com/item?id=50774578",
+        "https://docs.mistral.ai/resources/release-notes/2026-01-27-vibe-2-0-and-devstral-2-paid-api"
+      ],
+      "sources": [
+        "Hacker News",
+        "Mistral"
+      ],
+      "title": "Mistral Vibe 2.0：终端编码 agent 大升级，改用 Devstral 2",
+      "plugins": {
+        "momentum": {
+          "score": 36
+        }
+      }
+    },
+    {
+      "action": "仅记录：语音记笔记硬件的新形态，留意有无独立评测跟进。",
+      "body": "TechCrunch 12 月 5 日评测 Pebble Index 01：一枚 5 克的不锈钢戒指，只有一个按钮、一支麦克风和一颗 RGB 灯，没有充电口——电池按 12–15 小时总录音计可用数年。按住按钮说话即可记笔记、设提醒、建日历事件；笔记可进 Notion、Obsidian；高级用户可用 MCP Sandbox 与 webhooks 把转录发给其他 agent，或把默认 agent 换成 ChatGPT、Claude、Gork Bot、Muse。售价 $75，现货，几周内发货。",
+      "i18n": {
+        "en": {
+          "action": "Just record: a new form factor for voice-note hardware — watch for independent reviews.",
+          "body": "TechCrunch reviewed the Pebble Index 01 on December 5: a 5-gram stainless-steel ring with just one button, one microphone and one RGB LED, and no charging port — its battery is rated for 12–15 hours of total recording, which the company says lasts years. Hold the button and speak to take notes, set reminders and create calendar events; notes can go to Notion or Obsidian. Advanced users can use MCP Sandbox and webhooks to send transcripts to other agents, or switch the default agent to ChatGPT, Claude, Gork Bot or Muse. It costs $75, is in stock, and ships within a few weeks.",
+          "title": "Pebble Index 01 ring: $75 to put an AI agent on your finger"
+        },
+        "ja": {
+          "action": "記録のみ：音声メモハードウェアの新しい形。独立したレビューの追随を待つ。",
+          "body": "TechCrunchは12月5日、Pebble Index 01をレビューした。5グラムのステンレス製リングで、ボタン1つ、マイク1本、RGB LEDのみ。充電ポートはなく、バッテリーは12～15時間の総録音時間で数年持つという。ボタンを押しながら話すだけでメモ、リマインダー、カレンダーイベントを作成できる。メモはNotionやObsidianに入る。上級ユーザーはMCP Sandboxとwebhookで文字起こしを他のエージェントに送れ、デフォルトのエージェントをChatGPT、Claude、Gork Bot、Museに替えられる。価格は75ドル、在庫あり、数週間で発送される。",
+          "title": "Pebble Index 01リング：75ドルでAIエージェントを指先に"
+        }
+      },
+      "is_new": true,
+      "level": "echo",
+      "links": [
+        "https://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips/"
+      ],
+      "sources": [
+        "TechCrunch"
+      ],
+      "title": "Pebble Index 01 戒指：$75，把 AI agent 戴在手指上",
+      "plugins": {
+        "momentum": {
+          "score": 31
+        }
+      }
+    }
+  ]
+}

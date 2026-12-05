@@ -69,7 +69,7 @@
     {
       "name": "Anthropic IPO",
       "first_seen": "2026-11-11",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-05",
       "sources": [
         "Reddit",
         "Google News",
@@ -91,7 +91,8 @@
         "Investor's Business Daily",
         "Finnhub",
         "Bloomberg Law",
-        "The Times"
+        "The Times",
+        "Financial Times"
       ],
       "history": [
         {
@@ -164,6 +165,10 @@
         },
         {
           "date": "2026-11-30",
+          "grade": "watch"
+        },
+        {
+          "date": "2026-12-05",
           "grade": "watch"
         }
       ],
@@ -1605,6 +1610,10 @@
         },
         {
           "date": "2026-12-02",
+          "grade": "watch"
+        },
+        {
+          "date": "2026-12-05",
           "grade": "watch"
         },
         {
@@ -3257,7 +3266,9 @@
         "The Times",
         "CNN",
         "The Atlantic",
-        "Wikipedia"
+        "Wikipedia",
+        "Wired",
+        "Ars Technica"
       ],
       "history": [
         {
@@ -3319,6 +3330,10 @@
         {
           "date": "2026-12-05",
           "grade": "must"
+        },
+        {
+          "date": "2026-12-05",
+          "grade": "must"
         }
       ],
       "review": {
@@ -3362,6 +3377,10 @@
         },
         {
           "date": "2026-12-04",
+          "grade": "must"
+        },
+        {
+          "date": "2026-12-05",
           "grade": "must"
         },
         {
@@ -4719,7 +4738,7 @@
     {
       "name": "llm.asm",
       "first_seen": "2026-11-28",
-      "last_seen": "2026-11-28",
+      "last_seen": "2026-12-05",
       "sources": [
         "GitHub",
         "Reddit"
@@ -4731,6 +4750,10 @@
         },
         {
           "date": "2026-11-28",
+          "grade": "watch"
+        },
+        {
+          "date": "2026-12-05",
           "grade": "watch"
         }
       ],
@@ -5077,7 +5100,10 @@
         "Tailscale",
         "Bloomberg",
         "CoinDesk",
-        "The New York Times"
+        "The New York Times",
+        "OpenAI",
+        "Anthropic",
+        "CNBC"
       ],
       "history": [
         {
@@ -5106,6 +5132,10 @@
         },
         {
           "date": "2026-12-04",
+          "grade": "must"
+        },
+        {
+          "date": "2026-12-05",
           "grade": "must"
         },
         {
@@ -5384,6 +5414,10 @@
         {
           "date": "2026-12-05",
           "grade": "watch"
+        },
+        {
+          "date": "2026-12-05",
+          "grade": "watch"
         }
       ],
       "review": {
@@ -5526,6 +5560,10 @@
         {
           "date": "2026-12-05",
           "grade": "must"
+        },
+        {
+          "date": "2026-12-05",
+          "grade": "must"
         }
       ],
       "review": {
@@ -5581,6 +5619,10 @@
         },
         {
           "date": "2026-12-04",
+          "grade": "watch"
+        },
+        {
+          "date": "2026-12-05",
           "grade": "watch"
         },
         {
@@ -5833,6 +5875,10 @@
         {
           "date": "2026-12-05",
           "grade": "must"
+        },
+        {
+          "date": "2026-12-05",
+          "grade": "must"
         }
       ],
       "review": {
@@ -5931,6 +5977,10 @@
         {
           "date": "2026-12-05",
           "grade": "watch"
+        },
+        {
+          "date": "2026-12-05",
+          "grade": "watch"
         }
       ],
       "review": {
@@ -5943,7 +5993,7 @@
     {
       "name": "MiniMax M4",
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "sources": [
         "Hacker News",
         "OpenRouter",
@@ -5958,6 +6008,10 @@
         },
         {
           "date": "2026-12-04",
+          "grade": "must"
+        },
+        {
+          "date": "2026-12-05",
           "grade": "must"
         }
       ],
@@ -6033,6 +6087,10 @@
         {
           "date": "2026-12-05",
           "grade": "must"
+        },
+        {
+          "date": "2026-12-05",
+          "grade": "must"
         }
       ],
       "review": {
@@ -6045,7 +6103,7 @@
     {
       "name": "Flux 3.1 Image",
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "sources": [
         "Hacker News",
         "Hugging Face",
@@ -6063,6 +6121,10 @@
         {
           "date": "2026-12-04",
           "grade": "watch"
+        },
+        {
+          "date": "2026-12-05",
+          "grade": "watch"
         }
       ],
       "review": {
@@ -6075,7 +6137,7 @@
     {
       "name": "Prelude 9B",
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "sources": [
         "Hacker News"
       ],
@@ -6086,6 +6148,10 @@
         },
         {
           "date": "2026-12-04",
+          "grade": "echo"
+        },
+        {
+          "date": "2026-12-05",
           "grade": "echo"
         }
       ],
@@ -6106,7 +6172,10 @@
         "Reddit",
         "X",
         "Ollama",
-        "LM Studio"
+        "LM Studio",
+        "OpenRouter",
+        "helix.ml",
+        "LocalMaxxing"
       ],
       "history": [
         {
@@ -6115,6 +6184,10 @@
         },
         {
           "date": "2026-12-04",
+          "grade": "must"
+        },
+        {
+          "date": "2026-12-05",
           "grade": "must"
         },
         {
@@ -6132,7 +6205,7 @@
     {
       "name": "Cognition 780亿美元估值 + Baseten 300亿美元",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "sources": [
         "TechCrunch",
         "Bloomberg",
@@ -6141,6 +6214,10 @@
       "history": [
         {
           "date": "2026-12-04",
+          "grade": "must"
+        },
+        {
+          "date": "2026-12-05",
           "grade": "must"
         }
       ],
@@ -6187,6 +6264,10 @@
         {
           "date": "2026-12-05",
           "grade": "echo"
+        },
+        {
+          "date": "2026-12-05",
+          "grade": "echo"
         }
       ],
       "review": {
@@ -6199,7 +6280,7 @@
     {
       "name": "美国银行被曝向 Reddit 与 X 分享客户社保号",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "sources": [
         "Hacker News",
         "TechCrunch",
@@ -6208,6 +6289,10 @@
       "history": [
         {
           "date": "2026-12-04",
+          "grade": "watch"
+        },
+        {
+          "date": "2026-12-05",
           "grade": "watch"
         }
       ],
@@ -6236,6 +6321,10 @@
         {
           "date": "2026-12-05",
           "grade": "watch"
+        },
+        {
+          "date": "2026-12-05",
+          "grade": "watch"
         }
       ],
       "review": {
@@ -6254,6 +6343,10 @@
         "OpenAI"
       ],
       "history": [
+        {
+          "date": "2026-12-05",
+          "grade": "watch"
+        },
         {
           "date": "2026-12-05",
           "grade": "watch"
@@ -6279,6 +6372,10 @@
         {
           "date": "2026-12-05",
           "grade": "watch"
+        },
+        {
+          "date": "2026-12-05",
+          "grade": "watch"
         }
       ],
       "review": {
@@ -6299,6 +6396,10 @@
         "South China Morning Post"
       ],
       "history": [
+        {
+          "date": "2026-12-05",
+          "grade": "watch"
+        },
         {
           "date": "2026-12-05",
           "grade": "watch"
@@ -6343,6 +6444,10 @@
         {
           "date": "2026-12-05",
           "grade": "echo"
+        },
+        {
+          "date": "2026-12-05",
+          "grade": "echo"
         }
       ],
       "review": {
@@ -6359,6 +6464,120 @@
       "sources": [
         "Hugging Face",
         "Product Hunt"
+      ],
+      "history": [
+        {
+          "date": "2026-12-05",
+          "grade": "echo"
+        },
+        {
+          "date": "2026-12-05",
+          "grade": "echo"
+        }
+      ],
+      "review": {
+        "due": null,
+        "result": null,
+        "checked_on": null,
+        "_first_seen": "2026-12-05"
+      }
+    },
+    {
+      "name": "微软 FreeHand 极简 agent 框架",
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-05",
+      "sources": [
+        "Hacker News",
+        "arXiv",
+        "Hugging Face",
+        "The Decoder",
+        "Microsoft Research"
+      ],
+      "history": [
+        {
+          "date": "2026-12-05",
+          "grade": "must"
+        }
+      ],
+      "review": {
+        "due": null,
+        "result": null,
+        "checked_on": null,
+        "_first_seen": "2026-12-05"
+      }
+    },
+    {
+      "name": "OpenAI mcpfs",
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-05",
+      "sources": [
+        "GitHub",
+        "Hacker News",
+        "DEV",
+        "emergent.sh"
+      ],
+      "history": [
+        {
+          "date": "2026-12-05",
+          "grade": "watch"
+        }
+      ],
+      "review": {
+        "due": null,
+        "result": null,
+        "checked_on": null,
+        "_first_seen": "2026-12-05"
+      }
+    },
+    {
+      "name": "加州 AB 1609 真人客服法案",
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-05",
+      "sources": [
+        "Hacker News",
+        "Ars Technica",
+        "Hunton"
+      ],
+      "history": [
+        {
+          "date": "2026-12-05",
+          "grade": "watch"
+        }
+      ],
+      "review": {
+        "due": null,
+        "result": null,
+        "checked_on": null,
+        "_first_seen": "2026-12-05"
+      }
+    },
+    {
+      "name": "Mistral Vibe 2.0",
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-05",
+      "sources": [
+        "Hacker News",
+        "Mistral"
+      ],
+      "history": [
+        {
+          "date": "2026-12-05",
+          "grade": "echo"
+        }
+      ],
+      "review": {
+        "due": null,
+        "result": null,
+        "checked_on": null,
+        "_first_seen": "2026-12-05"
+      }
+    },
+    {
+      "name": "Pebble Index 01 戒指",
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-05",
+      "sources": [
+        "TechCrunch"
       ],
       "history": [
         {
