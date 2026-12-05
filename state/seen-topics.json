@@ -1569,9 +1569,10 @@
     {
       "name": "Qwen3.8 模型家族",
       "first_seen": "2026-11-17",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-05",
       "sources": [
-        "Hugging Face"
+        "Hugging Face",
+        "The Decoder"
       ],
       "history": [
         {
@@ -1604,6 +1605,10 @@
         },
         {
           "date": "2026-12-02",
+          "grade": "watch"
+        },
+        {
+          "date": "2026-12-05",
           "grade": "watch"
         }
       ],
@@ -3218,7 +3223,7 @@
     {
       "name": "黄仁勋复职",
       "first_seen": "2026-11-24",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "sources": [
         "Hacker News",
         "CNBC",
@@ -3310,6 +3315,10 @@
         {
           "date": "2026-12-04",
           "grade": "must"
+        },
+        {
+          "date": "2026-12-05",
+          "grade": "must"
         }
       ],
       "review": {
@@ -3322,7 +3331,7 @@
     {
       "name": "GLM-5.4",
       "first_seen": "2026-11-24",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "sources": [
         "Hacker News",
         "The Decoder",
@@ -3353,6 +3362,10 @@
         },
         {
           "date": "2026-12-04",
+          "grade": "must"
+        },
+        {
+          "date": "2026-12-05",
           "grade": "must"
         }
       ],
@@ -5042,7 +5055,7 @@
     {
       "name": "Anthropic 暂停前沿模型发布 + 后量子加密公告将至",
       "first_seen": "2026-11-30",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "sources": [
         "Reuters",
         "Anthropic 官方博客",
@@ -5061,7 +5074,10 @@
         "Google News",
         "The Block",
         "Lobsters",
-        "Tailscale"
+        "Tailscale",
+        "Bloomberg",
+        "CoinDesk",
+        "The New York Times"
       ],
       "history": [
         {
@@ -5090,6 +5106,10 @@
         },
         {
           "date": "2026-12-04",
+          "grade": "must"
+        },
+        {
+          "date": "2026-12-05",
           "grade": "must"
         }
       ],
@@ -5324,7 +5344,7 @@
     {
       "name": "Amazon Ergo",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "sources": [
         "Hacker News",
         "Hugging Face",
@@ -5359,6 +5379,10 @@
         },
         {
           "date": "2026-12-04",
+          "grade": "watch"
+        },
+        {
+          "date": "2026-12-05",
           "grade": "watch"
         }
       ],
@@ -5478,7 +5502,7 @@
     {
       "name": "OpenAI 融资遇阻",
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "sources": [
         "Financial Times",
         "CoinDesk",
@@ -5487,7 +5511,8 @@
         "The Wall Street Journal",
         "CNBC",
         "BBC",
-        "Yahoo Finance"
+        "Yahoo Finance",
+        "TechCrunch"
       ],
       "history": [
         {
@@ -5496,6 +5521,10 @@
         },
         {
           "date": "2026-12-04",
+          "grade": "must"
+        },
+        {
+          "date": "2026-12-05",
           "grade": "must"
         }
       ],
@@ -5531,7 +5560,7 @@
     {
       "name": "百度 Unlimited-SVG",
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "sources": [
         "GitHub",
         "Hugging Face",
@@ -5552,6 +5581,10 @@
         },
         {
           "date": "2026-12-04",
+          "grade": "watch"
+        },
+        {
+          "date": "2026-12-05",
           "grade": "watch"
         }
       ],
@@ -5782,7 +5815,7 @@
     {
       "name": "nvdriver 开源 Rust NVIDIA 驱动",
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "sources": [
         "GitHub",
         "Hacker News",
@@ -5795,6 +5828,10 @@
         },
         {
           "date": "2026-12-04",
+          "grade": "must"
+        },
+        {
+          "date": "2026-12-05",
           "grade": "must"
         }
       ],
@@ -5872,7 +5909,7 @@
     {
       "name": "forma 纯 Rust 无头 Blender",
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "sources": [
         "GitHub",
         "Draftship",
@@ -5889,6 +5926,10 @@
         },
         {
           "date": "2026-12-04",
+          "grade": "watch"
+        },
+        {
+          "date": "2026-12-05",
           "grade": "watch"
         }
       ],
@@ -5974,7 +6015,7 @@
     {
       "name": "Rex 终端全面开放",
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "sources": [
         "Superlogical",
         "Hacker News",
@@ -5987,6 +6028,10 @@
         },
         {
           "date": "2026-12-04",
+          "grade": "must"
+        },
+        {
+          "date": "2026-12-05",
           "grade": "must"
         }
       ],
@@ -6054,12 +6099,14 @@
     {
       "name": "Qwen4-35B-A3B",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "sources": [
         "Hugging Face",
         "Hacker News",
         "Reddit",
-        "X"
+        "X",
+        "Ollama",
+        "LM Studio"
       ],
       "history": [
         {
@@ -6068,6 +6115,10 @@
         },
         {
           "date": "2026-12-04",
+          "grade": "must"
+        },
+        {
+          "date": "2026-12-05",
           "grade": "must"
         }
       ],
@@ -6124,13 +6175,17 @@
     {
       "name": "WSM",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "sources": [
         "GitHub"
       ],
       "history": [
         {
           "date": "2026-12-04",
+          "grade": "echo"
+        },
+        {
+          "date": "2026-12-05",
           "grade": "echo"
         }
       ],
@@ -6166,7 +6221,7 @@
     {
       "name": "比尔·盖茨致国会公开信",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "sources": [
         "Gates Notes",
         "X",
@@ -6177,6 +6232,10 @@
         {
           "date": "2026-12-04",
           "grade": "watch"
+        },
+        {
+          "date": "2026-12-05",
+          "grade": "watch"
         }
       ],
       "review": {
@@ -6184,6 +6243,134 @@
         "result": null,
         "checked_on": null,
         "_first_seen": "2026-12-04"
+      }
+    },
+    {
+      "name": "OpenAI Dot 自主发现：633 词二元等重码，超此前最佳下限",
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-05",
+      "sources": [
+        "Hacker News",
+        "OpenAI"
+      ],
+      "history": [
+        {
+          "date": "2026-12-05",
+          "grade": "watch"
+        }
+      ],
+      "review": {
+        "due": null,
+        "result": null,
+        "checked_on": null,
+        "_first_seen": "2026-12-05"
+      }
+    },
+    {
+      "name": "OpenAI 数学：声称证否光滑四维庞加莱猜想，Lean 证明合并前未运行",
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-05",
+      "sources": [
+        "Hacker News",
+        "New Scientist",
+        "GitHub"
+      ],
+      "history": [
+        {
+          "date": "2026-12-05",
+          "grade": "watch"
+        }
+      ],
+      "review": {
+        "due": null,
+        "result": null,
+        "checked_on": null,
+        "_first_seen": "2026-12-05"
+      }
+    },
+    {
+      "name": "台积电再投 1,000 亿美元：亚利桑那第五厂动工，在美总额 3,650 亿",
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-05",
+      "sources": [
+        "TechCrunch",
+        "Al Jazeera",
+        "Reuters",
+        "South China Morning Post"
+      ],
+      "history": [
+        {
+          "date": "2026-12-05",
+          "grade": "watch"
+        }
+      ],
+      "review": {
+        "due": null,
+        "result": null,
+        "checked_on": null,
+        "_first_seen": "2026-12-05"
+      }
+    },
+    {
+      "name": "llm.asm：裸机 UEFI「自进化 AI OS」，单张 RTX 3090 跑 Qwen4",
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-05",
+      "sources": [
+        "GitHub"
+      ],
+      "history": [
+        {
+          "date": "2026-12-05",
+          "grade": "watch"
+        }
+      ],
+      "review": {
+        "due": null,
+        "result": null,
+        "checked_on": null,
+        "_first_seen": "2026-12-05"
+      }
+    },
+    {
+      "name": "Tinsel Alpha：OpenRouter 上架免费 stealth 编码模型，首日 60.3 亿 tokens",
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-05",
+      "sources": [
+        "OpenRouter",
+        "Vercel"
+      ],
+      "history": [
+        {
+          "date": "2026-12-05",
+          "grade": "echo"
+        }
+      ],
+      "review": {
+        "due": null,
+        "result": null,
+        "checked_on": null,
+        "_first_seen": "2026-12-05"
+      }
+    },
+    {
+      "name": "Molmo 3：AllenAI 开源 3D 理解视觉语言模型",
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-05",
+      "sources": [
+        "Hugging Face",
+        "Product Hunt"
+      ],
+      "history": [
+        {
+          "date": "2026-12-05",
+          "grade": "echo"
+        }
+      ],
+      "review": {
+        "due": null,
+        "result": null,
+        "checked_on": null,
+        "_first_seen": "2026-12-05"
       }
     }
   ]

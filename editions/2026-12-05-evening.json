@@ -1,0 +1,299 @@
+{
+  "date": "2026-12-05",
+  "items": [
+    {
+      "action": "写 tweet / 深入研究：这是本周最大的一条「AI 冲击现实世界」线索——谣言、否认与真实跌幅并存，值得一篇区分「已证实 / 未证实」的观察 tweet；提醒读者目前并无公开证据显示比特币加密已被攻破。",
+      "body": "12 月 4 日周五，比特币盘中最低跌至 41,985 美元，日内一度跌 22%，为近三年（2024 年 1 月以来）最低，市值跌破 1 万亿美元；截至发稿回升至约 44,600–45,282 美元。导火索有两层：12 月 2 日 NSA 敦促国家安全系统立即转向后量子加密；12 月 4 日 X 上投资者 Martin Shkreli 发帖称 OpenAI 已向美国情报部门通报「P = BQP」突破，OpenAI 科学家 Dan Roberts 随即在 X 否认（“can confirm we do not have this result”），前 OpenAI 研究员 Will Depue 也转述内部消息称不实。MIT Technology Review 发文降温，称 Anthropic 的密码学突破「其实还好」；比特币开发者称暂无已知具体攻击，但已把后量子签名列为最优先事项，提案 2027 年 1 月底前出。恐惧与贪婪指数跌至 8（极度恐惧），48 小时内逾 64 亿美元期货仓位被强制平仓；渣打把比特币年底预测从 10 万美元下调至 6 万美元。《纽约时报》另报中国关联黑客疑用 AI 入侵 CIA、FBI 与农业部系统。",
+      "i18n": {
+        "en": {
+          "action": "Write a tweet / dig deeper: this is the week's biggest 'AI hits the real world' thread — rumor, denial and a real crash all at once. Worth an observation tweet that separates 'confirmed' from 'unconfirmed', and a reminder that no public evidence shows Bitcoin's cryptography has been broken.",
+          "body": "On Friday, December 4, Bitcoin fell intraday to $41,985 — down as much as 22% on the day, its lowest in almost three years (since January 2024) — with its market value dropping below $1 trillion; by publication it had recovered to about $44,600–$45,282. Two triggers stacked up: on December 2 the NSA urged national-security systems to move to post-quantum cryptography immediately; on December 4, investor Martin Shkreli posted on X that OpenAI had briefed US intelligence on a 'P = BQP' breakthrough. OpenAI scientist Dan Roberts denied it on X ('can confirm we do not have this result'), and former OpenAI researcher Will Depue relayed internal word that it was untrue. MIT Technology Review published a cooler, calling Anthropic's cryptography breakthrough 'kind of fine, actually'; Bitcoin developers said they know of no concrete attack, but made post-quantum signatures their top priority, with proposals due by the end of January 2027. The Fear & Greed Index fell to 8 (extreme fear), more than $6.4 billion in futures positions were liquidated in 48 hours, and Standard Chartered cut its year-end Bitcoin forecast from $100,000 to $60,000. The New York Times separately reported that China-affiliated hackers likely used AI to breach systems at the CIA, the FBI and the Agriculture Department.",
+          "title": "Post-quantum scare: Bitcoin crashes below $42,000; OpenAI denies P = BQP rumor"
+        },
+        "ja": {
+          "action": "ツイートを書く / 深掘りする。今週最大の「AIが現実世界に波及した」話題で、噂・否定・実際の暴落が重なっている。「確認済み」と「未確認」を分けた観察ツイートに値する。ビットコインの暗号が破られたという公開証拠は今のところないことも添える。",
+          "body": "12月4日金曜日、ビットコインは一時41,985ドルまで下落し、日中最大22%安と、約3年ぶり（2024年1月以来）の安値をつけ、時価総額は1兆ドルを割り込んだ。執筆時点では約44,600〜45,282ドルまで戻している。引き金は二つ重なった。12月2日にNSAが国家安全保障システムにポスト量子暗号への即時移行を促し、12月4日には投資家マーティン・シュクレリがXで、OpenAIが米情報機関に「P = BQP」のブレークスルーを報告したと投稿した。OpenAIの科学者ダン・ロバーツはXで否定し（「そのような結果は得ていないと確認できる」）、元OpenAI研究者のウィル・デピューも内部情報として事実でないと伝えた。MIT Technology Reviewは冷静な記事を出し、Anthropicの暗号ブレークスルーは「実は大丈夫」とした。ビットコイン開発者は具体的な攻撃は知らないとしつつ、ポスト量子署名を最優先課題とし、提案は2027年1月末までに出すとした。恐怖・強欲指数は8（極度の恐怖）まで下がり、48時間で64億ドル超の先物ポジションが強制決済され、スタンダード・チャータードはビットコインの年末予想を10万ドルから6万ドルに引き下げた。ニューヨーク・タイムズは別途、中国系ハッカーがAIを使ってCIA、FBI、農務省のシステムに侵入した疑いがあると報じた。",
+          "title": "ポスト量子騒動：ビットコインが4万2,000ドル割れ、OpenAIは「P = BQP」の噂を否定"
+        }
+      },
+      "is_new": false,
+      "level": "must",
+      "links": [
+        "https://news.bloomberglaw.com/construction-labor/bitcoin-tumbles-below-42-000-on-ai-driven-encryption-fears",
+        "https://www.coindesk.com/business/2026/12/04/bitcoin-falls-below-usd42-000-leaving-leveraged-traders-and-bitcoin-backed-borrowers-exposed",
+        "https://an.dywa.ng/ecc.html",
+        "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html"
+      ],
+      "sources": [
+        "Bloomberg",
+        "CoinDesk",
+        "MIT Technology Review",
+        "The New York Times",
+        "X",
+        "Hacker News"
+      ],
+      "title": "后量子加密：比特币跌破 42,000 美元，OpenAI 否认 P = BQP 传闻",
+      "plugins": {
+        "momentum": {
+          "score": 56
+        }
+      }
+    },
+    {
+      "action": "仅记录：等 12 月 9 日补交的 10-Q 与 12 月 17 日 Lutnick 节点再跟进。",
+      "body": "英伟达 12 月 4 日周五向 SEC 提交延迟申报通知，错过季度报告（10-Q）截止日，称 CEO 黄仁勋及另一名高管的行为导致内部控制存在「重大缺陷」；董事会 11 月 8 日启动的独立调查仍在进行，调查黄仁勋与 Megaspeed 前高管 Alice Huang 的关系是否违反美国法律或公司政策，以及前销售主管 Jay Puri 与超微（Super Micro）高管的关系；公司还重估部分输往台湾的受控产品是否合规。管理层与审计机构普华永道此前关于内控有效的结论「不再可信」，但公司称未发现已公布财报存在错误。英伟达称计划在 5 天宽限期内、即 12 月 9 日前补交。股价周五跌 8% 后盘后再跌约 4%。",
+      "i18n": {
+        "en": {
+          "action": "Just record: wait for the 10-Q due by December 9 and the December 17 Lutnick node before following up.",
+          "body": "On Friday, December 4, Nvidia filed a late-filing notice with the SEC, missing the deadline for its quarterly report (10-Q), saying conduct by CEO Jensen Huang and another senior executive had exposed 'material weaknesses' in its internal controls. The board's independent investigation, begun November 8, is still under way, examining whether Huang's relationship with Alice Huang, a former executive at Megaspeed, violated US law or company policy, and the relationship between former sales chief Jay Puri and a Super Micro executive; the company is also re-evaluating whether some shipments of controlled products bound for Taiwan complied with the rules. Earlier conclusions by management and auditor PwC that internal controls were effective 'should no longer be relied upon,' though the company said it has found no errors in published financial statements. Nvidia says it plans to file within the five-day extension, by December 9. Shares fell 8% on Friday and about 4% more after hours.",
+          "title": "Nvidia misses 10-Q deadline, citing 'material weaknesses' in internal controls"
+        },
+        "ja": {
+          "action": "記録のみ。12月9日までに提出される10-Qと、12月17日のラトニック氏の節目を待ってから追う。",
+          "body": "エヌビディアは12月4日金曜日、SECに遅延提出の通知を出し、四半期報告書（10-Q）の提出期限に間に合わなかった。CEOジェンスン・フアンともう一人の上級幹部の行為により内部統制に「重大な弱点」が生じたとした。11月8日に始まった取締役会の独立調査は継続中で、フアン氏とMegaspeedの元幹部アリス・フアン氏との関係が米国の法律や社内方針に違反したかどうか、また元営業責任者ジェイ・プリ氏とSuper Micro幹部の関係を調べている。台湾向けの管理対象製品の一部出荷が規制に適合していたかも再評価している。経営陣と監査法人PwCによる内部統制が有効だとするこれまでの結論は「もはや依拠できない」としたが、公表済みの財務諸表に誤りは見つかっていないという。エヌビディアは5日間の猶予期間内、12月9日までに提出する予定。株価は金曜日に8%下落し、時間外取引でさらに約4%下げた。",
+          "title": "エヌビディア、内部統制の「重大な弱点」を理由に10-Q提出期限を逃す"
+        }
+      },
+      "is_new": false,
+      "level": "must",
+      "links": [
+        "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+        "https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645",
+        "https://www.reuters.com/world/china/nvidia-likely-delay-its-quarterly-financial-report-semafor-reports-2026-12-04/"
+      ],
+      "sources": [
+        "The Wall Street Journal",
+        "TechCrunch",
+        "CNN",
+        "Reuters"
+      ],
+      "title": "英伟达错过 10-Q 截止日：内控存在「重大缺陷」，董事会调查继续",
+      "plugins": {
+        "momentum": {
+          "score": 68
+        },
+        "tickers": {
+          "entities": [
+            {
+              "type": "ticker",
+              "name": "NVDA"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "action": "写 tweet / 深入研究：常驻 agent 自主发现的第一个可验证案例，与 AI Agents 主线直接相关，值得一篇 tweet；注意核实口径——发现可独立复核，但尚无外部专家复核。",
+      "body": "Hacker News 热帖（537 分/228 评）：一名用户让自己的 OpenAI Dot——9 月 29 日发布的 ChatGPT 内常驻 agent，有自己的云端电脑——在后台留意几个数学问题的进展，Dot 在无人要求的情况下找到并验证了一个含 633 个词的二元等重码，超过此前已知的 630 词下限；每个词 32 位、15 个 1、两两最小距离 12，验证在 OpenAI 的托管 JS 环境中约 12–17 秒完成，任何人可按同样参数独立复核。这是常驻 agent 自主做出可验证数学改进的早期公开案例。另：OpenAI 12 月 2 日更新称 Dots 已向全球 Plus、Pro 与 Business 套餐开放，Enterprise 默认开启。注意：Dot 是 ChatGPT 内的软件 agent，不是硬件设备。",
+      "i18n": {
+        "en": {
+          "action": "Write a tweet / dig deeper: the first verifiable case of a persistent agent making a discovery on its own — directly on the AI-agents thread, worth a tweet. Mind the wording: the finding can be independently re-checked, but no outside expert has reviewed it yet.",
+          "body": "A Hacker News hit (537 points / 228 comments): a user asked their OpenAI Dot — the persistent agent inside ChatGPT, announced September 29 with its own cloud computer — to watch for progress on a few math problems in the background. Unprompted, the Dot found and verified a binary constant-weight code with 633 words, beating the previous best-known lower bound of 630: each word is 32 bits long, has 15 ones, and the minimum distance between any two words is 12. Verification ran in OpenAI's hosted JavaScript environment in about 12–17 seconds, and anyone can re-check it with the same parameters. It is an early public case of a persistent agent producing a verifiable mathematical improvement on its own. Separately, OpenAI's December 2 update says Dots are now available worldwide on Plus, Pro and Business plans, and enabled by default in Enterprise. Note: a Dot is a software agent inside ChatGPT, not a hardware device.",
+          "title": "OpenAI Dot makes an unprompted discovery: a 633-word code beating the old bound of 630"
+        },
+        "ja": {
+          "action": "ツイートを書く / 深掘りする。常駐エージェントが自発的に発見をした初の検証可能な事例で、AIエージェントの本筋に直結する。ツイートに値する。ただし表現に注意——発見は誰でも再検証できるが、外部の専門家による確認はまだない。",
+          "body": "Hacker Newsの注目投稿（537ポイント／228コメント）。あるユーザーが、自分のOpenAI Dot——9月29日に発表されたChatGPT内の常駐エージェントで、専用のクラウドコンピュータを持つ——に、いくつかの数学の問題の進展を裏で見張らせていたところ、Dotは誰にも頼まれないまま、633語からなる二進等重み符号を見つけて検証した。これまでの最良の下限630語を上回る。各語は32ビットで1が15個、任意の2語間の最小距離は12。検証はOpenAIのホストされたJavaScript環境で約12〜17秒で完了し、同じパラメータで誰でも独立に再確認できる。常駐エージェントが自発的に検証可能な数学的改善を出した早期の公開事例である。別途、OpenAIの12月2日の更新によると、DotsはPlus、Pro、Businessプランで世界中に提供され、Enterpriseでは既定で有効になった。注意：DotはChatGPT内のソフトウェアエージェントであり、ハードウェアではない。",
+          "title": "OpenAI Dotが頼まれもしない発見：633語の符号で従来の下限630語を上回る"
+        }
+      },
+      "is_new": true,
+      "level": "watch",
+      "links": [
+        "https://news.ycombinator.com/item?id=50768834",
+        "https://echo.ls/dots-cwc/"
+      ],
+      "sources": [
+        "Hacker News",
+        "OpenAI"
+      ],
+      "title": "OpenAI Dot 自主发现：633 词二元等重码，超此前最佳下限",
+      "plugins": {
+        "momentum": {
+          "score": 36
+        }
+      }
+    },
+    {
+      "action": "仅记录：等拓扑学界的公开评估再判断；不要把「声称」写成「已证明」。",
+      "body": "OpenAI 12 月 4–5 日向其公开数学仓库 openai/math 新增 6 篇手稿，声称证否「光滑四维庞加莱猜想」——拓扑学中悬置数十年的最后一种情形；主论文 177 页，署名仅「OpenAI」。但需谨慎：Lean 形式化证明走的是另一条论证路线，且合并前并未运行；截至 12 月 5 日尚无具名拓扑学家公开评估；仓库自称是「原始研究数据」，未经同行评审。New Scientist 另报 OpenAI 的矩阵乘法论文「解了一个更难的计算机科学问题」。注意：光滑四维庞加莱猜想不是克雷数学研究所百万美元千禧年难题之一（已解决的三维版本才是）。",
+      "i18n": {
+        "en": {
+          "action": "Just record: wait for public assessment from topologists before judging — and never write 'claimed' as 'proven'.",
+          "body": "On December 4–5, OpenAI added six manuscripts to its public math repository, openai/math, claiming to disprove the smooth four-dimensional Poincaré conjecture — the last open case of topology's most famous shape problem, unsettled for decades; the lead paper runs 177 pages and is credited only to 'OpenAI'. Caution is warranted: the Lean formal proof follows a different argument from the papers and was not run before the merge; as of December 5 no named topologist had publicly assessed the claim; and the repository describes itself as 'raw research data,' not peer-reviewed work. New Scientist separately reported that OpenAI's matrix-multiplication paper 'solved a harder problem in computer science.' Note: the smooth 4D Poincaré conjecture is not one of the Clay Mathematics Institute's million-dollar Millennium Prize Problems (the solved three-dimensional version is).",
+          "title": "OpenAI claims to disprove the smooth 4D Poincaré conjecture — unverified, Lean proof not run"
+        },
+        "ja": {
+          "action": "記録のみ。トポロジー学界の公開評価を待ってから判断する。「主張」を「証明済み」と書かないこと。",
+          "body": "OpenAIは12月4〜5日、公開数学リポジトリopenai/mathに6編の原稿を追加し、「滑らかな4次元ポアンカレ予想」を反証したと主張した。トポロジーで最も有名な形状問題のうち数十年にわたり未解決だった最後のケースで、主論文は177ページ、著者は「OpenAI」のみ。ただし注意が必要だ。Leanによる形式証明は論文とは別の論証で進められ、統合前に実行されていない。12月5日時点で、名の知れたトポロジー学者が公開で評価した例はない。リポジトリ自体も「生の研究データ」であり、査読済みの論文ではないとしている。New Scientistは別途、OpenAIの行列乗算の論文が「さらに難しい計算機科学の問題を解いた」と報じた。なお、滑らかな4次元ポアンカレ予想は、クレイ数学研究所の100万ドルのミレニアム懸賞問題ではない（解決済みの3次元版がそれに当たる）。",
+          "title": "OpenAI、滑らかな4次元ポアンカレ予想の反証を主張——未検証、Lean証明は未実行"
+        }
+      },
+      "is_new": true,
+      "level": "watch",
+      "links": [
+        "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+        "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/"
+      ],
+      "sources": [
+        "Hacker News",
+        "New Scientist",
+        "GitHub"
+      ],
+      "title": "OpenAI 数学：声称证否光滑四维庞加莱猜想，Lean 证明合并前未运行",
+      "plugins": {
+        "momentum": {
+          "score": 51
+        }
+      }
+    },
+    {
+      "action": "仅记录：AI 算力基建的钱信号，留意 A14 量产时间表。",
+      "body": "台积电 12 月 4 日宣布再向美国追加投资 1,000 亿美元，在凤凰城为第五座晶圆厂动工，在美投资总额升至 3,650 亿美元；亚利桑那园区规划共 12 座晶圆与先进封装厂加一座研发中心，并将支持下一代 A14 制程。特朗普出席动工仪式，苹果 Tim Cook、AMD Lisa Su、博通 Hock Tan、高通 Cristiano Amon 同台；英伟达 CEO 黄仁勋缺席。苹果称今年亚利桑那产芯片将超 1 亿片。这是 7 月追加 1,000 亿美元之后的又一笔。",
+      "i18n": {
+        "en": {
+          "action": "Just record: a money signal for AI compute infrastructure — watch for the A14 production timeline.",
+          "body": "On December 4, TSMC announced another $100 billion of investment in the US, breaking ground on a fifth fab in Phoenix and lifting its total planned US investment to $365 billion; the Arizona campus is planned to hold 12 fabs and advanced-packaging plants plus an R&D center, and will support the next-generation A14 process. President Trump attended the ceremony, alongside Apple's Tim Cook, AMD's Lisa Su, Broadcom's Hock Tan and Qualcomm's Cristiano Amon; Nvidia CEO Jensen Huang was absent. Apple said Arizona-made chips will top 100 million this year. This follows a further $100 billion TSMC pledged in July.",
+          "title": "TSMC pledges another $100B in the US; Arizona total reaches $365B"
+        },
+        "ja": {
+          "action": "記録のみ。AIコンピューティング基盤への資金シグナルとして、A14の量産スケジュールを見る。",
+          "body": "TSMCは12月4日、米国への1,000億ドルの追加投資を発表し、フェニックスで第5工場の起工式を行った。米国への投資総額は3,650億ドルになる。アリゾナのキャンパスは12のファブと先端パッケージング工場、研究開発センターを備える計画で、次世代のA14プロセスにも対応する。起工式にはトランプ大統領が出席し、アップルのティム・クック、AMDのリサ・スー、ブロードコムのホック・タン、クアルコムのクリスティアーノ・アモンが同席した。エヌビディアのジェンスン・フアンCEOは欠席した。アップルによると、今年のアリゾナ産チップは1億個を超える見込み。7月の1,000億ドル追加に続くものだ。",
+          "title": "TSMC、米国にさらに1,000億ドル投資　アリゾナ総額は3,650億ドルに"
+        }
+      },
+      "is_new": true,
+      "level": "watch",
+      "links": [
+        "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+        "https://www.aljazeera.com/economy/2026/12/4/trump-joins-tsmc-groundbreaking-for-arizona-chip-campus"
+      ],
+      "sources": [
+        "TechCrunch",
+        "Al Jazeera",
+        "Reuters",
+        "South China Morning Post"
+      ],
+      "title": "台积电再投 1,000 亿美元：亚利桑那第五厂动工，在美总额 3,650 亿",
+      "plugins": {
+        "momentum": {
+          "score": 46
+        },
+        "tickers": {
+          "entities": [
+            {
+              "type": "ticker",
+              "name": "NVDA"
+            },
+            {
+              "type": "ticker",
+              "name": "AVGO"
+            },
+            {
+              "type": "ticker",
+              "name": "AMD"
+            },
+            {
+              "type": "ticker",
+              "name": "TSM"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "action": "仅记录：等独立复现或实测再判断；概念上与本地跑 Qwen4 的热潮同频。",
+      "body": "GitHub 新仓库 alesha-pro/llm.asm：号称「裸机 UEFI Ring-0 自进化 AI OS」，不用 Linux、CUDA 或操作系统，在纯 x86-64 NASM 汇编与 SM86 SASS 中跑 Qwen4-35B-A3B，单张 RTX 3090 上 150 tokens/秒、64K 上下文、22GB 显存。仓库创建 11 月 25 日，10 天 5,914 stars（日均约 591），877 forks。注意：GitHub 单源，「自进化」等说法未经独立验证。",
+      "i18n": {
+        "en": {
+          "action": "Just record: wait for an independent reproduction or hands-on test before judging — the concept rides the same wave as running Qwen4 locally.",
+          "body": "A new GitHub repo, alesha-pro/llm.asm, bills itself as a 'bare-metal UEFI Ring-0 self-evolving AI OS': no Linux, no CUDA, no operating system, running Qwen4-35B-A3B in pure x86-64 NASM assembly and SM86 SASS at 150 tokens/sec with a 64K context in 22GB of VRAM on a single RTX 3090. Created November 25, it has 5,914 stars in 10 days (about 591 a day) and 877 forks. Note: GitHub is the only source, and claims like 'self-evolving' are unverified by independent testing.",
+          "title": "llm.asm: a bare-metal 'AI OS' running Qwen4 on a single RTX 3090"
+        },
+        "ja": {
+          "action": "記録のみ。独立した再現や実測が出てから判断する。発想としてはQwen4をローカルで動かす熱気と同じ流れにある。",
+          "body": "GitHubの新リポジトリalesha-pro/llm.asmは「ベアメタルUEFI Ring-0の自己進化AI OS」をうたう。LinuxもCUDAもOSも使わず、純粋なx86-64 NASMアセンブリとSM86 SASSでQwen4-35B-A3Bを動かし、RTX 3090一枚で毎秒150トークン、64Kコンテキスト、22GB VRAMという。11月25日に作成され、10日で5,914 stars（1日あたり約591）、877 forks。注意：情報源はGitHubのみで、「自己進化」などの主張は独立した検証を受けていない。",
+          "title": "llm.asm：RTX 3090一枚でQwen4を動かすベアメタル「AI OS」"
+        }
+      },
+      "is_new": true,
+      "level": "watch",
+      "links": [
+        "https://github.com/alesha-pro/llm.asm"
+      ],
+      "sources": [
+        "GitHub"
+      ],
+      "title": "llm.asm：裸机 UEFI「自进化 AI OS」，单张 RTX 3090 跑 Qwen4",
+      "plugins": {
+        "momentum": {
+          "score": 31
+        }
+      }
+    },
+    {
+      "action": "仅记录：留意它是不是某家大厂的新模型在匿名测试。",
+      "body": "OpenRouter 12 月 4 日上架匿名 stealth 模型 Tinsel Alpha（stealth/tinsel-alpha），免费，1,048,576 token 上下文，多模态输入，定位为高频编码与工具调用小模型；Vercel AI Gateway 同步上线。上线首日 OpenRouter 已处理 60.3 亿 tokens。开发方未公开。",
+      "i18n": {
+        "en": {
+          "action": "Just record: watch whether it turns out to be a big lab's new model testing anonymously.",
+          "body": "On December 4, OpenRouter listed an anonymous stealth model, Tinsel Alpha (stealth/tinsel-alpha): free, with a 1,048,576-token context and multimodal input, positioned as a small model for high-volume coding and tool-use tasks; Vercel AI Gateway listed it the same day. OpenRouter had already processed 6.03 billion tokens through it on day one. Its developer is undisclosed.",
+          "title": "Tinsel Alpha: a free stealth coding model on OpenRouter, 6B tokens on day one"
+        },
+        "ja": {
+          "action": "記録のみ。どこか大手の新モデルが匿名でテストされているのかどうかを見る。",
+          "body": "OpenRouterは12月4日、匿名のステルスモデルTinsel Alpha（stealth/tinsel-alpha）を掲載した。無料で、1,048,576トークンのコンテキストとマルチモーダル入力を備え、高頻度のコード生成やツール呼び出し向けの小型モデルと位置づけられる。Vercel AI Gatewayも同日に掲載した。初日だけでOpenRouter経由で60.3億トークンが処理された。開発元は非公開。",
+          "title": "Tinsel Alpha：OpenRouterの無料ステルス・コーディングモデル、初日60億トークン"
+        }
+      },
+      "is_new": true,
+      "level": "echo",
+      "links": [
+        "https://openrouter.ai/stealth/tinsel-alpha",
+        "https://vercel.com/changelog/tinsel-alpha-is-now-available-in-stealth-for-free-on-ai-gateway"
+      ],
+      "sources": [
+        "OpenRouter",
+        "Vercel"
+      ],
+      "title": "Tinsel Alpha：OpenRouter 上架免费 stealth 编码模型，首日 60.3 亿 tokens",
+      "plugins": {
+        "momentum": {
+          "score": 40
+        }
+      }
+    },
+    {
+      "action": "仅记录：3D 理解是 VLM 的新方向，留意后续评测。",
+      "body": "AllenAI 12 月 3 日在 Hugging Face 博客发布 Molmo 3，开源 3D 理解与定位视觉语言模型；同日登上 Product Hunt。暂无独立实测。",
+      "i18n": {
+        "en": {
+          "action": "Just record: 3D understanding is a new direction for VLMs — watch for follow-up evaluations.",
+          "body": "On December 3, the Allen Institute for AI published Molmo 3 on the Hugging Face blog, an open vision-language model for 3D understanding and grounding; it appeared on Product Hunt the same day. No independent hands-on evaluation yet.",
+          "title": "Molmo 3: AllenAI's open VLM for 3D understanding"
+        },
+        "ja": {
+          "action": "記録のみ。3D理解はVLMの新しい方向性として、続く評価を待つ。",
+          "body": "アレン人工知能研究所は12月3日、Hugging FaceのブログでMolmo 3を発表した。3D理解と位置特定のためのオープンな視覚言語モデルで、同日にProduct Huntにも掲載された。独立した実測はまだない。",
+          "title": "Molmo 3：アレン研究所の3D理解オープンVLM"
+        }
+      },
+      "is_new": true,
+      "level": "echo",
+      "links": [
+        "https://huggingface.co/blog/allenai/molmo3",
+        "https://www.producthunt.com/products/allen-institute-of-artificial-intelligence"
+      ],
+      "sources": [
+        "Hugging Face",
+        "Product Hunt"
+      ],
+      "title": "Molmo 3：AllenAI 开源 3D 理解视觉语言模型",
+      "plugins": {
+        "momentum": {
+          "score": 36
+        }
+      }
+    }
+  ]
+}
