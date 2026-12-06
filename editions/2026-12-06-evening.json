@@ -1,0 +1,297 @@
+{
+  "date": "2026-12-06",
+  "items": [
+    {
+      "action": "写 tweet / 深入研究：联合声明降温与迁移时间表并存，值得一篇区分「已证实 / 未证实」的观察 tweet；提醒读者目前并无公开证据显示比特币加密已被攻破。",
+      "body": "HN 主帖 554→1,085 分/454→730 评。12 月 5 日联合声明后继续发酵：Bloomberg 称 Anthropic 与 OpenAI 将在 2027 年 6 月前完成各自的后量子迁移；路透称两家正加速推进 AI 安全措施；Cloudflare 宣布 Project Quantum Leap，2027 年全面后量子化；Mozilla 也宣布加速后量子过渡。比特币约 $43,978（Finnhub，12 月 6 日 08:58 UTC），24 小时区间 $41,034–$45,275，周跌 26.6%（CoinGecko）；12 月 5 日盘中最低 $40,833，低于早报的 $41,000 关口后回升。",
+      "i18n": {
+        "en": {
+          "action": "Write a tweet / dig deeper: the joint statement cooling things down and the migration timetable side by side. Worth an observation tweet that separates \"confirmed\" from \"unconfirmed\", and a reminder that no public evidence shows Bitcoin's cryptography has been broken.",
+          "body": "The Hacker News thread rose from 554 to 1,085 points and from 454 to 730 comments. After the December 5 joint statement, the story kept spreading: Bloomberg reports Anthropic and OpenAI will finish their own post-quantum migrations by June 2027; Reuters says both are speeding up AI safeguards; Cloudflare announced Project Quantum Leap, going fully post-quantum in 2027; Mozilla also said it is accelerating its post-quantum transition. Bitcoin is around $43,978 (Finnhub, 08:58 UTC on December 6), with a 24-hour range of $41,034–$45,275 and a 26.6% drop over the week (CoinGecko); its December 5 intraday low was $40,833, dipping below the $41,000 level cited this morning before recovering.",
+          "title": "Post-quantum crypto: joint statement keeps spreading as Cloudflare promises to go fully post-quantum in 2027"
+        },
+        "ja": {
+          "action": "ツイートを書く / 深掘りする：共同声明による沈静化と移行スケジュールが並存する。「確認済み / 未確認」を分けた観察ツイートにする価値がある。ビットコインの暗号が破られたという公開の証拠は今のところない、と読者に注意すること。",
+          "body": "Hacker Newsの投稿は554から1,085ポイント、454から730コメントに伸びた。12月5日の共同声明の後も広がりは続く。ブルームバーグはAnthropicとOpenAIが2027年6月までに各自のポスト量子暗号への移行を終えると報じ、ロイターは両社がAIセーフガードの導入を加速していると伝えた。CloudflareはProject Quantum Leapを発表し、2027年に完全なポスト量子化を実現するとした。Mozillaもポスト量子への移行加速を表明した。ビットコインは約43,978ドル（Finnhub、12月6日08:58 UTC）、24時間のレンジは41,034～45,275ドル、週間で26.6%下落（CoinGecko）。12月5日の日中安値は40,833ドルで、今朝報じた41,000ドルの節目を割り込んだ後に戻した。",
+          "title": "量子暗号：共同声明が広がり続け、Cloudflareは2027年の完全ポスト量子化を表明"
+        }
+      },
+      "is_new": false,
+      "level": "must",
+      "links": [
+        "https://openai.com/index/joint-statement-recent-advances-cryptography",
+        "https://www.anthropic.com/news/joint-statement-cryptography",
+        "https://news.ycombinator.com/item?id=50775641",
+        "https://blog.cloudflare.com/project-quantum-leap/",
+        "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
+      ],
+      "sources": [
+        "OpenAI",
+        "Anthropic",
+        "Hacker News",
+        "Bloomberg",
+        "Reuters",
+        "Cloudflare",
+        "Mozilla",
+        "Finnhub",
+        "CoinGecko"
+      ],
+      "title": "后量子加密：联合声明继续发酵，Cloudflare 宣布 2027 年全面后量子化",
+      "plugins": {
+        "momentum": {
+          "score": 94
+        }
+      }
+    },
+    {
+      "action": "仅记录：等 12 月 9 日补交的 10-Q 与 12 月 17 日 Lutnick 节点再跟进。",
+      "body": "TechCrunch 12 月 4 日：英伟达向 SEC 提交的新文件称公司指责自家高管，董事会 11 月 8 日启动的独立调查继续；TechCrunch 12 月 5 日以「Jensen Huang does not recall」为题跟进，特朗普对黄仁勋的态度反复。众议院公布的闭门证词笔录显示黄仁勋作证时说了 138 次「不记得」（《卫报》12 月 4 日，见早报）。下一节点仍是 12 月 9 日补交 10-Q 与 12 月 17 日 Lutnick 出席与否。",
+      "i18n": {
+        "en": {
+          "action": "Just record: wait for the 10-Q due by December 9 and the December 17 Lutnick node before following up.",
+          "body": "TechCrunch reported on December 4 that a new SEC filing from Nvidia faults the company's own bosses, with the board's independent investigation, launched November 8, still running; on December 5 TechCrunch followed up under the headline \"Jensen Huang does not recall\", and noted Trump flip-flopping on Huang. The House-released transcript of closed-door testimony shows Huang said \"I don't recall\" 138 times (The Guardian, December 4; see this morning's edition). The next nodes remain the 10-Q filing due December 9 and whether Lutnick appears on December 17.",
+          "title": "Huang reinstated: new SEC filing says Nvidia faults its own bosses"
+        },
+        "ja": {
+          "action": "記録のみ：12月9日の10-Q提出と12月17日のルトニック長官の節目を待って追随する。",
+          "body": "TechCrunchは12月4日、エヌビディアがSECに提出した新文書で自社の幹部を非難していると報じた。11月8日に始まった取締役会の独立調査は継続中。12月5日には「Jensen Huang does not recall」と題して追随し、トランプ大統領のフアン氏への態度が揺れていることも伝えた。下院が公開した非公開証言の記録によると、フアンCEOは証言中に138回「覚えていない」と述べた（ガーディアン、12月4日、今朝報参照）。次の節目は12月9日の10-Q提出と12月17日のルトニック長官の出欠。",
+          "title": "フアン復職：SEC新文書でエヌビディアが自社幹部を非難"
+        }
+      },
+      "is_new": false,
+      "level": "must",
+      "links": [
+        "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+        "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+        "https://www.theguardian.com/technology/2026/dec/04/jensen-huang-transcript-congressional-testimony-released"
+      ],
+      "sources": [
+        "TechCrunch",
+        "The Guardian",
+        "SEC"
+      ],
+      "title": "黄仁勋复职：SEC 新文件称英伟达指责自家高管",
+      "plugins": {
+        "momentum": {
+          "score": 61
+        },
+        "tickers": {
+          "entities": [
+            {
+              "type": "ticker",
+              "name": "NVDA"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "action": "写 tweet / 深入研究：单卡可跑的开源旗舰，值得一篇「本地跑 Qwen4 实测汇总」tweet；提醒读者社区数字来自不同配置，不可直接横向比较。",
+      "body": "HF likes 5,097→5,410，仍居热榜第 1，下载 63,617；unsloth GGUF 下载 7,423,061。社区实测 wave 持续：helix.ml 在单张 96GB RTX PRO 6000 上用 SGLang NVFP4 + DFlash2 跑出 32 并发 2,878 tokens/秒（见早报）。Artificial Analysis 智力指数 25 分，为 150B 参数以下最高（见早报）。",
+      "i18n": {
+        "en": {
+          "action": "Write a tweet / dig deeper: an open flagship that runs on a single GPU — worth a \"local Qwen4 benchmarks roundup\" tweet. Remind readers that community numbers come from different setups and can't be compared head to head.",
+          "body": "Hugging Face likes rose from 5,097 to 5,410, still No. 1 on the trending list, with 63,617 downloads; the unsloth GGUF has 7,423,061 downloads. The wave of community benchmarks continues: helix.ml reached 2,878 tokens/sec at 32 concurrent requests on a single 96GB RTX PRO 6000 using SGLang NVFP4 + DFlash2 (see this morning's edition). Its Artificial Analysis intelligence index is 25, the highest below 150B parameters (see this morning's edition).",
+          "title": "Qwen4-35B-A3B: HF likes reach 5,410, still No. 1 on the trending list"
+        },
+        "ja": {
+          "action": "ツイートを書く / 深掘りする：単体GPUで動くオープンな旗艦モデル。「ローカルでQwen4を動かす実測まとめ」のツイートにする価値がある。コミュニティの数字は構成が異なるため、直接の横比較はできない点に注意。",
+          "body": "Hugging Faceのいいねは5,097から5,410に増え、依然トレンド1位、ダウンロードは63,617。unslothのGGUF版はダウンロード7,423,061。コミュニティ実測の波は続いている。helix.mlは96GB RTX PRO 6000 1枚でSGLang NVFP4 + DFlash2を使い、32並行で2,878トークン/秒を記録（今朝報参照）。Artificial Analysisの知能指数は25点で、150Bパラメータ以下では最高（今朝報参照）。",
+          "title": "Qwen4-35B-A3B：HFのいいねが5,410に、依然トレンド1位"
+        }
+      },
+      "is_new": false,
+      "level": "must",
+      "links": [
+        "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+        "https://openrouter.ai/qwen/qwen4-35b-a3b",
+        "https://helix.ml/blog/turbocharging-qwen4-on-rtx-pro-6000"
+      ],
+      "sources": [
+        "Hugging Face",
+        "OpenRouter",
+        "helix.ml"
+      ],
+      "title": "Qwen4-35B-A3B：HF likes 5,410，仍居热榜第 1",
+      "plugins": {
+        "momentum": {
+          "score": 41
+        }
+      }
+    },
+    {
+      "action": "深入研究：中国实验室新旗舰的性价比信号值得跟进；注意权重仍未放出，先看 API 实测。",
+      "body": "Artificial Analysis 12 月 5 日在 X 发帖：MiniMax M4 智力指数 47 分，追平 Kimi K3.1 Pro（中国实验室最高分），单任务成本 $1.74 对 $3.68，不到一半；OpenRouter 已上架。注意：权重仍未放出（据早报台账），本次评分来自 API；信源为 AA 的 X 帖 + OpenRouter 上架。",
+      "i18n": {
+        "en": {
+          "action": "Dig deeper: the value signal from a new Chinese-lab flagship is worth following; note the weights are still unreleased, so watch API hands-on tests first.",
+          "body": "Artificial Analysis posted on X on December 5: MiniMax M4 scores 47 on its Intelligence Index, matching Kimi K3.1 Pro (the top score among Chinese labs), at less than half the cost per task — $1.74 versus $3.68. It is listed on OpenRouter. Note: the weights are still unreleased (per this morning's ledger), and this score comes from the API; the sources are Artificial Analysis's X post plus the OpenRouter listing.",
+          "title": "MiniMax M4: Artificial Analysis Intelligence Index 47, matching Kimi K3.1 Pro at less than half the cost"
+        },
+        "ja": {
+          "action": "深掘りする：中国ラボの新フラッグシップのコスパ信号は追随する価値がある。重みはまだ未公開のため、まずAPIの実測を見ること。",
+          "body": "Artificial Analysisは12月5日にXで投稿した。MiniMax M4は知能指数47点で、Kimi K3.1 Pro（中国ラボ最高）に並び、タスクあたりのコストは1.74ドル対3.68ドルと半分以下。OpenRouterにも掲載済み。注意：重みはまだ未公開（今朝の台帳による）で、今回のスコアはAPI経由のもの。情報源はArtificial AnalysisのX投稿とOpenRouterへの掲載。",
+          "title": "MiniMax M4：AA知能指数47点でKimi K3.1 Proに並び、コストは半分以下"
+        }
+      },
+      "is_new": false,
+      "level": "must",
+      "links": [
+        "https://openrouter.ai/minimax/minimax-m4"
+      ],
+      "sources": [
+        "Artificial Analysis",
+        "OpenRouter"
+      ],
+      "title": "MiniMax M4：AA 智力指数 47 分，追平 Kimi K3.1 Pro，成本不到一半",
+      "plugins": {
+        "momentum": {
+          "score": 36
+        }
+      }
+    },
+    {
+      "action": "深入研究：转录是内容创作管线的一环，1 小时 6 秒 + 1 万关键词偏置值得一试；先看独立评测，数字均为微软自报。",
+      "body": "微软 12 月 3 日发布 MAI Transcribe 2.5：FLEURS 64 语言平均词错率 4.5% 排第一，胜 ElevenLabs Scribe v3、Gemini 3.5 Transcribe 与 GPT-Transcribe；覆盖 65 语言；1 小时音频不到 6 秒转完；$0.10/小时；关键词偏置支持 10,000 词；说话人分离错误率降 66%。HN 190 分/51 评；Microsoft Foundry、OpenRouter、Vercel 同步上线。注意：以上均为微软自报，尚未有独立复现。",
+      "i18n": {
+        "en": {
+          "action": "Dig deeper: transcription is one link in the content-creation pipeline, and one hour of audio in six seconds plus 10,000-word keyword biasing is worth trying; check independent reviews first — every number here is Microsoft's own claim.",
+          "body": "Microsoft released MAI Transcribe 2.5 on December 3: it ranks first on FLEURS with a 4.5% average word error rate across 64 languages, ahead of ElevenLabs Scribe v3, Gemini 3.5 Transcribe and GPT-Transcribe; it covers 65 languages, transcribes an hour of audio in under 6 seconds, costs $0.10 per hour, supports keyword biasing with up to 10,000 words, and cuts speaker-diarization error by 66%. Hacker News reached 190 points / 51 comments; it is live on Microsoft Foundry, OpenRouter and Vercel. Note: all of this is Microsoft's own reporting, with no independent replication yet.",
+          "title": "Microsoft MAI Transcribe 2.5: No. 1 on FLEURS at 4.5% WER, an hour of audio in 6 seconds"
+        },
+        "ja": {
+          "action": "深掘りする：文字起こしはコンテンツ制作パイプラインの一環であり、1時間の音声を6秒で、1万語のキーワードバイアス付きで処理できる点は試す価値がある。まず独立したレビューを見ること。数字はいずれもマイクロソフトの自社発表である。",
+          "body": "マイクロソフトは12月3日、MAI Transcribe 2.5を発表した。FLEURSの64言語で平均単語誤り率4.5%と1位で、ElevenLabs Scribe v3、Gemini 3.5 Transcribe、GPT-Transcribeを上回る。65言語に対応し、1時間の音声を6秒未満で文字起こしし、料金は1時間あたり0.10ドル。キーワードバイアスは最大10,000語に対応し、話者分離の誤り率は66%減。Hacker Newsは190ポイント/51コメント。Microsoft Foundry、OpenRouter、Vercelで提供開始。注意：いずれもマイクロソフトの自社発表で、独立した再現はまだない。",
+          "title": "マイクロソフトMAI Transcribe 2.5：FLEURSで誤り率4.5%の1位、1時間の音声を6秒で文字起こし"
+        }
+      },
+      "is_new": true,
+      "level": "watch",
+      "links": [
+        "https://microsoft.ai/news/mai-transcribe-2-5/",
+        "https://news.ycombinator.com/item?id=50780836"
+      ],
+      "sources": [
+        "Microsoft",
+        "Hacker News"
+      ],
+      "title": "微软 MAI Transcribe 2.5：FLEURS 64 语言词错率 4.5% 排第一，1 小时音频 6 秒转完",
+      "plugins": {
+        "momentum": {
+          "score": 36
+        },
+        "tickers": {
+          "entities": [
+            {
+              "type": "ticker",
+              "name": "MSFT"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "action": "仅记录：等社区实测再决定是否试用；留意开源权重与许可证细节。",
+      "body": "HF likes 2,343→2,413，下载 20,274（与早报持平）。亚马逊 12 月 1 日发布的开源 agent 推理模型 Ergo：1.1T 总参数、55B 激活，1M 上下文；Bedrock 上 $1/$3 每百万 input/output tokens；Latent Space 称其为「新的美国开源权重领跑者」（12 月 4 日）。",
+      "i18n": {
+        "en": {
+          "action": "Just record: wait for community hands-on tests before deciding whether to try it; watch the open-weights and license details.",
+          "body": "Hugging Face likes rose from 2,343 to 2,413, with downloads at 20,274 (unchanged since this morning). Amazon's open agentic reasoning model Ergo, released December 1: 1.1T total parameters with 55B active, a 1M-token context window, and $1/$3 per million input/output tokens on Bedrock. Latent Space calls it the \"new US open-weights leader\" (December 4).",
+          "title": "Amazon Ergo: HF likes reach 2,413, downloads pass 20,000"
+        },
+        "ja": {
+          "action": "記録のみ：コミュニティの実測を見てから試用を判断する。オープンウェイトとライセンスの詳細に注意。",
+          "body": "Hugging Faceのいいねは2,343から2,413に増え、ダウンロードは20,274（今朝から変わらず）。アマゾンが12月1日に公開したオープンなエージェント推論モデルErgoは、総パラメータ1.1T、活性化550億、コンテキスト100万トークン。Bedrockでは入出力トークン100万あたり1ドル/3ドル。Latent Spaceは「新たな米国のオープンウェイトのリーダー」と呼んだ（12月4日）。",
+          "title": "Amazon Ergo：HFのいいねが2,413に、ダウンロードは2万超"
+        }
+      },
+      "is_new": false,
+      "level": "watch",
+      "links": [
+        "https://huggingface.co/Amazon-FMR/Ergo",
+        "https://openrouter.ai/amazon/ergo-1.0",
+        "https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/"
+      ],
+      "sources": [
+        "Hugging Face",
+        "OpenRouter",
+        "Latent Space"
+      ],
+      "title": "Amazon Ergo：HF likes 2,413，下载 2 万+",
+      "plugins": {
+        "momentum": {
+          "score": 41
+        },
+        "tickers": {
+          "entities": [
+            {
+              "type": "ticker",
+              "name": "AMZN"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "action": "仅记录：增速仍是全场最高，但仍单源，等第二源再升级。",
+      "body": "GitHub 9,519→10,413 stars（约 12 小时 +894），创建仅 3 天，日均 3,471，仍是本期增速最高的仓库。1.2MB 纯 Rust 重写无头 Blender：3D B-rep 建模引擎 + CLI + MCP 服务器，面向 AI agent。注意：仍为 GitHub 单源。",
+      "i18n": {
+        "en": {
+          "action": "Just record: still the fastest-growing repo in this scan, but still single-source — wait for a second source before upgrading it.",
+          "body": "GitHub stars rose from 9,519 to 10,413 (about +894 in 12 hours); created just 3 days ago, it averages 3,471 stars per day, still the fastest-growing repo in this scan. It is a 1.2MB pure-Rust rewrite of headless Blender: a 3D B-rep modeling engine plus CLI and MCP server, built for AI agents. Note: still GitHub-only, a single source.",
+          "title": "forma: 10,413 GitHub stars in 3 days, averaging 3,471 per day"
+        },
+        "ja": {
+          "action": "記録のみ：今回の伸び率は依然として最速だが、まだ単一ソースのため、2つ目の情報源が出るまで格上げは待つ。",
+          "body": "GitHubのスターは9,519から10,413に増えた（約12時間で+894）。公開からわずか3日で1日平均3,471と、今回の伸び率は依然として最速。1.2MBの純RustによるヘッドレスBlenderの書き換えで、3D B-repモデリングエンジン、CLI、MCPサーバーを備え、AIエージェント向け。注意：依然としてGitHubのみの単一ソースである。",
+          "title": "forma：GitHubで3日で10,413スター、1日平均3,471"
+        }
+      },
+      "is_new": false,
+      "level": "watch",
+      "links": [
+        "https://github.com/wrong-nebula/forma"
+      ],
+      "sources": [
+        "GitHub"
+      ],
+      "title": "forma：GitHub 3 天 10,413 stars，日均 3,471",
+      "plugins": {
+        "momentum": {
+          "score": 31
+        }
+      }
+    },
+    {
+      "action": "仅记录：读原文了解 X 病毒式营销的定价。",
+      "body": "HN 1,142 分/470 评（早报观察时 924/410）：调查 Doomers AI——一家在 X 上组织「有机」病毒式发布的代理机构，起价 $10 万，刚涨到 $20 万。",
+      "i18n": {
+        "en": {
+          "action": "Just record: read the original for how viral marketing on X is priced.",
+          "body": "Hacker News reached 1,142 points / 470 comments (924/410 when noted this morning): an investigation of Doomers AI, an agency that organizes \"organic\" viral launches on X, with a starting price of $100,000 that has just doubled to $200,000.",
+          "title": "\"Your Attention Costs $100k\": 1,142 HN points on the agency selling viral X launches"
+        },
+        "ja": {
+          "action": "記録のみ：Xでのバイラルマーケティングの価格設定を知るために原文を読む。",
+          "body": "Hacker Newsは1,142ポイント/470コメント（今朝の観察時は924/410）。Doomers AIの調査記事。X上で「オーガニック」なバイラル拡散を仕掛ける代理店で、料金は10万ドルからで、ちょうど20万ドルに値上げされた。",
+          "title": "「Your Attention Costs $100k」：Xのバイラル拡散を売る代理店、HNで1,142ポイント"
+        }
+      },
+      "is_new": true,
+      "level": "echo",
+      "links": [
+        "https://tornikeo.com/your-attention-costs-100k/",
+        "https://news.ycombinator.com/item?id=50772169"
+      ],
+      "sources": [
+        "Hacker News"
+      ],
+      "title": "「Your Attention Costs $100k」：HN 1,142 分，X 病毒式营销代理起价 10 万美元",
+      "plugins": {
+        "momentum": {
+          "score": 31
+        }
+      }
+    }
+  ]
+}

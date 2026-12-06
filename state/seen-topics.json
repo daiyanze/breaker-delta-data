@@ -3232,7 +3232,7 @@
     {
       "name": "黄仁勋复职",
       "first_seen": "2026-11-24",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
       "sources": [
         "Hacker News",
         "CNBC",
@@ -3268,7 +3268,8 @@
         "The Atlantic",
         "Wikipedia",
         "Wired",
-        "Ars Technica"
+        "Ars Technica",
+        "SEC"
       ],
       "history": [
         {
@@ -3333,6 +3334,10 @@
         },
         {
           "date": "2026-12-05",
+          "grade": "must"
+        },
+        {
+          "date": "2026-12-06",
           "grade": "must"
         }
       ],
@@ -5078,7 +5083,7 @@
     {
       "name": "Anthropic 暂停前沿模型发布 + 后量子加密公告将至",
       "first_seen": "2026-11-30",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
       "sources": [
         "Reuters",
         "Anthropic 官方博客",
@@ -5103,7 +5108,8 @@
         "The New York Times",
         "OpenAI",
         "Anthropic",
-        "CNBC"
+        "CNBC",
+        "Mozilla"
       ],
       "history": [
         {
@@ -5140,6 +5146,10 @@
         },
         {
           "date": "2026-12-05",
+          "grade": "must"
+        },
+        {
+          "date": "2026-12-06",
           "grade": "must"
         }
       ],
@@ -5374,7 +5384,7 @@
     {
       "name": "Amazon Ergo",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
       "sources": [
         "Hacker News",
         "Hugging Face",
@@ -5417,6 +5427,10 @@
         },
         {
           "date": "2026-12-05",
+          "grade": "watch"
+        },
+        {
+          "date": "2026-12-06",
           "grade": "watch"
         }
       ],
@@ -5955,7 +5969,7 @@
     {
       "name": "forma 纯 Rust 无头 Blender",
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
       "sources": [
         "GitHub",
         "Draftship",
@@ -5981,6 +5995,10 @@
         {
           "date": "2026-12-05",
           "grade": "watch"
+        },
+        {
+          "date": "2026-12-06",
+          "grade": "watch"
         }
       ],
       "review": {
@@ -5993,13 +6011,14 @@
     {
       "name": "MiniMax M4",
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
       "sources": [
         "Hacker News",
         "OpenRouter",
         "Bloomberg",
         "X",
-        "Product Hunt"
+        "Product Hunt",
+        "Artificial Analysis"
       ],
       "history": [
         {
@@ -6012,6 +6031,10 @@
         },
         {
           "date": "2026-12-05",
+          "grade": "must"
+        },
+        {
+          "date": "2026-12-06",
           "grade": "must"
         }
       ],
@@ -6165,7 +6188,7 @@
     {
       "name": "Qwen4-35B-A3B",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
       "sources": [
         "Hugging Face",
         "Hacker News",
@@ -6192,6 +6215,10 @@
         },
         {
           "date": "2026-12-05",
+          "grade": "must"
+        },
+        {
+          "date": "2026-12-06",
           "grade": "must"
         }
       ],
@@ -6590,6 +6617,47 @@
         "result": null,
         "checked_on": null,
         "_first_seen": "2026-12-05"
+      }
+    },
+    {
+      "name": "微软 MAI Transcribe 2.5",
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-06",
+      "sources": [
+        "Microsoft",
+        "Hacker News"
+      ],
+      "history": [
+        {
+          "date": "2026-12-06",
+          "grade": "watch"
+        }
+      ],
+      "review": {
+        "due": null,
+        "result": null,
+        "checked_on": null,
+        "_first_seen": "2026-12-06"
+      }
+    },
+    {
+      "name": "Your Attention Costs $100k",
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-06",
+      "sources": [
+        "Hacker News"
+      ],
+      "history": [
+        {
+          "date": "2026-12-06",
+          "grade": "echo"
+        }
+      ],
+      "review": {
+        "due": null,
+        "result": null,
+        "checked_on": null,
+        "_first_seen": "2026-12-06"
       }
     }
   ]
