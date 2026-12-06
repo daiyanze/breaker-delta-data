@@ -1,0 +1,295 @@
+{
+  "date": "2026-12-07",
+  "items": [
+    {
+      "action": "写 tweet / 深入研究：NSA 管制动向是这轮后量子事件的新转折，值得一篇区分「已证实 / 拟议中」的观察；提醒读者管制本身仍在酝酿，未成定局。",
+      "body": "路透 12 月 6 日独家：NSA 正考虑对 AI 公司的加密研究设限——敏感工作须持政府安全许可、重大发现须先交 NSA 过目、限制商业用户用 AI 找加密算法弱点；Google 11 月起加密研究基本停摆，Anthropic 自 10 月停摆，OpenAI 也已暂停。路透称若落地，将是 1990 年代以来美国对加密技术最严的管制；中国模型据估仅落后约 90 天。Axios 称美政府与实验室正协调平息恐慌，《卫报》称两家正加速 AI 安全措施。HN 上 OpenSSH 合并复合 ML-DSA 87/ECDSA p384 支持，386 分/135 评——后量子迁移已进工具链。",
+      "i18n": {
+        "en": {
+          "action": "Write a tweet / dig deeper: the NSA curb is the new turn in this post-quantum story, worth an observation that separates \"confirmed\" from \"proposed\"; remind readers the rules are still being weighed, not settled.",
+          "body": "Reuters reported exclusively on December 6 that the NSA is weighing curbs on AI companies' cryptography research — security clearances for sensitive work, a first look at significant findings, and limits on commercial users hunting for weaknesses in encryption algorithms. Google has effectively halted cryptography research since November, Anthropic since October, and OpenAI has paused too. Reuters says the rules, if imposed, would be the strictest US curb on cryptographic technology since the 1990s; Chinese models are estimated to trail by only about 90 days. Axios reports the US government and labs are coordinating to calm the panic, and The Guardian says both firms are accelerating AI safeguards. On Hacker News, OpenSSH merged support for composite ML-DSA 87 / ECDSA p384, at 386 points and 135 comments — post-quantum migration is reaching the toolchain.",
+          "title": "Post-quantum crypto: NSA weighs curbs on AI cryptography research; OpenSSH adds ML-DSA 87"
+        },
+        "ja": {
+          "action": "ツイートを書く / 深掘りする：NSAの規制検討はこのポスト量子騒動の新たな転換点。「確認済み / 検討中」を分けた観察記事にする価値がある。規制自体はまだ検討段階で、決定ではないと読者に注意すること。",
+          "body": "ロイターが12月6日に独占報道。NSAはAI企業の暗号研究への規制を検討している——機微な研究には政府のセキュリティクリアランス、重要な発見はNSAへの事前提出、商用ユーザーによる暗号アルゴリズムの弱点探索の制限など。Googleは11月から暗号研究を事実上停止し、Anthropicは10月から停止中、OpenAIも一時停止している。実現すれば1990年代以来、米国で最も厳しい暗号技術規制になるとロイターは伝える。中国のモデルは約90日差まで迫っているとの推計もある。Axiosは米政府と各社がパニック沈静化へ協調していると報じ、ガーディアンは両社がAIセーフガードを加速していると伝えた。Hacker NewsではOpenSSHが複合ML-DSA 87/ECDSA p384対応をマージし、386ポイント/135コメント——ポスト量子への移行がツールチェーンに届いた。",
+          "title": "ポスト量子暗号：NSAがAI暗号研究の規制を検討、OpenSSHはML-DSA 87に対応"
+        }
+      },
+      "is_new": false,
+      "level": "must",
+      "links": [
+        "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+        "https://openai.com/index/joint-statement-recent-advances-cryptography",
+        "https://www.anthropic.com/news/joint-statement-cryptography",
+        "https://news.ycombinator.com/item?id=50781297"
+      ],
+      "sources": [
+        "Reuters",
+        "Axios",
+        "The Guardian",
+        "Hacker News",
+        "OpenAI",
+        "Anthropic"
+      ],
+      "title": "后量子加密：NSA 拟限 AI 加密研究，OpenSSH 接入 ML-DSA 87",
+      "plugins": {
+        "momentum": {
+          "score": 56
+        },
+        "tickers": {
+          "entities": [
+            {
+              "type": "ticker",
+              "name": "GOOGL"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "action": "深入研究：本地部署生态已成型，值得一篇「35B 模型家用机实测汇总」；或等 Qwen4-27B。",
+      "body": "HF likes 5,410→5,761，仍居热榜第 1，下载 63,617→102,783；unsloth GGUF 下载 7,423,061→11,246,009。r/LocalLLaMA 实测持续：Basalt 0.7.0 称单张 RTX 5090 结构化解码达 1,099 tokens/秒；双 RX 7900 XTX 跑出 127 tokens/秒；ISTA-DASLab 的 GSQ-RCO 量化版 X 帖获 1,073 次互动，12GB 显存可跑、号称保留 99% 以上原模型性能。社区共识：并行干活快、推理仍弱。vLLM v0.35.0rc2 已加 Qwen4 支持。",
+      "i18n": {
+        "en": {
+          "action": "Dig deeper: the local-deployment ecosystem has taken shape — worth a roundup of \"35B models tested on home hardware\"; or wait for Qwen4-27B.",
+          "body": "Hugging Face likes rose from 5,410 to 5,761, still No. 1 on the trending list, with downloads up from 63,617 to 102,783; Unsloth GGUF downloads grew from 7,423,061 to 11,246,009. r/LocalLLaMA testing continues: Basalt 0.7.0 claims 1,099 tokens per second of structured decoding on a single RTX 5090; two RX 7900 XTX cards reached 127 tokens per second; ISTA-DASLab's GSQ-RCO quantized build drew 1,073 interactions on X, runs in 12 GB of VRAM and claims to keep over 99% of the base model's performance. The community consensus: fast at parallel work, still weak at reasoning. vLLM v0.35.0rc2 added Qwen4 support.",
+          "title": "Qwen4-35B-A3B: 5,761 likes on HF, still No. 1; Unsloth GGUF downloads pass 11 million"
+        },
+        "ja": {
+          "action": "深掘りする：ローカル実行のエコシステムが整ってきた。「35Bモデルを自宅マシンで実測まとめ」の記事にする価値がある。あるいはQwen4-27Bを待つ。",
+          "body": "Hugging Faceのいいねは5,410から5,761に増え、トレンド1位を維持。ダウンロードは63,617から102,783に、Unsloth GGUFのダウンロードは7,423,061から11,246,009に伸びた。r/LocalLLaMAでの実測も続く。Basalt 0.7.0はRTX 5090 1枚で構造化デコード1,099トークン/秒をうたい、RX 7900 XTX 2枚で127トークン/秒を記録。ISTA-DASLabのGSQ-RCO量子化版はXで1,073件の反応を集め、12GB VRAMで動作し、元の性能の99%以上を保つとしている。コミュニティの共通見解は「並列作業は速いが、推論はまだ弱い」。vLLM v0.35.0rc2はQwen4に対応した。",
+          "title": "Qwen4-35B-A3B：HFで5,761いいね、依然1位。Unsloth GGUFのダウンロードは1,100万超"
+        }
+      },
+      "is_new": false,
+      "level": "must",
+      "links": [
+        "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+        "https://huggingface.co/blog/qwen4",
+        "https://github.com/vllm-project/vllm/releases/tag/v0.35.0rc2"
+      ],
+      "sources": [
+        "Hugging Face",
+        "Reddit",
+        "X",
+        "vLLM"
+      ],
+      "title": "Qwen4-35B-A3B：HF likes 5,761，仍居热榜第 1；unsloth GGUF 下载破 1,100 万",
+      "plugins": {
+        "momentum": {
+          "score": 46
+        }
+      }
+    },
+    {
+      "action": "写 tweet：30 亿这个数最适合做「年化口径」科普——单日×365 不是收入，Friar 自己都打了预防针；对照 7,500 亿美元算力承诺，看广告能补多少。",
+      "body": "CFO Sarah Friar 12 月 3 日在 Axios AI+ 峰会称：网络星期一（11 月 30 日）单日广告收入年化后达 30 亿美元，距 20 亿美元不到一个月；她本人当场提醒「不想夸大」，称成为稳定跑速「还需一段时间」。按 30 亿/365 天折算，当日广告收入约 820 万美元。广告业务 8 月达 10 亿美元跑速（用 7 个月），再 2.5 个月到 20 亿；现已覆盖 90 国、10 万广告主。TechCrunch 12 月 4 日跟进：OpenAI 年化收入仍约 500 亿美元。X 上片段病毒式传播，HN 309 分/167 评。",
+      "i18n": {
+        "en": {
+          "action": "Write a tweet: the $3 billion figure is a perfect explainer for \"annualized run rate\" — one day times 365 is not revenue, and Friar said so herself; set it against the $750 billion compute commitment and ask how much ads can cover.",
+          "body": "CFO Sarah Friar said at the Axios AI+ Summit on December 3 that a single day of ad sales — Cyber Monday, November 30 — annualizes to a $3 billion run rate, less than a month after $2 billion; she warned on stage \"I don't want to oversell it\" and said a steady run rate would \"take a bit\" of time. At $3 billion over 365 days, the day implied about $8.2 million of ad revenue. The ads business reached a $1 billion run rate in August (seven months), then $2 billion 2.5 months later; it now covers 90 countries with 100,000 advertisers. TechCrunch reported on December 4 that OpenAI's annualized revenue still stands at about $50 billion. The clip went viral on X; the Hacker News thread has 309 points and 167 comments.",
+          "title": "OpenAI CFO: ChatGPT ads hit a $3B annualized run rate — annualized off a single Cyber Monday"
+        },
+        "ja": {
+          "action": "ツイートを書く：30億ドルという数字は「年換算ペース」の解説に最適——1日分×365は売上そのものではなく、フライヤー自身がそう釘を刺した。7,500億ドルの計算資源コミットメントと並べ、広告でどれだけ補えるかを問う。",
+          "body": "CFOのサラ・フライヤーは12月3日のAxios AI+サミットで、サイバーマンデー（11月30日）1日の広告売上を年換算すると30億ドルのペースになると述べた。20億ドル到達から1か月足らずのこと。ただし本人は壇上で「大げさにしたくない」と釘を刺し、安定したペースになるには「もう少し時間がかかる」とした。30億ドルを365日で割ると、その日の広告売上は約820万ドル。広告事業は8月に10億ドル（7か月で到達）、その2.5か月後に20億ドルへ。現在は90か国、10万社の広告主を抱える。TechCrunchは12月4日、OpenAIの年換算売上は依然約500億ドルと報じた。Xでは動画が拡散し、Hacker Newsでは309ポイント/167コメント。",
+          "title": "OpenAI CFO：ChatGPT広告は30億ドルの年換算ペース——ただしサイバーマンデー1日の年換算"
+        }
+      },
+      "is_new": true,
+      "level": "must",
+      "links": [
+        "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+        "https://news.ycombinator.com/item?id=50784182",
+        "https://twitter.com/ns123abc/status/2128911006709457268"
+      ],
+      "sources": [
+        "X",
+        "TechCrunch",
+        "Adweek",
+        "Hacker News"
+      ],
+      "title": "OpenAI CFO：ChatGPT 广告 30 亿美元年化跑速，只按网络星期一单日年化",
+      "plugins": {
+        "momentum": {
+          "score": 46
+        }
+      }
+    },
+    {
+      "action": "仅记录：等独立复现再判断；概念上值得一篇「汇编直驱 GPU」科普，但先别当生产方案。",
+      "body": "GitHub 6,206→6,348 stars。r/LocalLLaMA 原帖跟进：528KB 的 UEFI 二进制，纯汇编，无操作系统、无驱动、无 CUDA，直接跑 Qwen4-35B-A3B（Q4_K_M，64K 上下文）；单张 RTX 3090 自报 222 tokens/秒，比同卡 llama.cpp CUDA 后端快约 44%，预填充快约 9%；还自带 Ring-0 网卡驱动与 OpenAI 兼容 API。社区提醒：提速来自手写 SASS 内核而非「去掉操作系统」，且只对照了 llama.cpp，未比 SGLang/vLLM；结论是「令人印象深刻，但不实用」。YouTube 短片跟进。",
+      "i18n": {
+        "en": {
+          "action": "Just record it: wait for independent reproduction before judging; the \"assembly talks straight to the GPU\" idea is worth an explainer, but not a production setup yet.",
+          "body": "GitHub stars rose from 6,206 to 6,348. The r/LocalLLaMA thread followed up: a 528 KB UEFI binary, pure assembly, with no operating system, no driver and no CUDA, runs Qwen4-35B-A3B (Q4_K_M, 64K context) directly; on a single RTX 3090 it self-reports 222 tokens per second, about 44% faster than llama.cpp's CUDA backend on the same card, and about 9% faster at prefill; it even ships a Ring-0 network driver and an OpenAI-compatible API. The community cautions that the speedup comes from hand-written SASS kernels, not from \"removing the operating system\", and that only llama.cpp was compared — not SGLang or vLLM. The verdict: \"impressive, not practical.\" A YouTube short followed up.",
+          "title": "llm.asm: bare-metal assembly runs Qwen4-35B; Reddit and YouTube pick it up, 6,348 stars"
+        },
+        "ja": {
+          "action": "記録のみ：独立した再現を待って判断する。「アセンブリがGPUと直接対話する」という発想は解説記事にする価値があるが、実用構成として扱うのはまだ早い。",
+          "body": "GitHubのスターは6,206から6,348に。r/LocalLLaMAのスレッドが追随した。528KBのUEFIバイナリ、純粋なアセンブリで、OSもドライバもCUDAもなしにQwen4-35B-A3B（Q4_K_M、64Kコンテキスト）を直接実行する。RTX 3090 1枚で自己申告222トークン/秒、同じカードのllama.cpp CUDAバックエンドより約44%速く、プリフィルは約9%速い。Ring-0のネットワークドライバとOpenAI互換APIまで内蔵する。コミュニティは注意を促す。高速化の理由は「OSを外したから」ではなく手書きのSASSカーネルであり、比較対象もllama.cppだけでSGLangやvLLMとは比べていない、と。結論は「印象的だが、実用的ではない」。YouTubeのショート動画も追随した。",
+          "title": "llm.asm：ベアメタル・アセンブリでQwen4-35Bを実行、RedditとYouTubeが追随。6,348スター"
+        }
+      },
+      "is_new": true,
+      "level": "watch",
+      "links": [
+        "https://github.com/alesha-pro/llm.asm",
+        "https://pulse.ecneproject.com/articles/no-os-no-driver-no-cuda-a-528-kb-assembly-binary-runs-a-35b-moe-model-bare-metal-181cf3"
+      ],
+      "sources": [
+        "GitHub",
+        "Reddit",
+        "YouTube"
+      ],
+      "title": "llm.asm：裸机汇编跑 Qwen4-35B，Reddit 与 YouTube 跟进，6,348 stars",
+      "plugins": {
+        "momentum": {
+          "score": 84
+        }
+      }
+    },
+    {
+      "action": "立项观察：等第二源（HN/媒体/实测）出现再升级；3D agent 工具链值得盯。",
+      "body": "GitHub 10,413→11,074 stars，约 12 小时 +661；4 天日均 2,768，仍为本期增速最高的仓库。1.2MB 纯 Rust 重写无头 Blender，面向 AI agent 的 3D B-rep 建模引擎 + CLI。仍为 GitHub 单源。",
+      "i18n": {
+        "en": {
+          "action": "Watch as a project idea: wait for a second source (Hacker News, press, or hands-on testing) before upgrading; the 3D agent toolchain is worth tracking.",
+          "body": "GitHub stars rose from 10,413 to 11,074, about +661 in 12 hours; at 2,768 a day over 4 days it is still the fastest-growing repository this edition. A 1.2 MB pure-Rust rewrite of headless Blender: a 3D B-rep modeling engine plus CLI, built for AI agents. Still a GitHub-only signal.",
+          "title": "forma: 11,074 stars in 4 days on GitHub, 2,768 a day, still the fastest-growing repo"
+        },
+        "ja": {
+          "action": "プロジェクト候補として観察：2つ目の情報源（Hacker News、メディア、実測）が出てから格上げする。3Dエージェントのツールチェーンは追う価値がある。",
+          "body": "GitHubのスターは10,413から11,074へ、約12時間で+661。4日で1日平均2,768件と、今期も最も伸びの速いリポジトリ。1.2MBの純RustによるヘッドレスBlenderの書き直しで、AIエージェント向けの3D B-repモデリングエンジンとCLI。依然GitHub単独のシグナル。",
+          "title": "forma：GitHubで4日11,074スター、1日2,768件。依然最速の伸び"
+        }
+      },
+      "is_new": false,
+      "level": "watch",
+      "links": [
+        "https://github.com/wrong-nebula/forma"
+      ],
+      "sources": [
+        "GitHub"
+      ],
+      "title": "forma：GitHub 4 天 11,074 stars，日均 2,768，仍为增速最高",
+      "plugins": {
+        "momentum": {
+          "score": 31
+        }
+      }
+    },
+    {
+      "action": "仅记录：语音转写是内容创作工具链的一环，等独立评测。",
+      "body": "HN 190→390 分/51→118 评。12 月 3 日发布：FLEURS 64 语言平均词错率 4.5% 排第一，胜 Scribe v3、Gemini 3.5 Transcribe、GPT-Transcribe；65 语言；1 小时音频不到 6 秒转完；$0.10/小时；说话人分离错误率降 66%。均为微软自报，未独立验证。",
+      "i18n": {
+        "en": {
+          "action": "Just record it: speech transcription is one link in the content-creation toolchain; wait for independent benchmarks.",
+          "body": "The Hacker News thread rose from 190 to 390 points and from 51 to 118 comments. Released December 3: a 4.5% average word error rate across 64 languages on FLEURS, ranked first, ahead of Scribe v3, Gemini 3.5 Transcribe and GPT-Transcribe; 65 languages; one hour of audio transcribed in under 6 seconds; $0.10 per hour; speaker-diarization error down 66%. All figures are Microsoft's own, with no independent verification yet.",
+          "title": "Microsoft MAI Transcribe 2.5: 390 points on HN; 4.5% word error rate across 64 FLEURS languages, ranked first"
+        },
+        "ja": {
+          "action": "記録のみ：音声書き起こしはコンテンツ制作ツールチェーンの一環。独立したベンチマークを待つ。",
+          "body": "Hacker Newsの投稿は190から390ポイント、51から118コメントに伸びた。12月3日公開。FLEURSの64言語で平均単語誤り率4.5%、1位で、Scribe v3、Gemini 3.5 Transcribe、GPT-Transcribeを上回る。65言語に対応。1時間の音声を6秒以内に書き起こし、料金は1時間あたり0.10ドル。話者分離の誤り率は66%減。いずれもMicrosoftの自己申告で、独立した検証はまだない。",
+          "title": "Microsoft MAI Transcribe 2.5：HNで390ポイント。FLEURS 64言語の単語誤り率4.5%で1位"
+        }
+      },
+      "is_new": false,
+      "level": "watch",
+      "links": [
+        "https://microsoft.ai/news/mai-transcribe-2-5/",
+        "https://news.ycombinator.com/item?id=50780836"
+      ],
+      "sources": [
+        "Microsoft",
+        "Hacker News"
+      ],
+      "title": "微软 MAI Transcribe 2.5：HN 390 分，FLEURS 64 语言词错率 4.5% 排第一",
+      "plugins": {
+        "momentum": {
+          "score": 34
+        },
+        "tickers": {
+          "entities": [
+            {
+              "type": "ticker",
+              "name": "MSFT"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "action": "仅记录：医疗垂类本地模型的一个样本；不追。",
+      "body": "Google Research 12 月 3 日发布：MedGemma 2，4B 与 26B 两档，医疗影像 + 文本多模态，Apache 2.0 开源。HF 上 E4B-it 306 likes/4,575 下载，26B 版 454 likes/5,446 下载；X 上已有用户用 MedGemma 2 + Ollama，两小时搭出离线家庭医疗助手（290 次互动）。医疗非主线，但「本地跑专科模型」这个形态值得注意。",
+      "i18n": {
+        "en": {
+          "action": "Just record it: one sample of a local specialist medical model; not chasing it.",
+          "body": "Google Research released MedGemma 2 on December 3: 4B and 26B variants, multimodal across medical imaging and text, open under Apache 2.0. On Hugging Face, the E4B-it build has 306 likes and 4,575 downloads; the 26B build has 454 likes and 5,446 downloads. On X, a user already built an offline family medical assistant with MedGemma 2 and Ollama in about two hours (290 interactions). Healthcare is off the main track, but the shape — a specialist model running locally — is worth noting.",
+          "title": "MedGemma 2: Google's strongest open medical model, released December 3"
+        },
+        "ja": {
+          "action": "記録のみ：医療特化のローカルモデルの一例。追わない。",
+          "body": "Google Researchが12月3日に公開したMedGemma 2。4Bと26Bの2サイズで、医療画像とテキストのマルチモーダル、Apache 2.0でオープン。Hugging FaceではE4B-itが306いいね/4,575ダウンロード、26B版が454いいね/5,446ダウンロード。XではすでにMedGemma 2とOllamaで2時間ほどでオフラインの家庭医療アシスタントを作ったユーザーもいる（290件の反応）。医療は本筋ではないが、「専門モデルをローカルで動かす」という形は注目に値する。",
+          "title": "MedGemma 2：Google最強のオープン医療モデル、12月3日公開"
+        }
+      },
+      "is_new": true,
+      "level": "watch",
+      "links": [
+        "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
+        "https://huggingface.co/google/medgemma-2-26B-A4B-it"
+      ],
+      "sources": [
+        "Google Research",
+        "Hugging Face",
+        "X"
+      ],
+      "title": "MedGemma 2：谷歌最强开源医疗模型，12 月 3 日发布",
+      "plugins": {
+        "momentum": {
+          "score": 41
+        },
+        "tickers": {
+          "entities": [
+            {
+              "type": "ticker",
+              "name": "GOOGL"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "action": "仅记录。",
+      "body": "GitHub 新面孔：gamingwithhomie/larp，1 天 5,295 stars，GPL-3.0，Xbox Series 游戏转 Windows 的 D3D12 兼容层。单源，未验证能否实际运行。",
+      "i18n": {
+        "en": {
+          "action": "Just record it.",
+          "body": "A new face on GitHub: gamingwithhomie/larp, 5,295 stars in one day, GPL-3.0 — a D3D12 compatibility layer for running Xbox Series games on Windows. Single source, with no verification yet that it actually runs games.",
+          "title": "larp: an Xbox Series-to-Windows D3D12 compatibility layer, 5,295 stars in one day"
+        },
+        "ja": {
+          "action": "記録のみ。",
+          "body": "GitHubの新顔、gamingwithhomie/larp。1日で5,295スター、GPL-3.0。Xbox SeriesのゲームをWindowsで動かすためのD3D12互換レイヤー。単独の情報源で、実際に動くかどうかは未検証。",
+          "title": "larp：Xbox SeriesをWindowsへつなぐD3D12互換レイヤー、1日で5,295スター"
+        }
+      },
+      "is_new": true,
+      "level": "echo",
+      "links": [
+        "https://github.com/gamingwithhomie/larp"
+      ],
+      "sources": [
+        "GitHub"
+      ],
+      "title": "larp：Xbox Series 转 Windows 的 D3D12 兼容层，1 天 5,295 stars",
+      "plugins": {
+        "momentum": {
+          "score": 31
+        }
+      }
+    }
+  ]
+}

@@ -4743,10 +4743,11 @@
     {
       "name": "llm.asm",
       "first_seen": "2026-11-28",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
       "sources": [
         "GitHub",
-        "Reddit"
+        "Reddit",
+        "YouTube"
       ],
       "history": [
         {
@@ -4759,6 +4760,10 @@
         },
         {
           "date": "2026-12-05",
+          "grade": "watch"
+        },
+        {
+          "date": "2026-12-06",
           "grade": "watch"
         }
       ],
@@ -5109,7 +5114,9 @@
         "OpenAI",
         "Anthropic",
         "CNBC",
-        "Mozilla"
+        "Mozilla",
+        "Axios",
+        "The Guardian"
       ],
       "history": [
         {
@@ -5146,6 +5153,10 @@
         },
         {
           "date": "2026-12-05",
+          "grade": "must"
+        },
+        {
+          "date": "2026-12-06",
           "grade": "must"
         },
         {
@@ -5999,6 +6010,10 @@
         {
           "date": "2026-12-06",
           "grade": "watch"
+        },
+        {
+          "date": "2026-12-06",
+          "grade": "watch"
         }
       ],
       "review": {
@@ -6198,7 +6213,8 @@
         "LM Studio",
         "OpenRouter",
         "helix.ml",
-        "LocalMaxxing"
+        "LocalMaxxing",
+        "vLLM"
       ],
       "history": [
         {
@@ -6215,6 +6231,10 @@
         },
         {
           "date": "2026-12-05",
+          "grade": "must"
+        },
+        {
+          "date": "2026-12-06",
           "grade": "must"
         },
         {
@@ -6631,6 +6651,10 @@
         {
           "date": "2026-12-06",
           "grade": "watch"
+        },
+        {
+          "date": "2026-12-06",
+          "grade": "watch"
         }
       ],
       "review": {
@@ -6646,6 +6670,71 @@
       "last_seen": "2026-12-06",
       "sources": [
         "Hacker News"
+      ],
+      "history": [
+        {
+          "date": "2026-12-06",
+          "grade": "echo"
+        }
+      ],
+      "review": {
+        "due": null,
+        "result": null,
+        "checked_on": null,
+        "_first_seen": "2026-12-06"
+      }
+    },
+    {
+      "name": "OpenAI CFO：ChatGPT 广告 30 亿美元年化跑速",
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-06",
+      "sources": [
+        "X",
+        "TechCrunch",
+        "Adweek",
+        "Hacker News"
+      ],
+      "history": [
+        {
+          "date": "2026-12-06",
+          "grade": "must"
+        }
+      ],
+      "review": {
+        "due": null,
+        "result": null,
+        "checked_on": null,
+        "_first_seen": "2026-12-06"
+      }
+    },
+    {
+      "name": "MedGemma 2",
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-06",
+      "sources": [
+        "Google Research",
+        "Hugging Face",
+        "X"
+      ],
+      "history": [
+        {
+          "date": "2026-12-06",
+          "grade": "watch"
+        }
+      ],
+      "review": {
+        "due": null,
+        "result": null,
+        "checked_on": null,
+        "_first_seen": "2026-12-06"
+      }
+    },
+    {
+      "name": "larp",
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-06",
+      "sources": [
+        "GitHub"
       ],
       "history": [
         {

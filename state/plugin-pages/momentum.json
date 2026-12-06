@@ -46,26 +46,26 @@
             },
             {
               "label": {
-                "zh": "#3 Claude「暗中破坏」指控出新证据：独立研究称无破坏，API 拒绝计费条款被翻出",
-                "en": "#3 Claude「暗中破坏」指控出新证据：独立研究称无破坏，API 拒绝计费条款被翻出",
-                "ja": "#3 Claude「暗中破坏」指控出新证据：独立研究称无破坏，API 拒绝计费条款被翻出"
+                "zh": "#3 llm.asm：裸机汇编跑 Qwen4-35B，Reddit 与 YouTube 跟进，6,348 stars",
+                "en": "#3 llm.asm：裸机汇编跑 Qwen4-35B，Reddit 与 YouTube 跟进，6,348 stars",
+                "ja": "#3 llm.asm：裸机汇编跑 Qwen4-35B，Reddit 与 YouTube 跟进，6,348 stars"
+              },
+              "format": {
+                "zh": "动量 84 · 浪高 131",
+                "en": "Momentum 84 · heat 131",
+                "ja": "勢い 84 · 浪高 131"
+              }
+            },
+            {
+              "label": {
+                "zh": "#4 Claude「暗中破坏」指控出新证据：独立研究称无破坏，API 拒绝计费条款被翻出",
+                "en": "#4 Claude「暗中破坏」指控出新证据：独立研究称无破坏，API 拒绝计费条款被翻出",
+                "ja": "#4 Claude「暗中破坏」指控出新证据：独立研究称无破坏，API 拒绝计费条款被翻出"
               },
               "format": {
                 "zh": "动量 76 · 浪高 164",
                 "en": "Momentum 76 · heat 164",
                 "ja": "勢い 76 · 浪高 164"
-              }
-            },
-            {
-              "label": {
-                "zh": "#4 llm.asm：纯汇编裸机跑模型，Qwen3.6-35B 塞进 528KB UEFI 文件",
-                "en": "#4 llm.asm：纯汇编裸机跑模型，Qwen3.6-35B 塞进 528KB UEFI 文件",
-                "ja": "#4 llm.asm：纯汇编裸机跑模型，Qwen3.6-35B 塞进 528KB UEFI 文件"
-              },
-              "format": {
-                "zh": "动量 69 · 浪高 111",
-                "en": "Momentum 69 · heat 111",
-                "ja": "勢い 69 · 浪高 111"
               }
             },
             {
@@ -202,9 +202,21 @@
             },
             {
               "label": {
-                "zh": "#16 Tidal 全面封禁 AI 生成音乐：12 月 9 日起删 2,900 万首",
-                "en": "#16 Tidal 全面封禁 AI 生成音乐：12 月 9 日起删 2,900 万首",
-                "ja": "#16 Tidal 全面封禁 AI 生成音乐：12 月 9 日起删 2,900 万首"
+                "zh": "#16 后量子加密：NSA 拟限 AI 加密研究，OpenSSH 接入 ML-DSA 87",
+                "en": "#16 后量子加密：NSA 拟限 AI 加密研究，OpenSSH 接入 ML-DSA 87",
+                "ja": "#16 后量子加密：NSA 拟限 AI 加密研究，OpenSSH 接入 ML-DSA 87"
+              },
+              "format": {
+                "zh": "动量 56 · 浪高 212",
+                "en": "Momentum 56 · heat 212",
+                "ja": "勢い 56 · 浪高 212"
+              }
+            },
+            {
+              "label": {
+                "zh": "#17 Tidal 全面封禁 AI 生成音乐：12 月 9 日起删 2,900 万首",
+                "en": "#17 Tidal 全面封禁 AI 生成音乐：12 月 9 日起删 2,900 万首",
+                "ja": "#17 Tidal 全面封禁 AI 生成音乐：12 月 9 日起删 2,900 万首"
               },
               "format": {
                 "zh": "动量 56 · 浪高 211",
@@ -214,9 +226,9 @@
             },
             {
               "label": {
-                "zh": "#17 Amazon Ergo 持续发酵：HN 1,435 分，美国开权重评分第一",
-                "en": "#17 Amazon Ergo 持续发酵：HN 1,435 分，美国开权重评分第一",
-                "ja": "#17 Amazon Ergo 持续发酵：HN 1,435 分，美国开权重评分第一"
+                "zh": "#18 Amazon Ergo 持续发酵：HN 1,435 分，美国开权重评分第一",
+                "en": "#18 Amazon Ergo 持续发酵：HN 1,435 分，美国开权重评分第一",
+                "ja": "#18 Amazon Ergo 持续发酵：HN 1,435 分，美国开权重评分第一"
               },
               "format": {
                 "zh": "动量 56 · 浪高 204",
@@ -226,9 +238,9 @@
             },
             {
               "label": {
-                "zh": "#18 Meta Muse Charm $299 开售：只能让 Muse agent 自己下单买",
-                "en": "#18 Meta Muse Charm $299 开售：只能让 Muse agent 自己下单买",
-                "ja": "#18 Meta Muse Charm $299 开售：只能让 Muse agent 自己下单买"
+                "zh": "#19 Meta Muse Charm $299 开售：只能让 Muse agent 自己下单买",
+                "en": "#19 Meta Muse Charm $299 开售：只能让 Muse agent 自己下单买",
+                "ja": "#19 Meta Muse Charm $299 开售：只能让 Muse agent 自己下单买"
               },
               "format": {
                 "zh": "动量 56 · 浪高 199",
@@ -238,26 +250,14 @@
             },
             {
               "label": {
-                "zh": "#19 Claude Artifacts 变桌面 App：11 月 24 日上线“Install as app”，X 官方帖 9 小时 4.6 万赞",
-                "en": "#19 Claude Artifacts 变桌面 App：11 月 24 日上线“Install as app”，X 官方帖 9 小时 4.6 万赞",
-                "ja": "#19 Claude Artifacts 变桌面 App：11 月 24 日上线“Install as app”，X 官方帖 9 小时 4.6 万赞"
+                "zh": "#20 Claude Artifacts 变桌面 App：11 月 24 日上线“Install as app”，X 官方帖 9 小时 4.6 万赞",
+                "en": "#20 Claude Artifacts 变桌面 App：11 月 24 日上线“Install as app”，X 官方帖 9 小时 4.6 万赞",
+                "ja": "#20 Claude Artifacts 变桌面 App：11 月 24 日上线“Install as app”，X 官方帖 9 小时 4.6 万赞"
               },
               "format": {
                 "zh": "动量 56 · 浪高 196",
                 "en": "Momentum 56 · heat 196",
                 "ja": "勢い 56 · 浪高 196"
-              }
-            },
-            {
-              "label": {
-                "zh": "#20 哈佛研究：美国 403 个超大规模数据中心用电约等于密歇根州全年",
-                "en": "#20 哈佛研究：美国 403 个超大规模数据中心用电约等于密歇根州全年",
-                "ja": "#20 哈佛研究：美国 403 个超大规模数据中心用电约等于密歇根州全年"
-              },
-              "format": {
-                "zh": "动量 56 · 浪高 191",
-                "en": "Momentum 56 · heat 191",
-                "ja": "勢い 56 · 浪高 191"
               }
             }
           ]
@@ -303,26 +303,26 @@
             },
             {
               "label": {
-                "zh": "#3 Claude「暗中破坏」指控出新证据：独立研究称无破坏，API 拒绝计费条款被翻出",
-                "en": "#3 Claude「暗中破坏」指控出新证据：独立研究称无破坏，API 拒绝计费条款被翻出",
-                "ja": "#3 Claude「暗中破坏」指控出新证据：独立研究称无破坏，API 拒绝计费条款被翻出"
+                "zh": "#3 llm.asm：裸机汇编跑 Qwen4-35B，Reddit 与 YouTube 跟进，6,348 stars",
+                "en": "#3 llm.asm：裸机汇编跑 Qwen4-35B，Reddit 与 YouTube 跟进，6,348 stars",
+                "ja": "#3 llm.asm：裸机汇编跑 Qwen4-35B，Reddit 与 YouTube 跟进，6,348 stars"
+              },
+              "format": {
+                "zh": "动量 84 · 浪高 131",
+                "en": "Momentum 84 · heat 131",
+                "ja": "勢い 84 · 浪高 131"
+              }
+            },
+            {
+              "label": {
+                "zh": "#4 Claude「暗中破坏」指控出新证据：独立研究称无破坏，API 拒绝计费条款被翻出",
+                "en": "#4 Claude「暗中破坏」指控出新证据：独立研究称无破坏，API 拒绝计费条款被翻出",
+                "ja": "#4 Claude「暗中破坏」指控出新证据：独立研究称无破坏，API 拒绝计费条款被翻出"
               },
               "format": {
                 "zh": "动量 76 · 浪高 164",
                 "en": "Momentum 76 · heat 164",
                 "ja": "勢い 76 · 浪高 164"
-              }
-            },
-            {
-              "label": {
-                "zh": "#4 llm.asm：纯汇编裸机跑模型，Qwen3.6-35B 塞进 528KB UEFI 文件",
-                "en": "#4 llm.asm：纯汇编裸机跑模型，Qwen3.6-35B 塞进 528KB UEFI 文件",
-                "ja": "#4 llm.asm：纯汇编裸机跑模型，Qwen3.6-35B 塞进 528KB UEFI 文件"
-              },
-              "format": {
-                "zh": "动量 69 · 浪高 111",
-                "en": "Momentum 69 · heat 111",
-                "ja": "勢い 69 · 浪高 111"
               }
             },
             {
@@ -459,9 +459,21 @@
             },
             {
               "label": {
-                "zh": "#16 Tidal 全面封禁 AI 生成音乐：12 月 9 日起删 2,900 万首",
-                "en": "#16 Tidal 全面封禁 AI 生成音乐：12 月 9 日起删 2,900 万首",
-                "ja": "#16 Tidal 全面封禁 AI 生成音乐：12 月 9 日起删 2,900 万首"
+                "zh": "#16 后量子加密：NSA 拟限 AI 加密研究，OpenSSH 接入 ML-DSA 87",
+                "en": "#16 后量子加密：NSA 拟限 AI 加密研究，OpenSSH 接入 ML-DSA 87",
+                "ja": "#16 后量子加密：NSA 拟限 AI 加密研究，OpenSSH 接入 ML-DSA 87"
+              },
+              "format": {
+                "zh": "动量 56 · 浪高 212",
+                "en": "Momentum 56 · heat 212",
+                "ja": "勢い 56 · 浪高 212"
+              }
+            },
+            {
+              "label": {
+                "zh": "#17 Tidal 全面封禁 AI 生成音乐：12 月 9 日起删 2,900 万首",
+                "en": "#17 Tidal 全面封禁 AI 生成音乐：12 月 9 日起删 2,900 万首",
+                "ja": "#17 Tidal 全面封禁 AI 生成音乐：12 月 9 日起删 2,900 万首"
               },
               "format": {
                 "zh": "动量 56 · 浪高 211",
@@ -471,9 +483,9 @@
             },
             {
               "label": {
-                "zh": "#17 Amazon Ergo 持续发酵：HN 1,435 分，美国开权重评分第一",
-                "en": "#17 Amazon Ergo 持续发酵：HN 1,435 分，美国开权重评分第一",
-                "ja": "#17 Amazon Ergo 持续发酵：HN 1,435 分，美国开权重评分第一"
+                "zh": "#18 Amazon Ergo 持续发酵：HN 1,435 分，美国开权重评分第一",
+                "en": "#18 Amazon Ergo 持续发酵：HN 1,435 分，美国开权重评分第一",
+                "ja": "#18 Amazon Ergo 持续发酵：HN 1,435 分，美国开权重评分第一"
               },
               "format": {
                 "zh": "动量 56 · 浪高 204",
@@ -483,9 +495,9 @@
             },
             {
               "label": {
-                "zh": "#18 Meta Muse Charm $299 开售：只能让 Muse agent 自己下单买",
-                "en": "#18 Meta Muse Charm $299 开售：只能让 Muse agent 自己下单买",
-                "ja": "#18 Meta Muse Charm $299 开售：只能让 Muse agent 自己下单买"
+                "zh": "#19 Meta Muse Charm $299 开售：只能让 Muse agent 自己下单买",
+                "en": "#19 Meta Muse Charm $299 开售：只能让 Muse agent 自己下单买",
+                "ja": "#19 Meta Muse Charm $299 开售：只能让 Muse agent 自己下单买"
               },
               "format": {
                 "zh": "动量 56 · 浪高 199",
@@ -495,26 +507,14 @@
             },
             {
               "label": {
-                "zh": "#19 Claude Artifacts 变桌面 App：11 月 24 日上线“Install as app”，X 官方帖 9 小时 4.6 万赞",
-                "en": "#19 Claude Artifacts 变桌面 App：11 月 24 日上线“Install as app”，X 官方帖 9 小时 4.6 万赞",
-                "ja": "#19 Claude Artifacts 变桌面 App：11 月 24 日上线“Install as app”，X 官方帖 9 小时 4.6 万赞"
+                "zh": "#20 Claude Artifacts 变桌面 App：11 月 24 日上线“Install as app”，X 官方帖 9 小时 4.6 万赞",
+                "en": "#20 Claude Artifacts 变桌面 App：11 月 24 日上线“Install as app”，X 官方帖 9 小时 4.6 万赞",
+                "ja": "#20 Claude Artifacts 变桌面 App：11 月 24 日上线“Install as app”，X 官方帖 9 小时 4.6 万赞"
               },
               "format": {
                 "zh": "动量 56 · 浪高 196",
                 "en": "Momentum 56 · heat 196",
                 "ja": "勢い 56 · 浪高 196"
-              }
-            },
-            {
-              "label": {
-                "zh": "#20 哈佛研究：美国 403 个超大规模数据中心用电约等于密歇根州全年",
-                "en": "#20 哈佛研究：美国 403 个超大规模数据中心用电约等于密歇根州全年",
-                "ja": "#20 哈佛研究：美国 403 个超大规模数据中心用电约等于密歇根州全年"
-              },
-              "format": {
-                "zh": "动量 56 · 浪高 191",
-                "en": "Momentum 56 · heat 191",
-                "ja": "勢い 56 · 浪高 191"
               }
             }
           ]
@@ -560,26 +560,26 @@
             },
             {
               "label": {
-                "zh": "#3 Claude「暗中破坏」指控出新证据：独立研究称无破坏，API 拒绝计费条款被翻出",
-                "en": "#3 Claude「暗中破坏」指控出新证据：独立研究称无破坏，API 拒绝计费条款被翻出",
-                "ja": "#3 Claude「暗中破坏」指控出新证据：独立研究称无破坏，API 拒绝计费条款被翻出"
+                "zh": "#3 llm.asm：裸机汇编跑 Qwen4-35B，Reddit 与 YouTube 跟进，6,348 stars",
+                "en": "#3 llm.asm：裸机汇编跑 Qwen4-35B，Reddit 与 YouTube 跟进，6,348 stars",
+                "ja": "#3 llm.asm：裸机汇编跑 Qwen4-35B，Reddit 与 YouTube 跟进，6,348 stars"
+              },
+              "format": {
+                "zh": "动量 84 · 浪高 131",
+                "en": "Momentum 84 · heat 131",
+                "ja": "勢い 84 · 浪高 131"
+              }
+            },
+            {
+              "label": {
+                "zh": "#4 Claude「暗中破坏」指控出新证据：独立研究称无破坏，API 拒绝计费条款被翻出",
+                "en": "#4 Claude「暗中破坏」指控出新证据：独立研究称无破坏，API 拒绝计费条款被翻出",
+                "ja": "#4 Claude「暗中破坏」指控出新证据：独立研究称无破坏，API 拒绝计费条款被翻出"
               },
               "format": {
                 "zh": "动量 76 · 浪高 164",
                 "en": "Momentum 76 · heat 164",
                 "ja": "勢い 76 · 浪高 164"
-              }
-            },
-            {
-              "label": {
-                "zh": "#4 llm.asm：纯汇编裸机跑模型，Qwen3.6-35B 塞进 528KB UEFI 文件",
-                "en": "#4 llm.asm：纯汇编裸机跑模型，Qwen3.6-35B 塞进 528KB UEFI 文件",
-                "ja": "#4 llm.asm：纯汇编裸机跑模型，Qwen3.6-35B 塞进 528KB UEFI 文件"
-              },
-              "format": {
-                "zh": "动量 69 · 浪高 111",
-                "en": "Momentum 69 · heat 111",
-                "ja": "勢い 69 · 浪高 111"
               }
             },
             {
@@ -716,9 +716,21 @@
             },
             {
               "label": {
-                "zh": "#16 Tidal 全面封禁 AI 生成音乐：12 月 9 日起删 2,900 万首",
-                "en": "#16 Tidal 全面封禁 AI 生成音乐：12 月 9 日起删 2,900 万首",
-                "ja": "#16 Tidal 全面封禁 AI 生成音乐：12 月 9 日起删 2,900 万首"
+                "zh": "#16 后量子加密：NSA 拟限 AI 加密研究，OpenSSH 接入 ML-DSA 87",
+                "en": "#16 后量子加密：NSA 拟限 AI 加密研究，OpenSSH 接入 ML-DSA 87",
+                "ja": "#16 后量子加密：NSA 拟限 AI 加密研究，OpenSSH 接入 ML-DSA 87"
+              },
+              "format": {
+                "zh": "动量 56 · 浪高 212",
+                "en": "Momentum 56 · heat 212",
+                "ja": "勢い 56 · 浪高 212"
+              }
+            },
+            {
+              "label": {
+                "zh": "#17 Tidal 全面封禁 AI 生成音乐：12 月 9 日起删 2,900 万首",
+                "en": "#17 Tidal 全面封禁 AI 生成音乐：12 月 9 日起删 2,900 万首",
+                "ja": "#17 Tidal 全面封禁 AI 生成音乐：12 月 9 日起删 2,900 万首"
               },
               "format": {
                 "zh": "动量 56 · 浪高 211",
@@ -728,9 +740,9 @@
             },
             {
               "label": {
-                "zh": "#17 Amazon Ergo 持续发酵：HN 1,435 分，美国开权重评分第一",
-                "en": "#17 Amazon Ergo 持续发酵：HN 1,435 分，美国开权重评分第一",
-                "ja": "#17 Amazon Ergo 持续发酵：HN 1,435 分，美国开权重评分第一"
+                "zh": "#18 Amazon Ergo 持续发酵：HN 1,435 分，美国开权重评分第一",
+                "en": "#18 Amazon Ergo 持续发酵：HN 1,435 分，美国开权重评分第一",
+                "ja": "#18 Amazon Ergo 持续发酵：HN 1,435 分，美国开权重评分第一"
               },
               "format": {
                 "zh": "动量 56 · 浪高 204",
@@ -740,9 +752,9 @@
             },
             {
               "label": {
-                "zh": "#18 Meta Muse Charm $299 开售：只能让 Muse agent 自己下单买",
-                "en": "#18 Meta Muse Charm $299 开售：只能让 Muse agent 自己下单买",
-                "ja": "#18 Meta Muse Charm $299 开售：只能让 Muse agent 自己下单买"
+                "zh": "#19 Meta Muse Charm $299 开售：只能让 Muse agent 自己下单买",
+                "en": "#19 Meta Muse Charm $299 开售：只能让 Muse agent 自己下单买",
+                "ja": "#19 Meta Muse Charm $299 开售：只能让 Muse agent 自己下单买"
               },
               "format": {
                 "zh": "动量 56 · 浪高 199",
@@ -752,26 +764,14 @@
             },
             {
               "label": {
-                "zh": "#19 Claude Artifacts 变桌面 App：11 月 24 日上线“Install as app”，X 官方帖 9 小时 4.6 万赞",
-                "en": "#19 Claude Artifacts 变桌面 App：11 月 24 日上线“Install as app”，X 官方帖 9 小时 4.6 万赞",
-                "ja": "#19 Claude Artifacts 变桌面 App：11 月 24 日上线“Install as app”，X 官方帖 9 小时 4.6 万赞"
+                "zh": "#20 Claude Artifacts 变桌面 App：11 月 24 日上线“Install as app”，X 官方帖 9 小时 4.6 万赞",
+                "en": "#20 Claude Artifacts 变桌面 App：11 月 24 日上线“Install as app”，X 官方帖 9 小时 4.6 万赞",
+                "ja": "#20 Claude Artifacts 变桌面 App：11 月 24 日上线“Install as app”，X 官方帖 9 小时 4.6 万赞"
               },
               "format": {
                 "zh": "动量 56 · 浪高 196",
                 "en": "Momentum 56 · heat 196",
                 "ja": "勢い 56 · 浪高 196"
-              }
-            },
-            {
-              "label": {
-                "zh": "#20 哈佛研究：美国 403 个超大规模数据中心用电约等于密歇根州全年",
-                "en": "#20 哈佛研究：美国 403 个超大规模数据中心用电约等于密歇根州全年",
-                "ja": "#20 哈佛研究：美国 403 个超大规模数据中心用电约等于密歇根州全年"
-              },
-              "format": {
-                "zh": "动量 56 · 浪高 191",
-                "en": "Momentum 56 · heat 191",
-                "ja": "勢い 56 · 浪高 191"
               }
             }
           ]
