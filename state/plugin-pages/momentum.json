@@ -22,26 +22,26 @@
           "items": [
             {
               "label": {
-                "zh": "#1 Anthropic IPO",
-                "en": "#1 Anthropic IPO",
-                "ja": "#1 Anthropic IPO"
+                "zh": "#1 后量子加密：恐慌降温，比特币反弹破 $48,000；NSA 管制细节再发酵",
+                "en": "#1 后量子加密：恐慌降温，比特币反弹破 $48,000；NSA 管制细节再发酵",
+                "ja": "#1 后量子加密：恐慌降温，比特币反弹破 $48,000；NSA 管制细节再发酵"
               },
               "format": {
-                "zh": "动量 100 · 浪高 260",
-                "en": "Momentum 100 · heat 260",
-                "ja": "勢い 100 · 浪高 260"
+                "zh": "动量 93 · 浪高 204",
+                "en": "Momentum 93 · heat 204",
+                "ja": "勢い 93 · 浪高 204"
               }
             },
             {
               "label": {
-                "zh": "#2 后量子加密：联合声明继续发酵，Cloudflare 宣布 2027 年全面后量子化",
-                "en": "#2 后量子加密：联合声明继续发酵，Cloudflare 宣布 2027 年全面后量子化",
-                "ja": "#2 后量子加密：联合声明继续发酵，Cloudflare 宣布 2027 年全面后量子化"
+                "zh": "#2 Anthropic IPO",
+                "en": "#2 Anthropic IPO",
+                "ja": "#2 Anthropic IPO"
               },
               "format": {
-                "zh": "动量 94 · 浪高 280",
-                "en": "Momentum 94 · heat 280",
-                "ja": "勢い 94 · 浪高 280"
+                "zh": "动量 85 · 浪高 131",
+                "en": "Momentum 85 · heat 131",
+                "ja": "勢い 85 · 浪高 131"
               }
             },
             {
@@ -70,9 +70,21 @@
             },
             {
               "label": {
-                "zh": "#5 forma：1.2MB 纯 Rust 无头 Blender，一天 6,223 stars",
-                "en": "#5 forma：1.2MB 纯 Rust 无头 Blender，一天 6,223 stars",
-                "ja": "#5 forma：1.2MB 纯 Rust 无头 Blender，一天 6,223 stars"
+                "zh": "#5 黄仁勋 / Nvidia 风波",
+                "en": "#5 黄仁勋 / Nvidia 风波",
+                "ja": "#5 黄仁勋 / Nvidia 风波"
+              },
+              "format": {
+                "zh": "动量 72 · 浪高 176",
+                "en": "Momentum 72 · heat 176",
+                "ja": "勢い 72 · 浪高 176"
+              }
+            },
+            {
+              "label": {
+                "zh": "#6 forma：1.2MB 纯 Rust 无头 Blender，一天 6,223 stars",
+                "en": "#6 forma：1.2MB 纯 Rust 无头 Blender，一天 6,223 stars",
+                "ja": "#6 forma：1.2MB 纯 Rust 无头 Blender，一天 6,223 stars"
               },
               "format": {
                 "zh": "动量 67 · 浪高 144",
@@ -82,9 +94,9 @@
             },
             {
               "label": {
-                "zh": "#6 GPT-6 Astra 主导标准模型格点证明：50 年难题出现新解法",
-                "en": "#6 GPT-6 Astra 主导标准模型格点证明：50 年难题出现新解法",
-                "ja": "#6 GPT-6 Astra 主导标准模型格点证明：50 年难题出现新解法"
+                "zh": "#7 GPT-6 Astra 主导标准模型格点证明：50 年难题出现新解法",
+                "en": "#7 GPT-6 Astra 主导标准模型格点证明：50 年难题出现新解法",
+                "ja": "#7 GPT-6 Astra 主导标准模型格点证明：50 年难题出现新解法"
               },
               "format": {
                 "zh": "动量 66 · 浪高 126",
@@ -94,26 +106,14 @@
             },
             {
               "label": {
-                "zh": "#7 黎曼猜想证明声称：无新决定性进展，降为关注",
-                "en": "#7 黎曼猜想证明声称：无新决定性进展，降为关注",
-                "ja": "#7 黎曼猜想证明声称：无新决定性进展，降为关注"
+                "zh": "#8 黎曼猜想证明声称：无新决定性进展，降为关注",
+                "en": "#8 黎曼猜想证明声称：无新决定性进展，降为关注",
+                "ja": "#8 黎曼猜想证明声称：无新决定性进展，降为关注"
               },
               "format": {
                 "zh": "动量 63 · 浪高 134",
                 "en": "Momentum 63 · heat 134",
                 "ja": "勢い 63 · 浪高 134"
-              }
-            },
-            {
-              "label": {
-                "zh": "#8 黄仁勋 / Nvidia 风波",
-                "en": "#8 黄仁勋 / Nvidia 风波",
-                "ja": "#8 黄仁勋 / Nvidia 风波"
-              },
-              "format": {
-                "zh": "动量 61 · 浪高 144",
-                "en": "Momentum 61 · heat 144",
-                "ja": "勢い 61 · 浪高 144"
               }
             },
             {
@@ -279,26 +279,26 @@
           "items": [
             {
               "label": {
-                "zh": "#1 Anthropic IPO",
-                "en": "#1 Anthropic IPO",
-                "ja": "#1 Anthropic IPO"
+                "zh": "#1 后量子加密：恐慌降温，比特币反弹破 $48,000；NSA 管制细节再发酵",
+                "en": "#1 后量子加密：恐慌降温，比特币反弹破 $48,000；NSA 管制细节再发酵",
+                "ja": "#1 后量子加密：恐慌降温，比特币反弹破 $48,000；NSA 管制细节再发酵"
               },
               "format": {
-                "zh": "动量 100 · 浪高 260",
-                "en": "Momentum 100 · heat 260",
-                "ja": "勢い 100 · 浪高 260"
+                "zh": "动量 93 · 浪高 204",
+                "en": "Momentum 93 · heat 204",
+                "ja": "勢い 93 · 浪高 204"
               }
             },
             {
               "label": {
-                "zh": "#2 后量子加密：联合声明继续发酵，Cloudflare 宣布 2027 年全面后量子化",
-                "en": "#2 后量子加密：联合声明继续发酵，Cloudflare 宣布 2027 年全面后量子化",
-                "ja": "#2 后量子加密：联合声明继续发酵，Cloudflare 宣布 2027 年全面后量子化"
+                "zh": "#2 Anthropic IPO",
+                "en": "#2 Anthropic IPO",
+                "ja": "#2 Anthropic IPO"
               },
               "format": {
-                "zh": "动量 94 · 浪高 280",
-                "en": "Momentum 94 · heat 280",
-                "ja": "勢い 94 · 浪高 280"
+                "zh": "动量 85 · 浪高 131",
+                "en": "Momentum 85 · heat 131",
+                "ja": "勢い 85 · 浪高 131"
               }
             },
             {
@@ -327,9 +327,21 @@
             },
             {
               "label": {
-                "zh": "#5 forma：1.2MB 纯 Rust 无头 Blender，一天 6,223 stars",
-                "en": "#5 forma：1.2MB 纯 Rust 无头 Blender，一天 6,223 stars",
-                "ja": "#5 forma：1.2MB 纯 Rust 无头 Blender，一天 6,223 stars"
+                "zh": "#5 黄仁勋 / Nvidia 风波",
+                "en": "#5 黄仁勋 / Nvidia 风波",
+                "ja": "#5 黄仁勋 / Nvidia 风波"
+              },
+              "format": {
+                "zh": "动量 72 · 浪高 176",
+                "en": "Momentum 72 · heat 176",
+                "ja": "勢い 72 · 浪高 176"
+              }
+            },
+            {
+              "label": {
+                "zh": "#6 forma：1.2MB 纯 Rust 无头 Blender，一天 6,223 stars",
+                "en": "#6 forma：1.2MB 纯 Rust 无头 Blender，一天 6,223 stars",
+                "ja": "#6 forma：1.2MB 纯 Rust 无头 Blender，一天 6,223 stars"
               },
               "format": {
                 "zh": "动量 67 · 浪高 144",
@@ -339,9 +351,9 @@
             },
             {
               "label": {
-                "zh": "#6 GPT-6 Astra 主导标准模型格点证明：50 年难题出现新解法",
-                "en": "#6 GPT-6 Astra 主导标准模型格点证明：50 年难题出现新解法",
-                "ja": "#6 GPT-6 Astra 主导标准模型格点证明：50 年难题出现新解法"
+                "zh": "#7 GPT-6 Astra 主导标准模型格点证明：50 年难题出现新解法",
+                "en": "#7 GPT-6 Astra 主导标准模型格点证明：50 年难题出现新解法",
+                "ja": "#7 GPT-6 Astra 主导标准模型格点证明：50 年难题出现新解法"
               },
               "format": {
                 "zh": "动量 66 · 浪高 126",
@@ -351,26 +363,14 @@
             },
             {
               "label": {
-                "zh": "#7 黎曼猜想证明声称：无新决定性进展，降为关注",
-                "en": "#7 黎曼猜想证明声称：无新决定性进展，降为关注",
-                "ja": "#7 黎曼猜想证明声称：无新决定性进展，降为关注"
+                "zh": "#8 黎曼猜想证明声称：无新决定性进展，降为关注",
+                "en": "#8 黎曼猜想证明声称：无新决定性进展，降为关注",
+                "ja": "#8 黎曼猜想证明声称：无新决定性进展，降为关注"
               },
               "format": {
                 "zh": "动量 63 · 浪高 134",
                 "en": "Momentum 63 · heat 134",
                 "ja": "勢い 63 · 浪高 134"
-              }
-            },
-            {
-              "label": {
-                "zh": "#8 黄仁勋 / Nvidia 风波",
-                "en": "#8 黄仁勋 / Nvidia 风波",
-                "ja": "#8 黄仁勋 / Nvidia 风波"
-              },
-              "format": {
-                "zh": "动量 61 · 浪高 144",
-                "en": "Momentum 61 · heat 144",
-                "ja": "勢い 61 · 浪高 144"
               }
             },
             {
@@ -536,26 +536,26 @@
           "items": [
             {
               "label": {
-                "zh": "#1 Anthropic IPO",
-                "en": "#1 Anthropic IPO",
-                "ja": "#1 Anthropic IPO"
+                "zh": "#1 后量子加密：恐慌降温，比特币反弹破 $48,000；NSA 管制细节再发酵",
+                "en": "#1 后量子加密：恐慌降温，比特币反弹破 $48,000；NSA 管制细节再发酵",
+                "ja": "#1 后量子加密：恐慌降温，比特币反弹破 $48,000；NSA 管制细节再发酵"
               },
               "format": {
-                "zh": "动量 100 · 浪高 260",
-                "en": "Momentum 100 · heat 260",
-                "ja": "勢い 100 · 浪高 260"
+                "zh": "动量 93 · 浪高 204",
+                "en": "Momentum 93 · heat 204",
+                "ja": "勢い 93 · 浪高 204"
               }
             },
             {
               "label": {
-                "zh": "#2 后量子加密：联合声明继续发酵，Cloudflare 宣布 2027 年全面后量子化",
-                "en": "#2 后量子加密：联合声明继续发酵，Cloudflare 宣布 2027 年全面后量子化",
-                "ja": "#2 后量子加密：联合声明继续发酵，Cloudflare 宣布 2027 年全面后量子化"
+                "zh": "#2 Anthropic IPO",
+                "en": "#2 Anthropic IPO",
+                "ja": "#2 Anthropic IPO"
               },
               "format": {
-                "zh": "动量 94 · 浪高 280",
-                "en": "Momentum 94 · heat 280",
-                "ja": "勢い 94 · 浪高 280"
+                "zh": "动量 85 · 浪高 131",
+                "en": "Momentum 85 · heat 131",
+                "ja": "勢い 85 · 浪高 131"
               }
             },
             {
@@ -584,9 +584,21 @@
             },
             {
               "label": {
-                "zh": "#5 forma：1.2MB 纯 Rust 无头 Blender，一天 6,223 stars",
-                "en": "#5 forma：1.2MB 纯 Rust 无头 Blender，一天 6,223 stars",
-                "ja": "#5 forma：1.2MB 纯 Rust 无头 Blender，一天 6,223 stars"
+                "zh": "#5 黄仁勋 / Nvidia 风波",
+                "en": "#5 黄仁勋 / Nvidia 风波",
+                "ja": "#5 黄仁勋 / Nvidia 风波"
+              },
+              "format": {
+                "zh": "动量 72 · 浪高 176",
+                "en": "Momentum 72 · heat 176",
+                "ja": "勢い 72 · 浪高 176"
+              }
+            },
+            {
+              "label": {
+                "zh": "#6 forma：1.2MB 纯 Rust 无头 Blender，一天 6,223 stars",
+                "en": "#6 forma：1.2MB 纯 Rust 无头 Blender，一天 6,223 stars",
+                "ja": "#6 forma：1.2MB 纯 Rust 无头 Blender，一天 6,223 stars"
               },
               "format": {
                 "zh": "动量 67 · 浪高 144",
@@ -596,9 +608,9 @@
             },
             {
               "label": {
-                "zh": "#6 GPT-6 Astra 主导标准模型格点证明：50 年难题出现新解法",
-                "en": "#6 GPT-6 Astra 主导标准模型格点证明：50 年难题出现新解法",
-                "ja": "#6 GPT-6 Astra 主导标准模型格点证明：50 年难题出现新解法"
+                "zh": "#7 GPT-6 Astra 主导标准模型格点证明：50 年难题出现新解法",
+                "en": "#7 GPT-6 Astra 主导标准模型格点证明：50 年难题出现新解法",
+                "ja": "#7 GPT-6 Astra 主导标准模型格点证明：50 年难题出现新解法"
               },
               "format": {
                 "zh": "动量 66 · 浪高 126",
@@ -608,26 +620,14 @@
             },
             {
               "label": {
-                "zh": "#7 黎曼猜想证明声称：无新决定性进展，降为关注",
-                "en": "#7 黎曼猜想证明声称：无新决定性进展，降为关注",
-                "ja": "#7 黎曼猜想证明声称：无新决定性进展，降为关注"
+                "zh": "#8 黎曼猜想证明声称：无新决定性进展，降为关注",
+                "en": "#8 黎曼猜想证明声称：无新决定性进展，降为关注",
+                "ja": "#8 黎曼猜想证明声称：无新决定性进展，降为关注"
               },
               "format": {
                 "zh": "动量 63 · 浪高 134",
                 "en": "Momentum 63 · heat 134",
                 "ja": "勢い 63 · 浪高 134"
-              }
-            },
-            {
-              "label": {
-                "zh": "#8 黄仁勋 / Nvidia 风波",
-                "en": "#8 黄仁勋 / Nvidia 风波",
-                "ja": "#8 黄仁勋 / Nvidia 风波"
-              },
-              "format": {
-                "zh": "动量 61 · 浪高 144",
-                "en": "Momentum 61 · heat 144",
-                "ja": "勢い 61 · 浪高 144"
               }
             },
             {

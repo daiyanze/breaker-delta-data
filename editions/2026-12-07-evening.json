@@ -1,0 +1,273 @@
+{
+  "date": "2026-12-07",
+  "items": [
+    {
+      "action": "写 tweet：恐慌降温不等于风险解除——区分“市场回稳”与“管制落地”，提醒读者 NSA 拟议管制仍未成定局。",
+      "body": "联合声明降温后市场回稳：CNBC 12 月 7 日称比特币反弹破 $48,000——12 月 5 日盘中最低 $40,833，12 月 6 日约 $43,978；路透与《华尔街日报》同日报比特币企稳，但警告 AI 风险担忧仍在。管制线继续发酵：Axios 12 月 6 日披露 NSA 内部紧急行动的细节；CNBC 称 OpenAI 与 Anthropic 正加速防范加密攻击的措施；两家此前已联合声明，新发现的加密弱点“不是迫在眉睫的威胁”。仍无公开证据显示比特币加密已被攻破。",
+      "i18n": {
+        "en": {
+          "action": "Write a tweet: cooler panic is not the same as the risk being gone — separate \"the market steadied\" from \"the rules landed\", and remind readers the NSA's proposed curbs are not settled.",
+          "body": "Markets steadied after the joint statement calmed things down: CNBC reported on December 7 that Bitcoin rebounded past $48,000 — after an intraday low of $40,833 on December 5 and about $43,978 on December 6; Reuters and The Wall Street Journal also reported Bitcoin steadying on the same day, while warning worries about AI risks persist. The regulatory thread keeps spreading: Axios disclosed details of the NSA's internal scramble on December 6, and CNBC reports OpenAI and Anthropic are speeding up measures to guard against cryptography attacks; the two firms had already said jointly that the newly found cryptography weaknesses are \"not an immediate threat\". There is still no public evidence that Bitcoin's encryption has been broken.",
+          "title": "Post-quantum crypto: panic cools as Bitcoin rebounds past $48,000; NSA curb details keep spreading"
+        },
+        "ja": {
+          "action": "ツイートを書く：パニックの沈静化はリスクの消滅ではない——「市場が落ち着いた」ことと「規制が決まった」ことは別だと分け、NSAの規制案はまだ決定ではないと読者に注意すること。",
+          "body": "共同声明で沈静化した後、市場は落ち着きを取り戻した。CNBCは12月7日、ビットコインが4万8,000ドル超に反発したと報じた——12月5日の日中安値は4万833ドル、12月6日は約4万3,978ドル。ロイターとウォール・ストリート・ジャーナルも同日、ビットコインが落ち着いたと報じつつ、AIリスクへの懸念は残ると警告した。規制をめぐる動きも広がっている。Axiosは12月6日、NSA内部の緊急対応の詳細を明らかにし、CNBCはOpenAIとAnthropicが暗号攻撃への対策を加速していると伝えた。両社はすでに共同で、新たに見つかった暗号の弱点は「差し迫った脅威ではない」と述べている。ビットコインの暗号が破られたという公開の証拠は依然としてない。",
+          "title": "ポスト量子暗号：パニック沈静化、ビットコインは4万8,000ドル超に反発。NSA規制の詳細も拡散"
+        }
+      },
+      "is_new": false,
+      "level": "must",
+      "links": [
+        "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+        "https://openai.com/index/joint-statement-recent-advances-cryptography",
+        "https://www.anthropic.com/news/joint-statement-cryptography"
+      ],
+      "sources": [
+        "CNBC",
+        "Reuters",
+        "The Wall Street Journal",
+        "Axios",
+        "OpenAI",
+        "Anthropic"
+      ],
+      "title": "后量子加密：恐慌降温，比特币反弹破 $48,000；NSA 管制细节再发酵",
+      "plugins": {
+        "momentum": {
+          "score": 93
+        }
+      }
+    },
+    {
+      "action": "深入研究：本地部署生态已成型，可写一篇“Qwen4-35B 家用机实测汇总”；或等 Qwen4-27B。",
+      "body": "HF likes 5,761→6,043，仍居热榜第 1；下载 102,783 未动；unsloth GGUF 下载 1,124 万。X 用户 Adam Karvonen 称：Artificial Analysis 65 分，超过 ChatGPT 免费版 GPT-6-Luna 的 62 分；Mac 本地约 50 tokens/秒。r/LocalLLaMA 实测持续：有用户称单张 RTX 3090 一次做出两周未成的数据库设计，也有“Underwhelmed”唱反调帖称非英文输出弱、会循环。社区共识仍是并行干活快、推理仍弱。",
+      "i18n": {
+        "en": {
+          "action": "Dig deeper: the local-deployment ecosystem has taken shape — worth a roundup of \"Qwen4-35B tested on home hardware\"; or wait for Qwen4-27B.",
+          "body": "Hugging Face likes rose from 5,761 to 6,043, still No. 1 on the trending list; downloads were flat at 102,783, and Unsloth GGUF downloads stand at 11.24 million. X user Adam Karvonen reports an Artificial Analysis score of 65, above the 62 of ChatGPT's free-tier GPT-6-Luna, and about 50 tokens per second running locally on a Mac. r/LocalLLaMA testing continues: one user says a single RTX 3090 produced in one shot a database design that took two weeks with frontier models, while an \"Underwhelmed\" counter-thread says non-English output is weak and it loops. The community consensus is unchanged: fast at parallel work, still weak at reasoning.",
+          "title": "Qwen4-35B-A3B: HF likes pass 6,000, still No. 1; Artificial Analysis 65 beats ChatGPT's free tier"
+        },
+        "ja": {
+          "action": "深掘りする：ローカル実行のエコシステムが整ってきた。「Qwen4-35Bを自宅マシンで実測まとめ」の記事にする価値がある。あるいはQwen4-27Bを待つ。",
+          "body": "Hugging Faceのいいねは5,761から6,043に増え、トレンド1位を維持。ダウンロードは102,783で横ばい、Unsloth GGUFのダウンロードは1,124万。XユーザーのAdam Karvonen氏によると、Artificial Analysisは65点で、ChatGPT無料版GPT-6-Lunaの62点を上回り、Macローカルで約50トークン/秒で動作するという。r/LocalLLaMAでの実測も続く。RTX 3090 1枚で、フロンティアモデルで2週間かかったデータベース設計を一発で出したというユーザーもいれば、「Underwhelmed（期待外れ）」という反論スレでは非英語出力が弱くループするとの声もある。コミュニティの共通見解は変わらない。「並列作業は速いが、推論はまだ弱い」。",
+          "title": "Qwen4-35B-A3B：HFでいいね6,000超、依然1位。AA 65点でChatGPT無料版を上回る"
+        }
+      },
+      "is_new": false,
+      "level": "must",
+      "links": [
+        "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+        "https://tiwen.com/news/en/tech/qwen4-35b-chatgpt.html"
+      ],
+      "sources": [
+        "Hugging Face",
+        "X",
+        "Reddit"
+      ],
+      "title": "Qwen4-35B-A3B：HF likes 破 6,000，仍居热榜第 1；AA 65 分超 ChatGPT 免费版",
+      "plugins": {
+        "momentum": {
+          "score": 41
+        }
+      }
+    },
+    {
+      "action": "写 tweet / 深入研究：这是黄仁勋事件的新转折——焦点从“黄仁勋是否知情”转向“商务部是否压案”；注意 CBS 信源为四名知情人士，Lutnick 发言人否认干预。",
+      "body": "CBS 12 月 3 日独家：商务部长 Lutnick 及副手 Jeffrey Kessler 压下 50–60 起涉嫌向中国走私 Nvidia 芯片的调查，商务部产业安全局（BIS）调查员转交线索给 FBI——出口管制案通常由 BIS 自办，转交 FBI 极不寻常。涉案包括新加坡 Megaspeed（前 CEO Alice Huang 被指中国情报人员），该公司 11 月已被列入出口黑名单。HN 主帖 634 分/356 评。参议院银行委员会已投票：Lutnick 若缺席 12 月 17 日听证即发传票；共和党参议员 Thom Tillis 称其“需要下台”；众议员 Raskin 承诺明年 1 月接管众议院后展开调查。司法部长 Todd Blanche 12 月 6 日称 Nvidia 未犯罪；彭博称全球股市因 Nvidia 危机下跌。下一节点仍是 12 月 9 日补交 10-Q 与 12 月 17 日听证。",
+      "i18n": {
+        "en": {
+          "action": "Write a tweet / dig deeper: this is the new turn in the Huang story — the focus shifts from \"did Huang know\" to \"did Commerce bury the cases\"; note CBS cites four people familiar with the matter, and Lutnick's spokesman denies interference.",
+          "body": "A CBS News exclusive on December 3: Commerce Secretary Howard Lutnick and his deputy Jeffrey Kessler stalled 50–60 investigations into suspected smuggling of Nvidia chips to China, and Bureau of Industry and Security (BIS) investigators routed leads to the FBI — export-control cases are normally handled by BIS itself, so an FBI handoff is highly unusual. The cases include Singapore-based Megaspeed (former CEO Alice Huang is described as a suspected Chinese intelligence asset); the company was added to the export blacklist in November. The Hacker News thread reached 634 points and 356 comments. The Senate Banking Committee has voted to subpoena Lutnick if he skips the December 17 hearing; Republican Senator Thom Tillis said he \"needs to go\", and Representative Jamie Raskin promised an investigation once Democrats take the House in January. Attorney General Todd Blanche said on December 6 that Nvidia committed no crimes, and Bloomberg reports global stocks sliding as the Nvidia crisis deepens. The next dated nodes remain the 10-Q filing due December 9 and the December 17 hearing.",
+          "title": "Jensen Huang / Nvidia: Lutnick said to have stalled 50–60 chip-smuggling probes; investigators routed cases to the FBI"
+        },
+        "ja": {
+          "action": "ツイートを書く／深掘りする：フアン騒動の新たな転換点——焦点は「フアン氏が知っていたか」から「商務省が捜査を握りつぶしたか」へ。CBSの情報源は事情に詳しい4人で、ラトニック氏の報道官は介入を否定していると注意すること。",
+          "body": "CBSニュースが12月3日に独占報道。商務長官ハワード・ラトニック氏と副官ジェフリー・ケスラー氏が、中国へのNVIDIAチップ密輸をめぐる捜査50～60件を止め、商務省産業安全保障局（BIS）の捜査員が手がかりをFBIに回したという。輸出管理の案件は通常BISが自前で処理するため、FBIへの回付は極めて異例だ。対象にはシンガポールのMegaspeed（前CEOのアリス・フアン氏は中国の情報関係者とされる）が含まれ、同社は11月に輸出ブラックリスト入りした。Hacker Newsのスレッドは634ポイント／356コメントに達した。上院銀行委員会は、ラトニック氏が12月17日の公聴会を欠席すれば召喚状を出すと投票済み。共和党のトム・ティリス上院議員は同氏が「辞めるべきだ」と述べ、ラスキン下院議員は来年1月に民主党が下院を握れば調査すると約束した。ブランシュ司法長官は12月6日、NVIDIAに犯罪はないと述べた。ブルームバーグはNVIDIA危機の深刻化で世界株が下落していると報じた。次の日程は変わらず、12月9日の10-Q提出期限と12月17日の公聴会だ。",
+          "title": "フアン／NVIDIA：ラトニック長官がチップ密輸捜査50～60件を止め、捜査員はFBIへ回付"
+        }
+      },
+      "is_new": false,
+      "level": "must",
+      "links": [
+        "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
+        "https://stockanalysis.com/news/lutnick-stalled-nvidia-chip-smuggling-probes/"
+      ],
+      "sources": [
+        "CBS News",
+        "Hacker News",
+        "The New Republic",
+        "TechCrunch",
+        "Bloomberg"
+      ],
+      "title": "黄仁勋/Nvidia：Lutnick 被曝压下 50–60 起芯片走私调查，调查员转交 FBI",
+      "plugins": {
+        "momentum": {
+          "score": 72
+        },
+        "tickers": {
+          "entities": [
+            {
+              "type": "ticker",
+              "name": "NVDA"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "action": "写 tweet：vibe-coding 从“人人都能做应用”到第一家明星项目出清——1 亿美元估值、150 万用户仍敌不过留存与成本；可对照 Lovable/Replit 的收入数字写一篇洗牌观察。",
+      "body": "TechCrunch 12 月 6 日：旧金山 vibe-coding 创业公司 Anything 关闭 AI 应用搭建器——去年 9 月刚以 1 亿美元估值融 1,100 万美元（Footwork、Uncork Capital、Bessemer、M13），自称上线两周即达 200 万美元年化收入、150 万搭建者。时间表：编辑器 12 月 11 日停用，托管 2027 年 1 月 4 日下线，3 月 4 日前须导出迁移，否则代码与数据库永久删除；官网建议用户迁往竞争对手 Replit。8 月推出的 agent 平台 Skydive 同步关停。公司未说明关停原因，创始人与投资方未回应置评。Lovable 已称年化收入 1 亿美元，Replit 不到一年从 280 万美元涨到 1.5 亿美元——洗牌已开始。",
+      "i18n": {
+        "en": {
+          "action": "Write a tweet: vibe-coding has gone from \"anyone can build an app\" to its first star project exiting — a $100 million valuation and 1.5 million users still lost to retention and costs; a shakeout observation set against Lovable's and Replit's revenue numbers would work.",
+          "body": "TechCrunch reported on December 6 that San Francisco vibe-coding startup Anything is shutting down its AI app builder — just over a year after raising $11 million at a $100 million valuation (Footwork, Uncork Capital, Bessemer, M13), claiming a $2 million annualized run rate within two weeks of launch and 1.5 million builders. The timeline: the editor goes dark on December 11, hosting ends January 4, 2027, and users must export or migrate by March 4 or their code and databases will be permanently deleted; the company's site points users to rival Replit. Skydive, the agent platform it launched in August, is shutting down too. The company gave no reason for the shutdown, and the founders and investors did not respond to requests for comment. Lovable reports $100 million in annualized revenue and Replit grew from $2.8 million to $150 million in under a year — the shakeout has begun.",
+          "title": "Anything shuts down its AI app builder — the first star vibe-coding project exits"
+        },
+        "ja": {
+          "action": "ツイートを書く：バイブコーディングは「誰でもアプリを作れる」から初のスター案件の撤退へ——1億ドルの評価額と150万人のユーザーでも定着とコストには勝てなかった。LovableとReplitの収益数字と並べた淘汰の観察記事にできる。",
+          "body": "TechCrunchが12月6日に報道。サンフランシスコのバイブコーディング企業AnythingがAIアプリビルダーを終了する——昨年9月に1億ドルの評価額で1,100万ドルを調達したばかり（Footwork、Uncork Capital、Bessemer、M13）。同社は公開から2週間で年換算200万ドルの収益、150万人のビルダーをうたっていた。日程はこうだ。エディタは12月11日に停止、ホスティングは2027年1月4日に終了、3月4日までにエクスポートか移行を済ませなければコードとデータベースは永久に削除される。同社のサイトは競合のReplitへの移行を案内している。8月に公開したエージェント基盤Skydiveも同時に終了する。終了の理由は示されず、創業者と投資家は取材に応じなかった。Lovableは年換算1億ドルの収益をうたい、Replitは1年足らずで280万ドルから1億5,000万ドルに伸びた——淘汰が始まった。",
+          "title": "AnythingがAIアプリビルダーを終了。バイブコーディング初のスター案件が撤退"
+        }
+      },
+      "is_new": true,
+      "level": "watch",
+      "links": [
+        "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/"
+      ],
+      "sources": [
+        "TechCrunch"
+      ],
+      "title": "Anything 关停 AI 应用搭建器，vibe-coding 首起明星项目出清",
+      "plugins": {
+        "momentum": {
+          "score": 31
+        }
+      }
+    },
+    {
+      "action": "仅记录：检查自己的 /config 设置；可写一条提醒向 tweet——重点是“默认开启 + 发送流程曾有歧义”，不是 token 成本（不到 1 美分）。",
+      "body": "X 开发者 @game00dev 12 月 6 日发帖：Claude Code 默认开启“Claude-drafted feedback”——工具反复失败、无法完成请求或出错时，Claude 自动起草一份反馈报告排队待发，用的还是用户自己的 token。功能属实：2026 年 8 月底随 Claude Code v2.1.238 上线；草稿存在本地 ~/.claude/feedback/drafts/，不经用户确认不发送；每份草稿几百 tokens，按 Opus 5.5 定价不到 1 美分；可在 /config 关掉或设静默。争议在发送环节：9 月曾有 GitHub 投诉称按一下数字键就发出，现文档要求按两次 2；已发送报告保留 5 年。HN 376 分/103 评，Notebookcheck 12 月 7 日跟进。",
+      "i18n": {
+        "en": {
+          "action": "Just note it: check your own /config setting; a reminder tweet could work — the point is \"on by default, and the send flow was once ambiguous\", not the token cost (under a cent).",
+          "body": "X developer @game00dev posted on December 6 that Claude Code's \"Claude-drafted feedback\" is on by default — when tools keep failing, a request cannot be completed, or a mistake occurs, Claude automatically drafts a feedback report and queues it, using the user's own tokens. The feature is real: it shipped with Claude Code v2.1.238 in late August 2026; drafts are stored locally in ~/.claude/feedback/drafts/ and nothing is sent without the user's confirmation; each draft costs a few hundred tokens, under a cent at Opus 5.5 rates; drafting can be turned off or set to quiet in /config. The dispute is over sending: a September GitHub complaint said one number-key press could send a draft, and the docs now require pressing 2 twice; sent reports are retained for five years. Hacker News: 376 points and 103 comments; Notebookcheck followed up on December 7.",
+          "title": "Claude Code drafts feedback reports to Anthropic on your tokens by default"
+        },
+        "ja": {
+          "action": "記録のみ：自分の/config設定を確認すること。注意喚起のツイートにするなら、焦点は「既定でオン＋送信フローにかつて曖昧さがあった」ことで、トークンコスト（1セント未満）ではない。",
+          "body": "Xの開発者@game00dev氏が12月6日に投稿。Claude Codeの「Claude-drafted feedback」は既定でオン——ツールが繰り返し失敗したり、要求を完了できなかったり、ミスが起きたりすると、Claudeが自動でフィードバック報告書の下書きを作って待機させ、使うのはユーザーのトークンだという。機能は実在する。2026年8月末のClaude Code v2.1.238で登場。下書きはローカルの~/.claude/feedback/drafts/に保存され、ユーザーの確認なしに送信されることはない。1件あたり数百トークンで、Opus 5.5の料金なら1セント未満。/configで無効化も静音化もできる。論点は送信の流れだ。9月には数字キーを1回押すだけで送信されるというGitHubの苦情があり、現在のドキュメントでは2を2回押すことになっている。送信済みの報告は5年間保存される。Hacker Newsは376ポイント／103コメント、Notebookcheckが12月7日に追った。",
+          "title": "Claude Code、Anthropicへのフィードバック下書きをユーザーのトークンで既定で作成"
+        }
+      },
+      "is_new": true,
+      "level": "watch",
+      "links": [
+        "https://twitter.com/game00dev/status/2129709935953076495",
+        "https://www.notebookcheck.net/Claude-Code-is-spending-your-tokens-writing-bug-reports-about-itself-and-it-s-on-by-default.1470412.0.html"
+      ],
+      "sources": [
+        "X",
+        "Hacker News",
+        "Notebookcheck"
+      ],
+      "title": "Claude Code 默认用用户 token 起草给 Anthropic 的反馈报告",
+      "plugins": {
+        "momentum": {
+          "score": 85
+        }
+      }
+    },
+    {
+      "action": "仅记录：兼容层成簇爆发值得记一笔；若下期出现媒体或 Reddit 跟进再升级。",
+      "body": "larpcity/larp：GitHub 7,082 stars，上线仅 2 天（早报 5,295 stars，1 天），当日涨幅第 1、约日增 3,699。这是 VIctory 兼容层的社区 fork：用自备游戏文件在 Windows 上原生运行 Xbox Series 游戏，D3D12 翻译，不含游戏文件。不是孤例：同类兼容层扎堆上榜——ivall/xcl 9,080 stars、Darner 1,998、XSEmu 1,655、foxhound。仍为 GitHub 单源，未经独立验证。",
+      "i18n": {
+        "en": {
+          "action": "Just note it: a cluster of compatibility layers breaking out at once is worth one line; upgrade it if media or Reddit pick it up next edition.",
+          "body": "larpcity/larp has 7,082 stars on GitHub after just 2 days (5,295 stars in 1 day this morning), the fastest riser of the day at about 3,699 new stars a day. It is a community fork of the VIctory compatibility layer: it runs Xbox Series games natively on Windows from files the user supplies, translating D3D12, and contains no game files. It is not alone — similar compatibility layers are clustering on the charts: ivall/xcl at 9,080 stars, Darner at 1,998, XSEmu at 1,655, plus foxhound. Still a GitHub-only signal, not independently verified.",
+          "title": "larp: Xbox Series compatibility layer hits 7,000+ stars in 2 days as compat layers cluster"
+        },
+        "ja": {
+          "action": "記録のみ：互換レイヤーの集団急騰は一行メモに値する。次回メディアやRedditが取り上げれば格上げする。",
+          "body": "larpcity/larpはGitHubで2日にして7,082スター（今朝は1日で5,295スター）。当日上昇幅は1位で、1日あたり約3,699スター増えている。VIctory互換レイヤーのコミュニティフォークで、ユーザーが用意したゲームファイルを使い、Xbox SeriesのゲームをWindows上でネイティブ実行する。D3D12を翻訳し、ゲームファイル自体は含まない。単発ではない。同種の互換レイヤーが集団で上位に並んでいる——ivall/xclは9,080スター、Darnerは1,998、XSEmuは1,655、foxhoundも。依然としてGitHubのみのシグナルで、独立した検証はない。",
+          "title": "larp：Xbox Series互換レイヤーが2日で7,000スター超。互換レイヤーが集団で急騰"
+        }
+      },
+      "is_new": false,
+      "level": "watch",
+      "links": [
+        "https://github.com/larpcity/larp"
+      ],
+      "sources": [
+        "GitHub"
+      ],
+      "title": "larp：Xbox Series 兼容层 2 天 7,000+ stars，兼容层扎堆爆发",
+      "plugins": {
+        "momentum": {
+          "score": 31
+        }
+      }
+    },
+    {
+      "action": "仅记录：做 AI 产品界面时可对照自查。",
+      "body": "Simon Willison 12 月 7 日博文登 HN 首页 930 分/309 评：列举 LLM 应用常见的 UI 坏味道及规避办法。单源。",
+      "i18n": {
+        "en": {
+          "action": "Just note it: a checklist to check your own AI product UI against.",
+          "body": "Simon Willison's December 7 post reached the Hacker News front page at 930 points and 309 comments, listing common UI smells in LLM apps and how to avoid them. Single source.",
+          "title": "\"LLM UI smells\": 930 points on HN as Simon Willison lists LLM-app UI anti-patterns"
+        },
+        "ja": {
+          "action": "記録のみ：自分のAIプロダクトのUIを照らし合わせて確認するのに使える。",
+          "body": "Simon Willison氏の12月7日の記事がHacker Newsのトップに上がり930ポイント／309コメント。LLMアプリによくあるUIの悪臭とその回避法を列挙している。単一ソース。",
+          "title": "「LLM UI smells」：HNで930ポイント。Simon Willison氏がLLMアプリのUIアンチパターンを列挙"
+        }
+      },
+      "is_new": true,
+      "level": "echo",
+      "links": [
+        "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
+        "https://news.ycombinator.com/item?id=50783703"
+      ],
+      "sources": [
+        "Hacker News",
+        "Simon Willison"
+      ],
+      "title": "LLM UI smells：HN 930 分，Simon Willison 论 LLM 应用的 UI 反模式",
+      "plugins": {
+        "momentum": {
+          "score": 36
+        }
+      }
+    },
+    {
+      "action": "仅记录。",
+      "body": "r/LocalLLaMA 热帖：Mallard 1.0（9B/27B），号称 KV 缓存比 Qwen 少 5.2 倍、同等性能。单源，未验证。",
+      "i18n": {
+        "en": {
+          "action": "Just note it.",
+          "body": "A hot thread on r/LocalLLaMA: Mallard 1.0 (9B/27B), claiming 5.2x less KV cache than Qwen at the same performance. Single source, unverified.",
+          "title": "Mallard 1.0: a new face on r/LocalLLaMA, claiming 5.2x less KV cache than Qwen"
+        },
+        "ja": {
+          "action": "記録のみ。",
+          "body": "r/LocalLLaMAの注目スレッド。Mallard 1.0（9B/27B）は、Qwenと同等の性能でKVキャッシュが5.2倍少ないとしている。単一ソース、未検証。",
+          "title": "Mallard 1.0：r/LocalLLaMAの新顔。Qwen比5.2倍少ないKVキャッシュをうたう"
+        }
+      },
+      "is_new": true,
+      "level": "echo",
+      "links": [
+        "https://www.bitdoze.com/news/2026-12-06/"
+      ],
+      "sources": [
+        "Reddit"
+      ],
+      "title": "Mallard 1.0：r/LocalLLaMA 新面孔，号称 KV 缓存比 Qwen 少 5.2 倍",
+      "plugins": {
+        "momentum": {
+          "score": 31
+        }
+      }
+    }
+  ]
+}

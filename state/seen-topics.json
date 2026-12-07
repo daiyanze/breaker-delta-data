@@ -3232,7 +3232,7 @@
     {
       "name": "黄仁勋复职",
       "first_seen": "2026-11-24",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-07",
       "sources": [
         "Hacker News",
         "CNBC",
@@ -3269,7 +3269,9 @@
         "Wikipedia",
         "Wired",
         "Ars Technica",
-        "SEC"
+        "SEC",
+        "CBS News",
+        "The New Republic"
       ],
       "history": [
         {
@@ -3338,6 +3340,10 @@
         },
         {
           "date": "2026-12-06",
+          "grade": "must"
+        },
+        {
+          "date": "2026-12-07",
           "grade": "must"
         }
       ],
@@ -5088,7 +5094,7 @@
     {
       "name": "Anthropic 暂停前沿模型发布 + 后量子加密公告将至",
       "first_seen": "2026-11-30",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-07",
       "sources": [
         "Reuters",
         "Anthropic 官方博客",
@@ -5116,7 +5122,8 @@
         "CNBC",
         "Mozilla",
         "Axios",
-        "The Guardian"
+        "The Guardian",
+        "The Wall Street Journal"
       ],
       "history": [
         {
@@ -5161,6 +5168,10 @@
         },
         {
           "date": "2026-12-06",
+          "grade": "must"
+        },
+        {
+          "date": "2026-12-07",
           "grade": "must"
         }
       ],
@@ -6203,7 +6214,7 @@
     {
       "name": "Qwen4-35B-A3B",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-07",
       "sources": [
         "Hugging Face",
         "Hacker News",
@@ -6239,6 +6250,10 @@
         },
         {
           "date": "2026-12-06",
+          "grade": "must"
+        },
+        {
+          "date": "2026-12-07",
           "grade": "must"
         }
       ],
@@ -6732,7 +6747,7 @@
     {
       "name": "larp",
       "first_seen": "2026-12-06",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-07",
       "sources": [
         "GitHub"
       ],
@@ -6740,6 +6755,10 @@
         {
           "date": "2026-12-06",
           "grade": "echo"
+        },
+        {
+          "date": "2026-12-07",
+          "grade": "watch"
         }
       ],
       "review": {
@@ -6747,6 +6766,88 @@
         "result": null,
         "checked_on": null,
         "_first_seen": "2026-12-06"
+      }
+    },
+    {
+      "name": "Anything 关停 AI 应用搭建器",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07",
+      "sources": [
+        "TechCrunch"
+      ],
+      "history": [
+        {
+          "date": "2026-12-07",
+          "grade": "watch"
+        }
+      ],
+      "review": {
+        "due": null,
+        "result": null,
+        "checked_on": null,
+        "_first_seen": "2026-12-07"
+      }
+    },
+    {
+      "name": "Claude Code 默认用用户 token 起草反馈报告",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07",
+      "sources": [
+        "X",
+        "Hacker News",
+        "Notebookcheck"
+      ],
+      "history": [
+        {
+          "date": "2026-12-07",
+          "grade": "watch"
+        }
+      ],
+      "review": {
+        "due": null,
+        "result": null,
+        "checked_on": null,
+        "_first_seen": "2026-12-07"
+      }
+    },
+    {
+      "name": "LLM UI smells",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07",
+      "sources": [
+        "Hacker News"
+      ],
+      "history": [
+        {
+          "date": "2026-12-07",
+          "grade": "echo"
+        }
+      ],
+      "review": {
+        "due": null,
+        "result": null,
+        "checked_on": null,
+        "_first_seen": "2026-12-07"
+      }
+    },
+    {
+      "name": "Mallard 1.0",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07",
+      "sources": [
+        "Reddit"
+      ],
+      "history": [
+        {
+          "date": "2026-12-07",
+          "grade": "echo"
+        }
+      ],
+      "review": {
+        "due": null,
+        "result": null,
+        "checked_on": null,
+        "_first_seen": "2026-12-07"
       }
     }
   ]
