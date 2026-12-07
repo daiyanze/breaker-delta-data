@@ -5173,6 +5173,10 @@
         {
           "date": "2026-12-07",
           "grade": "must"
+        },
+        {
+          "date": "2026-12-07",
+          "grade": "must"
         }
       ],
       "review": {
@@ -5991,7 +5995,7 @@
     {
       "name": "forma 纯 Rust 无头 Blender",
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-07",
       "sources": [
         "GitHub",
         "Draftship",
@@ -6024,6 +6028,10 @@
         },
         {
           "date": "2026-12-06",
+          "grade": "watch"
+        },
+        {
+          "date": "2026-12-07",
           "grade": "watch"
         }
       ],
@@ -6250,6 +6258,10 @@
         },
         {
           "date": "2026-12-06",
+          "grade": "must"
+        },
+        {
+          "date": "2026-12-07",
           "grade": "must"
         },
         {
@@ -6836,6 +6848,115 @@
       "last_seen": "2026-12-07",
       "sources": [
         "Reddit"
+      ],
+      "history": [
+        {
+          "date": "2026-12-07",
+          "grade": "echo"
+        }
+      ],
+      "review": {
+        "due": null,
+        "result": null,
+        "checked_on": null,
+        "_first_seen": "2026-12-07"
+      }
+    },
+    {
+      "name": "DoorDash 数据泄露 2.73 亿用户",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07",
+      "sources": [
+        "TechCrunch",
+        "Reuters",
+        "Hacker News"
+      ],
+      "history": [
+        {
+          "date": "2026-12-07",
+          "grade": "must"
+        }
+      ],
+      "review": {
+        "due": null,
+        "result": null,
+        "checked_on": null,
+        "_first_seen": "2026-12-07"
+      }
+    },
+    {
+      "name": "Nvidia/Microsoft/OpenAI/Notion agent 互通联盟（Interoperable Context）",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07",
+      "sources": [
+        "Bloomberg",
+        "Reuters",
+        "The Verge"
+      ],
+      "history": [
+        {
+          "date": "2026-12-07",
+          "grade": "must"
+        }
+      ],
+      "review": {
+        "due": null,
+        "result": null,
+        "checked_on": null,
+        "_first_seen": "2026-12-07"
+      }
+    },
+    {
+      "name": "Cohere Transcribe 2 / Nano",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07",
+      "sources": [
+        "Cohere",
+        "TechCrunch",
+        "The Decoder",
+        "Hacker News"
+      ],
+      "history": [
+        {
+          "date": "2026-12-07",
+          "grade": "watch"
+        }
+      ],
+      "review": {
+        "due": null,
+        "result": null,
+        "checked_on": null,
+        "_first_seen": "2026-12-07"
+      }
+    },
+    {
+      "name": "纽约时报收购 Letterboxd",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07",
+      "sources": [
+        "The New York Times",
+        "The Wall Street Journal",
+        "TechCrunch"
+      ],
+      "history": [
+        {
+          "date": "2026-12-07",
+          "grade": "watch"
+        }
+      ],
+      "review": {
+        "due": null,
+        "result": null,
+        "checked_on": null,
+        "_first_seen": "2026-12-07"
+      }
+    },
+    {
+      "name": "Game-Anything",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07",
+      "sources": [
+        "GitHub"
       ],
       "history": [
         {

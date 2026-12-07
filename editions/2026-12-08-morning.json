@@ -1,0 +1,288 @@
+{
+  "date": "2026-12-08",
+  "items": [
+    {
+      "action": "写 tweet：AI 攻击已能量产级窃取——重点不是密码，而是无法重置的家庭住址；提醒读者去 Have I Been Pwned 查邮箱，并警惕借送餐名义的钓鱼。",
+      "body": "Have I Been Pwned 12 月 7 日计入 2.739 亿个独立邮箱，其中 56% 已在库，约 1.2 亿为新增；泄露字段为姓名、邮箱、电话与送餐地址（多为家庭住址）。攻击者自称 The Cabal，称握有 3 亿+行数据并放出 690 万行样本。DoorDash 称 11 月遭 AI 工具辅助攻击，10 月 22 日–11 月 25 日被探测，12 月 3–4 日披露；密码与支付卡未泄露。DoorDash 未确认 2.73 亿这个数字。HN Ask HN 帖 458 分/136 评。",
+      "i18n": {
+        "en": {
+          "action": "Write a tweet: AI-powered attacks can now steal at industrial scale — the point is not passwords, but home addresses you cannot reset; tell readers to check Have I Been Pwned and watch for delivery-themed phishing.",
+          "body": "Have I Been Pwned counted 273.9 million unique email addresses on December 7, 56% of them already in its database, about 120 million of them new; the leaked fields are names, email addresses, phone numbers and delivery addresses (usually home addresses). The attackers, calling themselves The Cabal, claim a corpus of 300 million-plus rows and released a 6.9-million-row sample. DoorDash says it was hit in November by an AI-assisted attack, probed between October 22 and November 25 and disclosed on December 3–4; passwords and payment cards were not exposed. DoorDash has not confirmed the 273-million figure. The Hacker News Ask HN thread reached 458 points and 136 comments.",
+          "title": "DoorDash breach hits 273 million users: AI-assisted attack, names, phones and home addresses exposed"
+        },
+        "ja": {
+          "action": "ツイートを書く：AIによる攻撃はすでに量産規模の窃取が可能だ——問題はパスワードではなく、リセットできない自宅住所であること。Have I Been Pwnedでメールアドレスを確認し、配達を装ったフィッシングに注意するよう読者に呼びかけること。",
+          "body": "Have I Been Pwnedは12月7日、2億7,390万件のユニークなメールアドレスを計上した。そのうち56%は既に同サービスに登録済みで、約1億2,000万件が新規。漏洩した項目は氏名、メールアドレス、電話番号、配達先住所（多くは自宅住所）。The Cabalと名乗る攻撃者は3億行超のデータを握ると主張し、690万行のサンプルを公開した。DoorDashによると、11月にAIを使った攻撃を受け、10月22日から11月25日にかけて探られ、12月3～4日に公表した。パスワードと支払いカード情報は漏洩していない。DoorDashは2億7,300万という数字を確認していない。Hacker NewsのAsk HNスレッドは458ポイント／136コメントに達した。",
+          "title": "DoorDashの情報漏洩は2億7,300万人に波及：AIを使った攻撃、氏名・電話・自宅住所が流出"
+        }
+      },
+      "is_new": true,
+      "level": "must",
+      "links": [
+        "https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/",
+        "https://www.reuters.com/legal/government/doordash-linked-breach-involving-274-million-email-addresses-notification-2026-12-07/"
+      ],
+      "sources": [
+        "TechCrunch",
+        "Reuters",
+        "Hacker News",
+        "Have I Been Pwned"
+      ],
+      "title": "DoorDash 数据泄露波及 2.73 亿用户：AI 工具攻击，姓名电话住址全在列",
+      "plugins": {
+        "momentum": {
+          "score": 46
+        }
+      }
+    },
+    {
+      "action": "写 tweet / 深入研究：这是 agent 生态的“互通时刻”还是又一份意向书——盯后续 Anthropic、Google 是否加入，以及有没有落地的格式与时间表。",
+      "body": "彭博 12 月 7 日率先报道：OpenAI、英伟达、微软与 Notion 当日发表公开信，承诺采用并扩展现有标准、缺失处共建新标准，让 agent 的技能、插件、指令与知识库换平台不用从头再来。信中点名的四大基石是 MCP、AGENTS.md、Agent Skills 与 Agent Plugins；同时开放邀请其他公司加入，不加入也可通过 API 兼容。目前尚无时间表、管理机构与具体新规范。",
+      "i18n": {
+        "en": {
+          "action": "Write a tweet / dig deeper: is this the agent ecosystem's \"interoperability moment\" or another letter of intent — watch whether Anthropic and Google join, and whether a real format and timeline follow.",
+          "body": "Bloomberg reported first on December 7: OpenAI, Nvidia, Microsoft and Notion published a public letter the same day, pledging to adopt and extend existing standards and build new ones together where none exist, so an agent's skills, plugins, instructions and knowledge base survive switching platforms. The letter names four building blocks: MCP, AGENTS.md, Agent Skills and Agent Plugins; it also invites other companies to join, while noting compatibility is possible through an API without joining. There is no timeline, governing body or specific new specification yet.",
+          "title": "OpenAI, Nvidia, Microsoft and Notion form an agent-interoperability alliance: skills and context to work across platforms"
+        },
+        "ja": {
+          "action": "ツイートを書く／深掘りする：これはエージェント生態系の「相互運用の瞬間」なのか、ただの意向表明なのか——AnthropicやGoogleが参加するか、具体的なフォーマットと日程が出るかを見守ること。",
+          "body": "ブルームバーグが12月7日に最初に報じた。OpenAI、NVIDIA、Microsoft、Notionが同日、公開書簡を発表し、既存の標準を採用・拡張し、ないところは共に新しい標準を作ると約束した。エージェントのスキル、プラグイン、指示、知識ベースをプラットフォームを変えても最初から作り直さなくて済むようにするのが目的だ。書簡が挙げる4つの基盤はMCP、AGENTS.md、Agent Skills、Agent Plugins。同時に他社への参加も呼びかけ、参加しなくてもAPIで互換性を高められるとしている。現時点で日程、管理団体、具体的な新仕様はない。",
+          "title": "OpenAI、NVIDIA、Microsoft、Notionがエージェント相互運用のアライアンスを結成：スキルとコンテキストをプラットフォーム横断で"
+        }
+      },
+      "is_new": true,
+      "level": "must",
+      "links": [
+        "https://www.reuters.com/business/nvidia-openai-microsoft-form-consortium-make-ai-agents-interoperable-bloomberg-2026-12-07/",
+        "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect"
+      ],
+      "sources": [
+        "Bloomberg",
+        "Reuters",
+        "The Verge"
+      ],
+      "title": "OpenAI、英伟达、微软、Notion 组建 agent 互通联盟：技能与上下文跨平台通用",
+      "plugins": {
+        "momentum": {
+          "score": 67
+        },
+        "tickers": {
+          "entities": [
+            {
+              "type": "ticker",
+              "name": "NVDA"
+            },
+            {
+              "type": "ticker",
+              "name": "MSFT"
+            },
+            {
+              "type": "ticker",
+              "name": "GOOGL"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "action": "写 tweet：降速从口号变具体机制——困惑度标尺 + 等待期，盯 1 月 Anthropic 是否真的推迟预训练，以及 OpenAI 是否跟进。",
+      "body": "MIT Technology Review 12 月 7 日专访 OpenAI 首席科学家 Jakub Pachocki：须给模型能力“设一个停点”，提议以困惑度（perplexity）为跨实验室共同标尺；Anthropic 12 月 4 日跟进公开自家困惑度分数。Amodei 12 月 7 日 X 长帖（约 50.3 万次浏览）承认泄露版联邦 AI 法案草案的错误“全是我的责任”，并承诺支持五项措施：内部风险评估、强制测试审计、嵌入式评估员、递归自我改进等待期、安全刹车定速；Anthropic 自称已把下一代模型预训练推迟到 1 月、内部试行 14 天等待期。Amodei 还披露 2024 年有投资人以“黑手党式威胁”施压其反对加州 SB 1047。后量子加密部分本期无新消息。",
+      "i18n": {
+        "en": {
+          "action": "Write a tweet: slowing down is turning from slogan into mechanism — a perplexity yardstick plus a waiting period; watch whether Anthropic really delays pretraining in January, and whether OpenAI follows.",
+          "body": "In a December 7 MIT Technology Review interview, OpenAI chief scientist Jakub Pachocki said the industry must set \"a stopping point\" for model capability, proposing perplexity as a shared yardstick across labs; Anthropic followed on December 4 by publishing its own perplexity scores. In a long X post on December 7 (about 503,000 views), CEO Dario Amodei admitted the mistakes in the leaked federal AI bill draft were \"all ultimately my fault\" and pledged to back five measures: internal risk assessments, mandatory testing and auditing, embedded evaluators, a waiting period on recursive self-improvement, and safety-brake pacing; Anthropic says it has delayed pretraining its next model to January and is trialling a 14-day waiting period internally. Amodei also disclosed that in 2024 an investor used \"mafia-style threats\" to pressure him to oppose California's SB 1047. There is no new post-quantum cryptography news this edition.",
+          "title": "AI slowdown consensus heats up: OpenAI's chief scientist calls for a \"stopping point\"; Amodei admits bill errors and pledges five measures"
+        },
+        "ja": {
+          "action": "ツイートを書く：減速はスローガンから具体的な仕組みへ——困惑度という物差しと待機期間。1月にAnthropicが本当に事前学習を延期するか、OpenAIが追随するかを見守ること。",
+          "body": "MIT Technology Reviewの12月7日のインタビューで、OpenAIのチーフサイエンティスト、ヤクブ・パチョツキ氏はモデルの能力に「ストッピングポイント（停止点）」を設ける必要があると述べ、困惑度（perplexity）を研究所横断の共通の物差しとすることを提案した。Anthropicは12月4日に自社の困惑度スコアを公開して追随した。アモデイCEOは12月7日のXへの長文投稿（約50万3,000回表示）で、流出した連邦AI法案草案の誤りは「最終的にはすべて自分の責任」だと認め、内部リスク評価、強制的なテストと監査、組み込み型評価者、再帰的自己改善の待機期間、安全ブレーキによるペース配分の5つの措置を支持すると約束した。Anthropicは次世代モデルの事前学習を1月に延期し、社内で14日間の待機期間を試行しているとしている。アモデイ氏はまた、2024年に投資家がカリフォルニア州のSB 1047への反対を迫るため「マフィア式の脅し」をかけたことを明らかにした。ポスト量子暗号の側面では今期、新しい動きはない。",
+          "title": "AI減速の合意が高まる：OpenAI首席科学者が「停止点」を提唱、アモデイ氏は法案の誤りを認め5つの措置を約束"
+        }
+      },
+      "is_new": false,
+      "level": "must",
+      "links": [
+        "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+        "https://the-decoder.com/anthropic-ceo-amodei-says-an-investor-used-mafia-style-threats-to-fight-state-safety-rules/"
+      ],
+      "sources": [
+        "MIT Technology Review",
+        "X",
+        "The Decoder",
+        "Anthropic"
+      ],
+      "title": "AI 降速共识升温：OpenAI 首席科学家喊“设停点”，Amodei 认错并承诺五项措施",
+      "plugins": {
+        "momentum": {
+          "score": 46
+        }
+      }
+    },
+    {
+      "action": "深入研究：本地部署生态已成型，可写一篇“Qwen4-35B 家用机实测汇总”；或等 Qwen4-27B。",
+      "body": "HF likes 6,043→6,377，仍居热榜第 1；下载 102,783→133,411；unsloth GGUF 下载 1,124 万→1,443 万。r/LocalLLaMA 量化实测持续：Q4 与 Q8 之争焦点转向量化器本身，unsloth UD-Q8_K_XL 被称“日常主力”，单帖称 110 tokens/秒（硬件未注明，属轶闻）。社区共识仍是并行干活快、推理仍弱。",
+      "i18n": {
+        "en": {
+          "action": "Dig deeper: the local-deployment ecosystem has taken shape — worth a roundup of \"Qwen4-35B tested on home hardware\"; or wait for Qwen4-27B.",
+          "body": "Hugging Face likes rose from 6,043 to 6,377, still No. 1 on the trending list; downloads rose from 102,783 to 133,411, and Unsloth GGUF downloads from 11.24 million to 14.43 million. r/LocalLLaMA quantization testing continues: the Q4-versus-Q8 debate has shifted to the quantizer itself, with Unsloth's UD-Q8_K_XL build called a \"daily driver\" and one post claiming 110 tokens per second (hardware unspecified, anecdotal). The community consensus is unchanged: fast at parallel work, still weak at reasoning.",
+          "title": "Qwen4-35B-A3B: HF likes pass 6,300, downloads hit 133,000, still No. 1"
+        },
+        "ja": {
+          "action": "深掘りする：ローカル実行のエコシステムが整ってきた。「Qwen4-35Bを自宅マシンで実測まとめ」の記事にする価値がある。あるいはQwen4-27Bを待つ。",
+          "body": "Hugging Faceのいいねは6,043から6,377に増え、トレンド1位を維持。ダウンロードは102,783から133,411に、Unsloth GGUFのダウンロードは1,124万から1,443万に増えた。r/LocalLLaMAでの量子化実測も続く。Q4とQ8の論争の焦点は量子化器そのものに移り、UnslothのUD-Q8_K_XLビルドは「日常使いの主力」と呼ばれ、1件の投稿では110トークン/秒をうたう（ハードウェアは不明で、逸話の域）。コミュニティの共通見解は変わらない。「並列作業は速いが、推論はまだ弱い」。",
+          "title": "Qwen4-35B-A3B：HFでいいね6,300超、ダウンロード13.3万、依然1位"
+        }
+      },
+      "is_new": false,
+      "level": "must",
+      "links": [
+        "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+      ],
+      "sources": [
+        "Hugging Face",
+        "Reddit"
+      ],
+      "title": "Qwen4-35B-A3B：HF likes 破 6,300，下载 13.3 万，仍居热榜第 1",
+      "plugins": {
+        "momentum": {
+          "score": 36
+        }
+      }
+    },
+    {
+      "action": "立项观察：转录赛道两周连出两个开源榜首（MAI Transcribe 2.5 在前），可测 Nano 做本地转录工具。",
+      "body": "Cohere 12 月 7 日发布 Transcribe 2（2B 参数）与 Transcribe 2 Nano（450M），Apache 2.0 开源。英文 7 个公开数据集平均词错率 4.39%，居 HF Open ASR Leaderboard 开源模型第 1；六种欧洲语言 2.55%（Cohere 自报，略胜微软 MAI Transcribe 2.5）；Nano 英文 5.22%，达到初代 Transcribe 水平而体积仅 1/4。覆盖 14 种语言，带词级时间戳与自动语言检测。第三方实测称 Nano 在 M5 Max 上 30 分钟音频 7.3 秒转完，峰值内存约 1.2GB。",
+      "i18n": {
+        "en": {
+          "action": "Watch as a project idea: the transcription race has produced two open-weight chart-toppers in two weeks (MAI Transcribe 2.5 came first) — worth testing Nano as a local transcription tool.",
+          "body": "Cohere released Transcribe 2 (2B parameters) and Transcribe 2 Nano (450M) on December 7, open-weight under Apache 2.0. Transcribe 2 averages a 4.39% word error rate across seven public English datasets, ranking first among open models on the Hugging Face Open ASR Leaderboard; across six European languages it scores 2.55% (Cohere's own figures, slightly ahead of Microsoft's MAI Transcribe 2.5). Nano scores 5.22% on English, matching the original Transcribe at a quarter of its size. Both cover 14 languages, with word-level timestamps and automatic language detection. A third-party test reports Nano transcribing 30 minutes of audio in 7.3 seconds on an M5 Max, with peak memory around 1.2 GB.",
+          "title": "Cohere Transcribe 2 tops the open speech-recognition chart: 2B parameters, 4.39% English word error rate"
+        },
+        "ja": {
+          "action": "プロジェクト候補として観察する：文字起こし競争では2週間で2つのオープンウェイト首位モデルが出た（MAI Transcribe 2.5が先）。Nanoをローカル文字起こしツールとして試す価値がある。",
+          "body": "Cohereは12月7日、Transcribe 2（20億パラメータ）とTranscribe 2 Nano（4億5,000万）を発表した。Apache 2.0のオープンウェイト。英語7つの公開データセットの平均単語誤り率は4.39%で、Hugging Face Open ASR Leaderboardのオープンモデルで1位。6つの欧州言語では2.55%（Cohereの自社数値で、MicrosoftのMAI Transcribe 2.5をわずかに上回る）。Nanoは英語で5.22%、初代Transcribeと同等ながらサイズは4分の1。14言語に対応し、単語レベルのタイムスタンプと自動言語検出を備える。第三者の実測では、NanoはM5 Maxで30分の音声を7.3秒で文字起こしし、ピークメモリは約1.2GBだったという。",
+          "title": "Cohere Transcribe 2がオープン音声認識で首位に：20億パラメータ、英語の単語誤り率4.39%"
+        }
+      },
+      "is_new": true,
+      "level": "watch",
+      "links": [
+        "https://cohere.com/blog/transcribe-2",
+        "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/"
+      ],
+      "sources": [
+        "Cohere",
+        "TechCrunch",
+        "The Decoder",
+        "Hacker News"
+      ],
+      "title": "Cohere Transcribe 2 登顶开源语音识别榜：2B 参数，英文词错率 4.39%",
+      "plugins": {
+        "momentum": {
+          "score": 46
+        },
+        "tickers": {
+          "entities": [
+            {
+              "type": "ticker",
+              "name": "MSFT"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "action": "仅记录：社区型产品被收购的定价样本——3,500 万月活、已盈利，约 22 倍收益。",
+      "body": "纽约时报公司 12 月 7 日宣布全现金 3.3 亿美元收购影迷社交平台 Letterboxd，预计 2027 年 Q1 交割。Letterboxd 月活 3,500 万，会员数同比增 43% 至 3,070 万+，已盈利，2026 年预期收益约 1,500 万美元（约 22 倍）。这是时报自 2022 年 5.5 亿美元收购 The Athletic 以来最大收购；时报称保持免费，未来或纳入 All Access 订阅包。",
+      "i18n": {
+        "en": {
+          "action": "Just record it: a pricing data point for a community product being acquired — 35 million monthly users, already profitable, about 22 times earnings.",
+          "body": "The New York Times Company announced on December 7 an all-cash, $330 million acquisition of Letterboxd, the film-fan social platform, expected to close in the first quarter of 2027. Letterboxd has 35 million monthly active users, membership up 43% year over year to more than 30.7 million, is already profitable, and is projected to earn about $15 million in 2026 (about 22 times earnings). It is the Times' largest acquisition since the $550 million purchase of The Athletic in 2022; the Times says Letterboxd stays free and may eventually join the All Access subscription bundle.",
+          "title": "New York Times buys Letterboxd for $330 million: a 35-million-user film-fan community"
+        },
+        "ja": {
+          "action": "記録のみ：コミュニティ型プロダクトの買収価格のサンプル——月間アクティブユーザー3,500万人、すでに黒字、利益の約22倍。",
+          "body": "ニューヨーク・タイムズ社は12月7日、映画ファンのソーシャルプラットフォームLetterboxdを全額現金3億3,000万ドルで買収すると発表した。2027年第1四半期の完了を見込む。Letterboxdの月間アクティブユーザーは3,500万人、会員数は前年比43%増の3,070万人超で、すでに黒字。2026年の予想利益は約1,500万ドル（利益の約22倍）。同社にとって2022年のThe Athletic買収（5億5,000万ドル）以来最大の買収だ。Letterboxdは無料のままとし、将来的にはAll Access購読パッケージに組み込む可能性があるという。",
+          "title": "ニューヨーク・タイムズがLetterboxdを3億3,000万ドルで買収：月間3,500万人の映画ファンコミュニティ"
+        }
+      },
+      "is_new": true,
+      "level": "watch",
+      "links": [
+        "https://www.nytco.com/press/letterboxd/",
+        "https://techcrunch.com/2026/12/07/the-new-york-times-is-acquiring-letterboxd-for-330m/"
+      ],
+      "sources": [
+        "The New York Times",
+        "The Wall Street Journal",
+        "TechCrunch"
+      ],
+      "title": "《纽约时报》3.3 亿美元收购 Letterboxd：3,500 万月活影迷社区",
+      "plugins": {
+        "momentum": {
+          "score": 41
+        }
+      }
+    },
+    {
+      "action": "立项观察：agent 用的 3D 建模工具链成型，可试跑 sculta-3d 做一次零件生成。",
+      "body": "wrong-nebula/forma 已改名 sculta（旧链接自动跳转），GitHub 11,841→12,576 stars，约 12 小时 +735，5 天日均约 2,515，1,009 forks。纯 Rust 无头 3D 建模引擎，约 1.7MB 原生二进制替代 953MB 的 headless Blender，带 CLI、MCP 服务器与 npm 包 sculta-3d；自报基准称冷启动+导出比 headless Blender 快约 77–89 倍、12 模型平均少用 3.49 倍 tokens（均未独立验证）。仍为 GitHub 单源。",
+      "i18n": {
+        "en": {
+          "action": "Watch as a project idea: the agent 3D-modeling toolchain is taking shape — worth one trial run of sculta-3d to generate a part.",
+          "body": "wrong-nebula/forma has been renamed sculta (the old link redirects), rising from 11,841 to 12,576 stars on GitHub, about +735 in 12 hours, roughly 2,515 per day over 5 days, with 1,009 forks. It is a pure-Rust headless 3D modeling engine: a roughly 1.7 MB native binary replacing the 953 MB headless Blender, with a CLI, an MCP server and the npm package sculta-3d; its self-reported benchmarks claim cold-start plus export about 77–89 times faster than headless Blender and 3.49 times fewer tokens on average across 12 models (neither independently verified). Still a single GitHub source.",
+          "title": "forma renamed sculta: 12,576 stars in 5 days, still among GitHub's fastest growers"
+        },
+        "ja": {
+          "action": "プロジェクト候補として観察する：エージェント向け3Dモデリングのツールチェーンが形になってきた。sculta-3dで部品生成を一度試す価値がある。",
+          "body": "wrong-nebula/formaはscultaに改名した（旧リンクは自動的に転送される）。GitHubのスターは11,841から12,576に増え、約12時間で+735、5日間で1日あたり約2,515、フォークは1,009件。純Rustのヘッドレス3Dモデリングエンジンで、約1.7MBのネイティブバイナリが953MBのheadless Blenderに取って代わり、CLI、MCPサーバー、npmパッケージsculta-3dを備える。自社ベンチマークでは、コールドスタート＋書き出しがheadless Blenderの約77～89倍速く、12モデル平均でトークン使用量が3.49倍少ないとしている（いずれも独立検証なし）。依然としてGitHub単独の情報源。",
+          "title": "formaがscultaに改名：5日で1万2,576スター、GitHubの急成長上位を維持"
+        }
+      },
+      "is_new": false,
+      "level": "watch",
+      "links": [
+        "https://github.com/wrong-nebula/sculta"
+      ],
+      "sources": [
+        "GitHub"
+      ],
+      "title": "forma 改名 sculta：5 天 12,576 stars，仍是 GitHub 增速头名梯队",
+      "plugins": {
+        "momentum": {
+          "score": 31
+        }
+      }
+    },
+    {
+      "action": "仅记录。",
+      "body": "HKUDS 新仓，1 天 2,211 stars（昨日 1,329），号称“玩游戏、学任何东西”；GitHub 单源，未验证。",
+      "i18n": {
+        "en": {
+          "action": "Just record it.",
+          "body": "A new HKUDS repository, 2,211 stars in 1 day (1,329 yesterday), pitched as \"play games, learn anything\"; a single GitHub source, unverified.",
+          "title": "Game-Anything: HKUDS's \"play games, learn anything\", 2,211 stars in 1 day"
+        },
+        "ja": {
+          "action": "記録のみ。",
+          "body": "HKUDSの新規リポジトリ。1日で2,211スター（昨日は1,329）で、「ゲームを遊びながら、何でも学ぶ」をうたう。GitHub単独の情報源で、未検証。",
+          "title": "Game-Anything：HKUDSの「ゲームで遊び、何でも学ぶ」、1日で2,211スター"
+        }
+      },
+      "is_new": true,
+      "level": "echo",
+      "links": [
+        "https://github.com/HKUDS/Game-Anything"
+      ],
+      "sources": [
+        "GitHub"
+      ],
+      "title": "Game-Anything：HKUDS“玩游戏、学任何东西”，1 天 2,211 stars",
+      "plugins": {
+        "momentum": {
+          "score": 31
+        }
+      }
+    }
+  ]
+}
