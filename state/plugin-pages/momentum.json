@@ -70,21 +70,9 @@
             },
             {
               "label": {
-                "zh": "#5 黄仁勋 / Nvidia 风波",
-                "en": "#5 黄仁勋 / Nvidia 风波",
-                "ja": "#5 黄仁勋 / Nvidia 风波"
-              },
-              "format": {
-                "zh": "动量 67 · 浪高 161",
-                "en": "Momentum 67 · heat 161",
-                "ja": "勢い 67 · 浪高 161"
-              }
-            },
-            {
-              "label": {
-                "zh": "#6 forma：1.2MB 纯 Rust 无头 Blender，一天 6,223 stars",
-                "en": "#6 forma：1.2MB 纯 Rust 无头 Blender，一天 6,223 stars",
-                "ja": "#6 forma：1.2MB 纯 Rust 无头 Blender，一天 6,223 stars"
+                "zh": "#5 forma：1.2MB 纯 Rust 无头 Blender，一天 6,223 stars",
+                "en": "#5 forma：1.2MB 纯 Rust 无头 Blender，一天 6,223 stars",
+                "ja": "#5 forma：1.2MB 纯 Rust 无头 Blender，一天 6,223 stars"
               },
               "format": {
                 "zh": "动量 67 · 浪高 144",
@@ -94,14 +82,26 @@
             },
             {
               "label": {
-                "zh": "#7 GPT-6 Astra 主导标准模型格点证明：50 年难题出现新解法",
-                "en": "#7 GPT-6 Astra 主导标准模型格点证明：50 年难题出现新解法",
-                "ja": "#7 GPT-6 Astra 主导标准模型格点证明：50 年难题出现新解法"
+                "zh": "#6 GPT-6 Astra 主导标准模型格点证明：50 年难题出现新解法",
+                "en": "#6 GPT-6 Astra 主导标准模型格点证明：50 年难题出现新解法",
+                "ja": "#6 GPT-6 Astra 主导标准模型格点证明：50 年难题出现新解法"
               },
               "format": {
                 "zh": "动量 66 · 浪高 126",
                 "en": "Momentum 66 · heat 126",
                 "ja": "勢い 66 · 浪高 126"
+              }
+            },
+            {
+              "label": {
+                "zh": "#7 黄仁勋 / Nvidia 风波",
+                "en": "#7 黄仁勋 / Nvidia 风波",
+                "ja": "#7 黄仁勋 / Nvidia 风波"
+              },
+              "format": {
+                "zh": "动量 65 · 浪高 156",
+                "en": "Momentum 65 · heat 156",
+                "ja": "勢い 65 · 浪高 156"
               }
             },
             {
@@ -327,21 +327,9 @@
             },
             {
               "label": {
-                "zh": "#5 黄仁勋 / Nvidia 风波",
-                "en": "#5 黄仁勋 / Nvidia 风波",
-                "ja": "#5 黄仁勋 / Nvidia 风波"
-              },
-              "format": {
-                "zh": "动量 67 · 浪高 161",
-                "en": "Momentum 67 · heat 161",
-                "ja": "勢い 67 · 浪高 161"
-              }
-            },
-            {
-              "label": {
-                "zh": "#6 forma：1.2MB 纯 Rust 无头 Blender，一天 6,223 stars",
-                "en": "#6 forma：1.2MB 纯 Rust 无头 Blender，一天 6,223 stars",
-                "ja": "#6 forma：1.2MB 纯 Rust 无头 Blender，一天 6,223 stars"
+                "zh": "#5 forma：1.2MB 纯 Rust 无头 Blender，一天 6,223 stars",
+                "en": "#5 forma：1.2MB 纯 Rust 无头 Blender，一天 6,223 stars",
+                "ja": "#5 forma：1.2MB 纯 Rust 无头 Blender，一天 6,223 stars"
               },
               "format": {
                 "zh": "动量 67 · 浪高 144",
@@ -351,14 +339,26 @@
             },
             {
               "label": {
-                "zh": "#7 GPT-6 Astra 主导标准模型格点证明：50 年难题出现新解法",
-                "en": "#7 GPT-6 Astra 主导标准模型格点证明：50 年难题出现新解法",
-                "ja": "#7 GPT-6 Astra 主导标准模型格点证明：50 年难题出现新解法"
+                "zh": "#6 GPT-6 Astra 主导标准模型格点证明：50 年难题出现新解法",
+                "en": "#6 GPT-6 Astra 主导标准模型格点证明：50 年难题出现新解法",
+                "ja": "#6 GPT-6 Astra 主导标准模型格点证明：50 年难题出现新解法"
               },
               "format": {
                 "zh": "动量 66 · 浪高 126",
                 "en": "Momentum 66 · heat 126",
                 "ja": "勢い 66 · 浪高 126"
+              }
+            },
+            {
+              "label": {
+                "zh": "#7 黄仁勋 / Nvidia 风波",
+                "en": "#7 黄仁勋 / Nvidia 风波",
+                "ja": "#7 黄仁勋 / Nvidia 风波"
+              },
+              "format": {
+                "zh": "动量 65 · 浪高 156",
+                "en": "Momentum 65 · heat 156",
+                "ja": "勢い 65 · 浪高 156"
               }
             },
             {
@@ -584,21 +584,9 @@
             },
             {
               "label": {
-                "zh": "#5 黄仁勋 / Nvidia 风波",
-                "en": "#5 黄仁勋 / Nvidia 风波",
-                "ja": "#5 黄仁勋 / Nvidia 风波"
-              },
-              "format": {
-                "zh": "动量 67 · 浪高 161",
-                "en": "Momentum 67 · heat 161",
-                "ja": "勢い 67 · 浪高 161"
-              }
-            },
-            {
-              "label": {
-                "zh": "#6 forma：1.2MB 纯 Rust 无头 Blender，一天 6,223 stars",
-                "en": "#6 forma：1.2MB 纯 Rust 无头 Blender，一天 6,223 stars",
-                "ja": "#6 forma：1.2MB 纯 Rust 无头 Blender，一天 6,223 stars"
+                "zh": "#5 forma：1.2MB 纯 Rust 无头 Blender，一天 6,223 stars",
+                "en": "#5 forma：1.2MB 纯 Rust 无头 Blender，一天 6,223 stars",
+                "ja": "#5 forma：1.2MB 纯 Rust 无头 Blender，一天 6,223 stars"
               },
               "format": {
                 "zh": "动量 67 · 浪高 144",
@@ -608,14 +596,26 @@
             },
             {
               "label": {
-                "zh": "#7 GPT-6 Astra 主导标准模型格点证明：50 年难题出现新解法",
-                "en": "#7 GPT-6 Astra 主导标准模型格点证明：50 年难题出现新解法",
-                "ja": "#7 GPT-6 Astra 主导标准模型格点证明：50 年难题出现新解法"
+                "zh": "#6 GPT-6 Astra 主导标准模型格点证明：50 年难题出现新解法",
+                "en": "#6 GPT-6 Astra 主导标准模型格点证明：50 年难题出现新解法",
+                "ja": "#6 GPT-6 Astra 主导标准模型格点证明：50 年难题出现新解法"
               },
               "format": {
                 "zh": "动量 66 · 浪高 126",
                 "en": "Momentum 66 · heat 126",
                 "ja": "勢い 66 · 浪高 126"
+              }
+            },
+            {
+              "label": {
+                "zh": "#7 黄仁勋 / Nvidia 风波",
+                "en": "#7 黄仁勋 / Nvidia 风波",
+                "ja": "#7 黄仁勋 / Nvidia 风波"
+              },
+              "format": {
+                "zh": "动量 65 · 浪高 156",
+                "en": "Momentum 65 · heat 156",
+                "ja": "勢い 65 · 浪高 156"
               }
             },
             {

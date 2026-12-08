@@ -1,0 +1,279 @@
+{
+  "date": "2026-12-08",
+  "items": [
+    {
+      "action": "写 tweet：内容创作者的版权战线扩大到 Grok——从 OpenAI 到马斯克，盯法院是否要求披露训练数据。",
+      "body": "《纽约时报》12 月 7 日（周一）向旧金山联邦法院起诉马斯克旗下 SpaceX 的 AI 部门 SpaceXSI（SpaceX Super Intelligence），指其未经许可用数百万篇时报文章训练聊天机器人 Grok，并索赔数十亿美元；诉状称 Grok 会逐字复述时报内容、引流分走读者，还要求永久禁令并销毁涉案模型与训练数据。这是首家美国媒体就 AI 训练起诉 SpaceXSI；时报诉 OpenAI 一案仍在曼哈顿法院待审。SpaceXSI 运营 Grok，据称贡献 SpaceX 超半数收入。",
+      "i18n": {
+        "en": {
+          "action": "Write a tweet: the copyright front for content creators now extends to Grok — from OpenAI to Musk; watch whether the court forces disclosure of training data.",
+          "body": "On Monday, December 7, The New York Times sued SpaceXSI (SpaceX Super Intelligence), Elon Musk's AI division at SpaceX, in San Francisco federal court, alleging it trained the Grok chatbot on millions of Times articles without permission and seeking billions of dollars in damages; the complaint says Grok recites Times content verbatim and diverts readers, and asks for a permanent injunction plus destruction of the models and training data involved. It is the first US news outlet to sue SpaceXSI over AI training; the Times' case against OpenAI is still pending in a Manhattan court. SpaceXSI runs Grok, which reportedly contributes more than half of SpaceX's revenue.",
+          "title": "New York Times sues SpaceXSI: Grok allegedly trained on millions of Times articles, billions sought"
+        },
+        "ja": {
+          "action": "ツイートを書く：コンテンツ制作者の著作権戦線がGrokにまで広がった——OpenAIからマスクへ。裁判所が訓練データの開示を求めるかを見守ること。",
+          "body": "ニューヨーク・タイムズは12月7日（月）、イーロン・マスク氏傘下のSpaceXのAI部門SpaceXSI（SpaceX Super Intelligence）をサンフランシスコ連邦地裁に提訴した。チャットボットGrokの訓練に数百万件のタイムズ記事を無断で使ったとして、数十億ドルの賠償を求めている。訴状によると、Grokはタイムズの記事を逐語的に再現し、読者を奪っているといい、恒久的な差し止めと問題のモデルや訓練データの破棄も求めている。AI訓練をめぐりSpaceXSIを訴えた米メディアはこれが初めて。OpenAIに対する同紙の訴訟はマンハッタンの裁判所で係争中だ。SpaceXSIはGrokを運営し、SpaceXの収益の半分超を占めるとされる。",
+          "title": "ニューヨーク・タイムズがSpaceXSIを提訴：Grokが数百万件の記事で訓練された疑い、数十億ドル請求"
+        }
+      },
+      "is_new": true,
+      "level": "must",
+      "links": [
+        "https://www.reuters.com/world/new-york-times-sues-musks-spacexsi-copyright-infringement-over-ai-training-2026-12-08/",
+        "https://www.deccanherald.com/technology/artificial-intelligence/the-new-york-times-sues-spacexs-ai-unit-for-copyright-infringement-4246255"
+      ],
+      "sources": [
+        "Reuters",
+        "The New York Times",
+        "The Guardian",
+        "The Next Web"
+      ],
+      "title": "纽约时报起诉 SpaceXSI：Grok 被指用数百万篇时报文章训练，索赔数十亿美元",
+      "plugins": {
+        "momentum": {
+          "score": 46
+        }
+      }
+    },
+    {
+      "action": "写 tweet / 深入研究：芯片管制叙事出现新裂缝——盯 12 月 9 日 10-Q 与 12 月 17 日听证。",
+      "body": "CBS 首发调查：2020 年英伟达为获批 69 亿美元收购以色列网络设备商 Mellanox，答应北京 7 项条件，其中 2 项保密——关键技术不迁往美国、持续向中国供货；上周国会闭门听证上总法律顾问 Tim Teter 承认存在非公开承诺，众议院中国事务委员会主席称之为与北京的“秘密协议”。DeepSeek V3 训练时用 H800 芯片配 Mellanox InfiniBand 网络弥补带宽短板；国企背景的 Greattown 2024 年 5 月部署约 1,000 块 H800 配 Mellanox 网络。英伟达否认危害美国国家安全，称遵守美国出口规则。下一节点：12 月 9 日补交 10-Q、12 月 17 日 Lutnick 听证。",
+      "i18n": {
+        "en": {
+          "action": "Write a tweet / dig deeper: a new crack in the chip-control narrative — watch the December 9 10-Q filing and the December 17 hearing.",
+          "body": "A CBS investigation first reported it: in 2020, to win approval for its $6.9 billion acquisition of Israeli networking vendor Mellanox, Nvidia agreed to seven conditions from Beijing, two of them confidential — critical technology would not move to the United States, and supply to China would continue; at a closed-door congressional hearing last week, general counsel Tim Teter acknowledged a non-public commitment, which the House China committee chair called a \"secret agreement\" with Beijing. DeepSeek's V3 training paired H800 chips with Mellanox InfiniBand networking to make up for a bandwidth shortfall; state-backed Greattown deployed about 1,000 H800 chips with Mellanox networking in May 2024. Nvidia denies harming US national security and says it follows American export rules. Next nodes: the 10-Q filing due December 9 and the Lutnick hearing on December 17.",
+          "title": "Nvidia's secret deal exposed: the $6.9B Mellanox takeover carried undisclosed pledges to China; DeepSeek used the loophole"
+        },
+        "ja": {
+          "action": "ツイートを書く／深掘りする：半導体規制の物語に新たな亀裂——12月9日の10-Q提出と12月17日の公聴会を見守ること。",
+          "body": "CBSの調査報道が最初に伝えた。2020年、NVIDIAはイスラエルのネットワーク機器メーカーMellanoxを69億ドルで買収する承認を得るため、北京の7つの条件に合意した。そのうち2つは非公開で、重要技術を米国に移さないこと、中国への供給を続けることだった。先週の議会の非公開聴聞会で、法務責任者ティム・テター氏が非公開の約束の存在を認め、下院中国特別委員会の委員長はこれを北京との「秘密の合意」と呼んだ。DeepSeekのV3の訓練では、H800チップとMellanoxのInfiniBandネットワークを組み合わせて帯域幅の不足を補った。国有系のGreattownは2024年5月、約1,000枚のH800をMellanoxネットワークとともに導入した。NVIDIAは米国の国家安全保障を損なったことを否定し、米国の輸出規制を順守しているとしている。次の節目は12月9日の10-Q提出と12月17日のルトニック氏公聴会。",
+          "title": "NVIDIAの密約が発覚：69億ドルのMellanox買収に中国への非公開の約束、DeepSeekが抜け穴を利用"
+        }
+      },
+      "is_new": false,
+      "level": "must",
+      "links": [
+        "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+        "https://www.moneycontrol.com/world/nvidia-made-a-secret-deal-with-china-to-secure-mellanox-acquisition-how-it-may-have-helped-beijing-bypass-us-chip-curbs-article-14098611.html"
+      ],
+      "sources": [
+        "CBS News",
+        "TechCrunch",
+        "Bloomberg",
+        "France 24"
+      ],
+      "title": "Nvidia 密约曝光：69 亿美元 Mellanox 收购附带对华非公开承诺，DeepSeek 曾借此绕开管制",
+      "plugins": {
+        "momentum": {
+          "score": 65
+        },
+        "tickers": {
+          "entities": [
+            {
+              "type": "ticker",
+              "name": "NVDA"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "action": "深入研究：本地部署进入“快但长思考会卡住”阶段，盯循环故障的复现与修复。",
+      "body": "HF likes 6,377→6,640，仍居热榜第 1，下载 133,411 未动；unsloth GGUF 下载 1,443 万。r/LocalLLaMA 实测两极：16GB 显存（RTX 5070 Ti）+ Basalt 引擎自报峰值约 300 tokens/秒，NVFP4 版约 4 万 tokens 解出 4 道数学题，而 llama.cpp Q4 版约需 6 万；但另一实测发现长思考会陷入循环——已在思考链里写好命令却不关闭思考块、不发工具调用，最长连贯推理 85k tokens，6 次循环仅 1 次自行脱出；社区发起 100 tokens/秒低成本解码挑战。OpenRouter 12 月 4 日上架。",
+      "i18n": {
+        "en": {
+          "action": "Dig deeper: local deployment has entered a \"fast, but long thinking gets stuck\" phase — watch for reproductions and fixes of the looping failure.",
+          "body": "Hugging Face likes rose from 6,377 to 6,640, still No. 1 on the trending list, with downloads unchanged at 133,411; Unsloth GGUF downloads stand at 14.43 million. r/LocalLLaMA testing splits both ways: on 16 GB of VRAM (RTX 5070 Ti) with the Basalt engine, a self-reported peak of about 300 tokens per second, with the NVFP4 build solving four math problems in about 40,000 tokens against about 60,000 for the llama.cpp Q4 build; but another test found long thinking falls into a loop — the model writes the command in its chain of thought yet never closes the thinking block or issues the tool call, with the longest coherent reasoning at 85,000 tokens and only 1 of 6 loops escaping on its own; the community has launched a challenge for low-cost decoding at 100 tokens per second. OpenRouter listed it on December 4.",
+          "title": "Qwen4-35B-A3B: HF likes pass 6,600, still No. 1; Reddit tests split — fast on 16GB VRAM, but long thinking loops"
+        },
+        "ja": {
+          "action": "深掘りする：ローカル実行は「速いが、長い思考で詰まる」段階に入った。ループ不具合の再現と修正を見守ること。",
+          "body": "Hugging Faceのいいねは6,377から6,640に増え、依然トレンド1位。ダウンロードは133,411で変わらず。Unsloth GGUFのダウンロードは1,443万件。r/LocalLLaMAの実測は賛否両論だ。16GBのVRAM（RTX 5070 Ti）とBasaltエンジンでピーク約300トークン/秒と自称し、NVFP4版は約4万トークンで数学問題4問を解いたのに対し、llama.cppのQ4版は約6万トークンかかった。一方、別の実測では長い思考がループに陥ることが判明した。思考の連鎖の中でコマンドを書き終えているのに、思考ブロックを閉じず、ツール呼び出しも発行しない。最長の首尾一貫した推論は8万5,000トークンで、6回のループのうち自力で脱出したのは1回だけ。コミュニティは100トークン/秒の低コストデコードへの挑戦を始めた。OpenRouterには12月4日に掲載された。",
+          "title": "Qwen4-35B-A3B：HFでいいね6,600超、依然1位。Redditの実測は賛否両論——16GB VRAMで速いが、長い思考はループする"
+        }
+      },
+      "is_new": false,
+      "level": "must",
+      "links": [
+        "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+        "https://openrouter.ai/qwen/qwen4-35b-a3b"
+      ],
+      "sources": [
+        "Hugging Face",
+        "Reddit",
+        "OpenRouter"
+      ],
+      "title": "Qwen4-35B-A3B：HF likes 破 6,600 仍居第 1，Reddit 实测两极：16GB 显存能跑，长思考会卡死",
+      "plugins": {
+        "momentum": {
+          "score": 41
+        }
+      }
+    },
+    {
+      "action": "立项观察：agent 消费落地的试金石，盯真实订单量是否爬坡。",
+      "body": "12 月 7 日宣布：Instinct 用户连一次 DoorDash 账号后，发短信就能下单，agent 可从日历邀请取派对日期地址、从购物清单截图填购物车；已向全部用户推出，下单前会与用户确认品项、总价与地址。Instinct 8 月邀请制上线，C 轮 100 亿美元估值；但 DoorDash 10 月称第三方 agent 迄今仅下几百单，而平台日均约 300 万单——需求真实性仍待验证。",
+      "i18n": {
+        "en": {
+          "action": "Watch as a project idea: a touchstone for whether agent commerce is real — watch whether actual order volume climbs.",
+          "body": "Announced December 7: after connecting a DoorDash account once, Instinct users can order by texting, with the agent pulling a party's date and address from a calendar invite and filling a cart from a screenshot of a grocery list; it is live for all users, and confirms items, total price and address before ordering. Instinct launched invite-only in August and reached a $10 billion valuation in its Series C; but DoorDash said in October that third-party agents had placed only a few hundred orders in total, against about 3 million deliveries a day on the platform — whether real demand exists is still unproven.",
+          "title": "Instinct × DoorDash: text an agent to order delivery — a touchstone for agent commerce"
+        },
+        "ja": {
+          "action": "プロジェクト候補として観察する：エージェント消費が本物かどうかを測る試金石。実際の注文数が伸びるかを見守ること。",
+          "body": "12月7日に発表された。InstinctのユーザーはDoorDashアカウントを一度連携すれば、テキストを送るだけで注文でき、エージェントはカレンダーの招待状からパーティーの日時と住所を取り出し、買い物リストのスクリーンショットからカートを埋める。全ユーザーに提供済みで、注文前に品目、合計金額、住所を確認する。Instinctは8月に招待制で開始し、シリーズCで100億ドルの評価額に達した。だがDoorDashは10月、サードパーティのエージェントによる注文はこれまで数百件にとどまると述べており、プラットフォームの1日あたり約300万件の配達と比べると、需要の実在性はまだ検証されていない。",
+          "title": "Instinct × DoorDash：エージェントにテキストで出前を頼む——エージェント消費の試金石"
+        }
+      },
+      "is_new": true,
+      "level": "watch",
+      "links": [
+        "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+        "https://www.adgully.com/post/24810/doordash-partners-with-ai-startup-instinct-to-enable-text-based-deliveries"
+      ],
+      "sources": [
+        "TechCrunch",
+        "X"
+      ],
+      "title": "Instinct × DoorDash：发短信让 agent 帮你点外卖，agent 消费落地试金石",
+      "plugins": {
+        "momentum": {
+          "score": 36
+        }
+      }
+    },
+    {
+      "action": "仅记录。",
+      "body": "12 月 7 日消息（FT 率先报道）：Tesla 与 SpaceX 因估值分歧终止合并谈判，马斯克未强推；HN 349 分/577 评。",
+      "i18n": {
+        "en": {
+          "action": "Just record it.",
+          "body": "News from December 7 (first reported by the FT): Tesla and SpaceX ended merger talks over valuation disagreements, with Musk not pushing hard for a deal; the Hacker News thread reached 349 points and 577 comments.",
+          "title": "Tesla and SpaceX end merger talks: valuation gap, Musk did not push"
+        },
+        "ja": {
+          "action": "記録のみ。",
+          "body": "12月7日のニュース（FTが最初に報道）。TeslaとSpaceXは評価額の隔たりを理由に合併交渉を打ち切り、マスク氏は強く推さなかった。Hacker Newsのスレッドは349ポイント／577コメントに達した。",
+          "title": "TeslaとSpaceXが合併交渉を打ち切り：評価額の隔たり、マスク氏は強く推さず"
+        }
+      },
+      "is_new": true,
+      "level": "watch",
+      "links": [
+        "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
+        "https://www.ft.com/content/28e30186-b30d-43b6-bb07-c03611ba39b2"
+      ],
+      "sources": [
+        "Financial Times",
+        "TechCrunch",
+        "Hacker News"
+      ],
+      "title": "Tesla 与 SpaceX 终止合并谈判：估值谈不拢，马斯克未强推",
+      "plugins": {
+        "momentum": {
+          "score": 41
+        },
+        "tickers": {
+          "entities": [
+            {
+              "type": "ticker",
+              "name": "TSLA"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "action": "仅记录：等第二源或实测再升级。",
+      "body": "wrong-nebula/forma 已改名 sculta，GitHub 12,576→13,253 stars，约 12 小时 +677，5 天日均约 2,650，仍是 GitHub 增速头名梯队；自报基准（冷启动+导出比 headless Blender 快约 77–89 倍）仍未独立验证。仍为 GitHub 单源。",
+      "i18n": {
+        "en": {
+          "action": "Just record it: wait for a second source or a hands-on test before upgrading.",
+          "body": "wrong-nebula/forma has been renamed sculta, rising from 12,576 to 13,253 stars on GitHub, about +677 in 12 hours, roughly 2,650 per day over 5 days, still among GitHub's fastest growers; its self-reported benchmarks (cold start plus export about 77–89 times faster than headless Blender) are still unverified. Still a single GitHub source.",
+          "title": "sculta keeps leading after its rename: 13,253 stars in 5 days, about +677 in 12 hours"
+        },
+        "ja": {
+          "action": "記録のみ。第二の情報源か実測が出てから格上げする。",
+          "body": "wrong-nebula/formaはscultaに改名し、GitHubのスターは12,576から13,253に増えた。約12時間で+677、5日間で1日あたり約2,650で、依然としてGitHubの急成長上位だ。自社ベンチマーク（コールドスタート＋書き出しがheadless Blenderの約77～89倍速い）は未検証のまま。依然としてGitHub単独の情報源。",
+          "title": "scultaは改名後も快走：5日で1万3,253スター、約12時間で+677"
+        }
+      },
+      "is_new": false,
+      "level": "watch",
+      "links": [
+        "https://github.com/wrong-nebula/sculta"
+      ],
+      "sources": [
+        "GitHub"
+      ],
+      "title": "sculta 改名后继续领跑：5 天 13,253 stars，约 12 小时 +677",
+      "plugins": {
+        "momentum": {
+          "score": 31
+        }
+      }
+    },
+    {
+      "action": "仅记录。",
+      "body": "HN 597 分/139 评，Lobsters 跟进：CVE-2026-143532，非特权用户可劫持 TCP 端口，影响自 4.11 以来的内核；另有 21 年历史的 IPv6 构造包防火墙绕过漏洞（HN 265 分/83 评）。",
+      "i18n": {
+        "en": {
+          "action": "Just record it.",
+          "body": "Hacker News, 597 points and 139 comments, with Lobsters following up: CVE-2026-143532 lets unprivileged users hijack TCP ports, affecting kernels since 4.11; a separate 21-year-old IPv6 crafted-packet firewall bypass also surfaced (Hacker News, 265 points and 83 comments).",
+          "title": "Linux kernel TCP port hijack flaw: unprivileged users can seize ports, present since kernel 4.11"
+        },
+        "ja": {
+          "action": "記録のみ。",
+          "body": "Hacker Newsで597ポイント／139コメント、Lobstersも追随。CVE-2026-143532は、非特権ユーザーがTCPポートを乗っ取ることができる脆弱性で、カーネル4.11以降に影響する。別に、21年前から存在するIPv6の細工パケットによるファイアウォール回避の脆弱性も浮上した（Hacker News、265ポイント／83コメント）。",
+          "title": "LinuxカーネルのTCPポート乗っ取り脆弱性：非特権ユーザーがポートを奪取、カーネル4.11から存在"
+        }
+      },
+      "is_new": true,
+      "level": "echo",
+      "links": [
+        "https://www.openwall.com/lists/oss-security/2026/12/07/3"
+      ],
+      "sources": [
+        "Hacker News",
+        "Lobsters"
+      ],
+      "title": "Linux 内核 TCP 端口劫持漏洞：非特权用户可劫持端口，自 4.11 内核存在",
+      "plugins": {
+        "momentum": {
+          "score": 36
+        }
+      }
+    },
+    {
+      "action": "仅记录。",
+      "body": "The Decoder 12 月 7 日报道 + Lobsters 47 分：一款字体把爬取的网页文字变成 AI 眼中的乱码，人眼阅读不受影响；内容创作者反爬的新小工具。",
+      "i18n": {
+        "en": {
+          "action": "Just record it.",
+          "body": "Reported by The Decoder on December 7, with 47 points on Lobsters: a font that turns scraped web text into gibberish for AI bots while remaining readable to human eyes — a small new anti-scraping tool for content creators.",
+          "title": "Sans AI font: readable to humans, gibberish to AI scrapers"
+        },
+        "ja": {
+          "action": "記録のみ。",
+          "body": "The Decoderが12月7日に報じ、Lobstersで47ポイントを獲得した。スクレイピングされたウェブのテキストをAIにとっての意味不明な文字列に変えるフォントで、人間の目には普通に読める。コンテンツ制作者向けの小さなアンチスクレイピング道具だ。",
+          "title": "Sans AIフォント：人間には読めるが、AIスクレイパーには意味不明"
+        }
+      },
+      "is_new": true,
+      "level": "echo",
+      "links": [
+        "https://the-decoder.com/sans-ai-font-turns-scraped-web-text-into-gibberish-for-ai-bots/"
+      ],
+      "sources": [
+        "The Decoder",
+        "Lobsters"
+      ],
+      "title": "Sans AI 字体：人眼正常读，AI 爬虫读到乱码",
+      "plugins": {
+        "momentum": {
+          "score": 36
+        }
+      }
+    }
+  ]
+}

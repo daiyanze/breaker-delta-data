@@ -3232,7 +3232,7 @@
     {
       "name": "黄仁勋复职",
       "first_seen": "2026-11-24",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-08",
       "sources": [
         "Hacker News",
         "CNBC",
@@ -3271,7 +3271,8 @@
         "Ars Technica",
         "SEC",
         "CBS News",
-        "The New Republic"
+        "The New Republic",
+        "France 24"
       ],
       "history": [
         {
@@ -3344,6 +3345,10 @@
         },
         {
           "date": "2026-12-07",
+          "grade": "must"
+        },
+        {
+          "date": "2026-12-08",
           "grade": "must"
         }
       ],
@@ -5995,7 +6000,7 @@
     {
       "name": "forma 纯 Rust 无头 Blender",
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-08",
       "sources": [
         "GitHub",
         "Draftship",
@@ -6032,6 +6037,10 @@
         },
         {
           "date": "2026-12-07",
+          "grade": "watch"
+        },
+        {
+          "date": "2026-12-08",
           "grade": "watch"
         }
       ],
@@ -6222,7 +6231,7 @@
     {
       "name": "Qwen4-35B-A3B",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-08",
       "sources": [
         "Hugging Face",
         "Hacker News",
@@ -6266,6 +6275,10 @@
         },
         {
           "date": "2026-12-07",
+          "grade": "must"
+        },
+        {
+          "date": "2026-12-08",
           "grade": "must"
         }
       ],
@@ -6969,6 +6982,114 @@
         "result": null,
         "checked_on": null,
         "_first_seen": "2026-12-07"
+      }
+    },
+    {
+      "name": "纽约时报起诉 SpaceXSI（Grok 版权）",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "sources": [
+        "Reuters",
+        "The New York Times",
+        "The Guardian",
+        "The Next Web"
+      ],
+      "history": [
+        {
+          "date": "2026-12-08",
+          "grade": "must"
+        }
+      ],
+      "review": {
+        "due": null,
+        "result": null,
+        "checked_on": null,
+        "_first_seen": "2026-12-08"
+      }
+    },
+    {
+      "name": "Instinct 与 DoorDash 合作 agent 下单",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "sources": [
+        "TechCrunch",
+        "X"
+      ],
+      "history": [
+        {
+          "date": "2026-12-08",
+          "grade": "watch"
+        }
+      ],
+      "review": {
+        "due": null,
+        "result": null,
+        "checked_on": null,
+        "_first_seen": "2026-12-08"
+      }
+    },
+    {
+      "name": "Tesla 与 SpaceX 终止合并谈判",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "sources": [
+        "Financial Times",
+        "TechCrunch",
+        "Hacker News"
+      ],
+      "history": [
+        {
+          "date": "2026-12-08",
+          "grade": "watch"
+        }
+      ],
+      "review": {
+        "due": null,
+        "result": null,
+        "checked_on": null,
+        "_first_seen": "2026-12-08"
+      }
+    },
+    {
+      "name": "Linux 内核 TCP 端口劫持漏洞 CVE-2026-143532",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "sources": [
+        "Hacker News",
+        "Lobsters"
+      ],
+      "history": [
+        {
+          "date": "2026-12-08",
+          "grade": "echo"
+        }
+      ],
+      "review": {
+        "due": null,
+        "result": null,
+        "checked_on": null,
+        "_first_seen": "2026-12-08"
+      }
+    },
+    {
+      "name": "Sans AI 字体",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "sources": [
+        "The Decoder",
+        "Lobsters"
+      ],
+      "history": [
+        {
+          "date": "2026-12-08",
+          "grade": "echo"
+        }
+      ],
+      "review": {
+        "due": null,
+        "result": null,
+        "checked_on": null,
+        "_first_seen": "2026-12-08"
       }
     }
   ]
