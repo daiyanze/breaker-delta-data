@@ -3272,7 +3272,9 @@
         "SEC",
         "CBS News",
         "The New Republic",
-        "France 24"
+        "France 24",
+        "美国司法部",
+        "NBC News"
       ],
       "history": [
         {
@@ -3345,6 +3347,10 @@
         },
         {
           "date": "2026-12-07",
+          "grade": "must"
+        },
+        {
+          "date": "2026-12-08",
           "grade": "must"
         },
         {
@@ -5099,7 +5105,7 @@
     {
       "name": "Anthropic 暂停前沿模型发布 + 后量子加密公告将至",
       "first_seen": "2026-11-30",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-08",
       "sources": [
         "Reuters",
         "Anthropic 官方博客",
@@ -5128,7 +5134,8 @@
         "Mozilla",
         "Axios",
         "The Guardian",
-        "The Wall Street Journal"
+        "The Wall Street Journal",
+        "NBC News"
       ],
       "history": [
         {
@@ -5181,6 +5188,10 @@
         },
         {
           "date": "2026-12-07",
+          "grade": "must"
+        },
+        {
+          "date": "2026-12-08",
           "grade": "must"
         }
       ],
@@ -6280,6 +6291,10 @@
         {
           "date": "2026-12-08",
           "grade": "must"
+        },
+        {
+          "date": "2026-12-08",
+          "grade": "must"
         }
       ],
       "review": {
@@ -6992,9 +7007,14 @@
         "Reuters",
         "The New York Times",
         "The Guardian",
-        "The Next Web"
+        "The Next Web",
+        "Ars Technica"
       ],
       "history": [
+        {
+          "date": "2026-12-08",
+          "grade": "must"
+        },
         {
           "date": "2026-12-08",
           "grade": "must"
@@ -7078,6 +7098,92 @@
       "sources": [
         "The Decoder",
         "Lobsters"
+      ],
+      "history": [
+        {
+          "date": "2026-12-08",
+          "grade": "echo"
+        }
+      ],
+      "review": {
+        "due": null,
+        "result": null,
+        "checked_on": null,
+        "_first_seen": "2026-12-08"
+      }
+    },
+    {
+      "name": "Nano Banana 3",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "sources": [
+        "Google 官方博客",
+        "Hacker News",
+        "TechCrunch",
+        "The Verge",
+        "OpenRouter"
+      ],
+      "history": [
+        {
+          "date": "2026-12-08",
+          "grade": "must"
+        }
+      ],
+      "review": {
+        "due": null,
+        "result": null,
+        "checked_on": null,
+        "_first_seen": "2026-12-08"
+      }
+    },
+    {
+      "name": "Copilot Fusion",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "sources": [
+        "GitHub 官方博客",
+        "Hacker News"
+      ],
+      "history": [
+        {
+          "date": "2026-12-08",
+          "grade": "watch"
+        }
+      ],
+      "review": {
+        "due": null,
+        "result": null,
+        "checked_on": null,
+        "_first_seen": "2026-12-08"
+      }
+    },
+    {
+      "name": "MiniMax MFlashKV",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "sources": [
+        "GitHub",
+        "Reddit"
+      ],
+      "history": [
+        {
+          "date": "2026-12-08",
+          "grade": "watch"
+        }
+      ],
+      "review": {
+        "due": null,
+        "result": null,
+        "checked_on": null,
+        "_first_seen": "2026-12-08"
+      }
+    },
+    {
+      "name": "HashiCorp CI 安全更新",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "sources": [
+        "Hacker News"
       ],
       "history": [
         {

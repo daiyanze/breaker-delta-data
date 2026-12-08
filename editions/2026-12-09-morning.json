@@ -1,0 +1,205 @@
+{
+  "date": "2026-12-09",
+  "items": [
+    {
+      "action": "写 tweet / 试用：图层式编辑是今年图像模型最大的可用性跳变，值得亲自上手对比 Photoshop 的日常修图流程。",
+      "body": "Google 12 月 8 日发布 Nano Banana 3，称其为迄今最精准的图像生成与编辑模型：可把一张平面图拆成背景、物体与文字图层分别编辑，支持透明背景、十六进制颜色、指定字体、8K 放大与 SVG 分层导出。官方博客（blog.google 与 DeepMind）当日连发多篇，Hacker News 605 分/310 评，TechCrunch、The Verge、Ars Technica、VentureBeat 同日跟进；OpenRouter 12 月 8 日上架 gemini-nano-banana-3，API 定价 $0.0336/1K 图，与 2.1 同价。Adobe、Figma Weave、ComfyUI 与 Unreal Engine 为启动合作伙伴。DeepMind 联合创始人 Hassabis 在 X 上发帖推广；WIRED 专访称新的 Gemini Images 界面由前 iPhone 相机设计负责人 Johnnie Manzari 主导。",
+      "i18n": {
+        "en": {
+          "action": "Write a tweet / try it: layer-based editing is the biggest usability jump for image models this year — worth testing hands-on against everyday Photoshop retouching.",
+          "body": "Google released Nano Banana 3 on December 8, calling it its most precise image generation and editing model yet: it can split a flat image into background, object and text layers for separate editing, and supports transparent backgrounds, hex colors, named fonts, 8K upscaling and layered SVG export. The official blogs (blog.google and DeepMind) published several posts the same day; the Hacker News thread reached 605 points and 310 comments, with TechCrunch, The Verge, Ars Technica and VentureBeat following the same day. OpenRouter listed gemini-nano-banana-3 on December 8, with API pricing of $0.0336 per 1K images, the same as version 2.1. Adobe, Figma Weave, ComfyUI and Unreal Engine are launch partners. DeepMind co-founder Hassabis promoted it on X; a WIRED interview says the new Gemini Images interface is led by former iPhone camera design chief Johnnie Manzari.",
+          "title": "Nano Banana 3 launches: layer-based editing takes aim at Photoshop, API listed the same day"
+        },
+        "ja": {
+          "action": "ツイートを書く／試す：レイヤー編集は今年の画像モデルで最大の使い勝手の跳躍だ。Photoshopでの日常のレタッチと実際に比べる価値がある。",
+          "body": "Googleは12月8日、Nano Banana 3を発表した。これまでで最も精密な画像生成・編集モデルだという。1枚の平面画像を背景・物体・文字のレイヤーに分解して個別に編集でき、透明背景、16進カラー、フォント指定、8Kへのアップスケール、SVGのレイヤー書き出しに対応する。公式ブログ（blog.googleとDeepMind）は当日に複数記事を公開し、Hacker Newsは605ポイント／310コメント、TechCrunch、The Verge、Ars Technica、VentureBeatも同日に報じた。OpenRouterは12月8日にgemini-nano-banana-3を掲載し、API価格は1K画像あたり0.0336ドルで、2.1と同じ。Adobe、Figma Weave、ComfyUI、Unreal Engineがローンチパートナー。DeepMind共同創業者のHassabisがXで紹介し、WIREDの取材によれば新しいGemini Imagesの界面は元iPhoneカメラ設計責任者のJohnnie Manzariが主導している。",
+          "title": "Nano Banana 3発表：レイヤー編集でPhotoshopを狙い、APIは当日掲載"
+        }
+      },
+      "title": "Nano Banana 3 发布：图层式编辑瞄准 Photoshop，API 当日上架",
+      "plugins": {
+        "momentum": {
+          "score": 26
+        },
+        "tickers": {
+          "entities": [
+            {
+              "type": "ticker",
+              "name": "GOOGL"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "action": "写 tweet / 深入研究：政策收紧的速度比技术本身更快，盯 Claude 的执行细节与各家实验室的下一步表态。",
+      "body": "Anthropic 12 月 8 日更新使用政策，禁止用 Claude 研究破解广泛使用的加密，CNBC、NBC、彭博与 TechCrunch 同日报导；Claude 官网 changelog 同步更新（Hacker News 38 分）。OpenAI 与 Anthropic 同日发布联合声明，谈近期密码学进展。微软总裁 Brad Smith 称“人类已失去对 AI 的控制”，呼吁联邦监管（The Verge、BBC、西雅图时报）；MIT Technology Review 12 月 7 日称密码恐慌暴露了传播问题，WIRED 称含糊其辞的帖子（vagueposting）正在加剧恐慌（Hacker News 62 分）。仍无比特币加密已被攻破的公开证据。",
+      "i18n": {
+        "en": {
+          "action": "Write a tweet / dig deeper: policy is tightening faster than the technology itself — watch how Claude enforces this and what the other labs say next.",
+          "body": "Anthropic updated its usage policy on December 8 to ban using Claude to research breaking widely used encryption, reported the same day by CNBC, NBC, Bloomberg and TechCrunch; the Claude changelog was updated in parallel (Hacker News, 38 points). OpenAI and Anthropic published a joint statement the same day on recent advances in cryptography. Microsoft president Brad Smith said “humanity has lost control” of AI and called for federal regulation (The Verge, BBC, Seattle Times); MIT Technology Review wrote on December 7 that the cryptography scare exposed a communication problem, and WIRED said vagueposting is fueling the panic (Hacker News, 62 points). There is still no public evidence that Bitcoin encryption has been broken.",
+          "title": "Post-quantum turn: Anthropic bans Claude from breaking encryption, Microsoft says humanity has lost control"
+        },
+        "ja": {
+          "action": "ツイートを書く／深掘りする：政策の引き締めは技術そのものより速い。Claudeの運用実態と各ラボの次の表明を注視する。",
+          "body": "Anthropicは12月8日、利用規約を更新し、広く使われている暗号を破る研究にClaudeを使うことを禁止した。CNBC、NBC、Bloomberg、TechCrunchが同日に報じ、Claude公式の変更履歴も更新された（Hacker News、38ポイント）。OpenAIとAnthropicは同日、暗号分野の最近の進展について共同声明を出した。Microsoft社長のBrad Smithは「人類はAIのコントロールを失った」と述べ、連邦規制を求めた（The Verge、BBC、Seattle Times）。MIT Technology Reviewは12月7日、暗号をめぐるパニックはコミュニケーションの問題を露呈したと書き、WIREDは曖昧な投稿（vagueposting）がパニックを煽っているとした（Hacker News、62ポイント）。ビットコインの暗号が破られたという公開の証拠は依然としてない。",
+          "title": "ポスト量子の新展開：AnthropicがClaudeによる暗号解読を禁止、Microsoftは「人類は制御を失った」"
+        }
+      },
+      "title": "后量子加密新转折：Anthropic 禁 Claude 破解加密，微软称人类已失控",
+      "plugins": {
+        "momentum": {
+          "score": 60
+        },
+        "tickers": {
+          "entities": [
+            {
+              "type": "ticker",
+              "name": "MSFT"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "action": "写 tweet / 深入研究：芯片管制叙事出现新裂缝——盯 12 月 9 日 10-Q 与 12 月 17 日听证。",
+      "body": "美国司法部 12 月 8 日解封补充起诉书：邵淑伟（Shuwei “Sam” Shao，中国籍，52 岁）、廖益贤（Yih-Shyan “Wally” Liaw，超微联合创始人，美国籍，71 岁）与张瑞昌（Ruei-Tsang “Steven” Chang，台湾籍，53 岁）被控合谋向中国转移含英伟达技术的服务器，涉案约 25 亿美元设备（含 B200/H200），为 Megaspeed 及其客户（含与中国军方有关联者）服务；三项罪名，每人最高 30 年。Liaw 已被捕候审，Chang 与 Shao 在逃。起诉称 2025 年 2 月英伟达与超微对 Megaspeed 设供应商限制后仍继续走私，且首次在起诉中直接把走私链与 Megaspeed 挂钩；英伟达与超微均未被起诉。消息后英伟达股价跌约 0.5%，超微跌约 4%。下一节点：12 月 9 日补交 10-Q、12 月 17 日 Lutnick 听证。",
+      "i18n": {
+        "en": {
+          "action": "Write a tweet / dig deeper: a new crack in the chip-control narrative — watch the December 9 10-Q filing and the December 17 hearing.",
+          "body": "The U.S. Department of Justice unsealed a superseding indictment on December 8: Shuwei “Sam” Shao (Chinese citizen, 52), Yih-Shyan “Wally” Liaw (Supermicro co-founder, U.S. citizen, 71) and Ruei-Tsang “Steven” Chang (Taiwan citizen, 53) are charged with conspiring to divert servers containing Nvidia technology to China, involving about $2.5 billion of equipment (including B200/H200 GPUs), for Megaspeed and its customers (including some with ties to the Chinese military); three counts, up to 30 years each. Liaw has been arrested and awaits trial; Chang and Shao remain fugitives. The indictment alleges the smuggling continued after Nvidia and Supermicro placed Megaspeed on supplier hold in February 2025, and it is the first filing to directly link the smuggling chain to Megaspeed; neither Nvidia nor Supermicro was charged. Nvidia shares fell about 0.5% and Supermicro about 4% on the news. Next nodes: the 10-Q filing due December 9 and the Lutnick hearing on December 17.",
+          "title": "Jensen Huang thread: DOJ charges 3 men over a $2.5B Nvidia chip diversion to Megaspeed"
+        },
+        "ja": {
+          "action": "ツイートを書く／深掘りする：チップ規制の物語に新たな亀裂——12月9日の10-Q提出と12月17日の公聴会を注視する。",
+          "body": "米司法省は12月8日、追加起訴状を公開した。邵淑偉（Shuwei “Sam” Shao、中国籍、52歳）、廖益賢（Yih-Shyan “Wally” Liaw、Supermicro共同創業者、米国籍、71歳）、張瑞昌（Ruei-Tsang “Steven” Chang、台湾籍、53歳）の3人が、Nvidia技術を含むサーバーを中国へ不正に移転した共謀で起訴された。涉案額は約25億ドル（B200/H200を含む）で、Megaspeedとその顧客（中国軍と関係のある者を含む）のためのものとされる。3つの罪状で、各人最大30年。Liawは逮捕され裁判待ち、ChangとShaoは逃亡中。起訴状によれば、2025年2月にNvidiaとSupermicroがMegaspeedに取引制限を設けた後も密輸は続き、起訴状が密輸網とMegaspeedを直接結びつけたのは初めて。NvidiaもSupermicroも起訴されていない。報道後、Nvidia株は約0.5％、Supermicroは約4％下落した。次の節目：12月9日の10-Q提出、12月17日のLutnick公聴会。",
+          "title": "黄仁勲スレッド新展開：司法省がMegaspeedへの25億ドル相当Nvidiaチップ横流しで3人を起訴"
+        }
+      },
+      "title": "黄仁勋复职线新进展：美司法部起诉 3 人向 Megaspeed 倒卖 25 亿美元英伟达芯片",
+      "plugins": {
+        "momentum": {
+          "score": 60
+        },
+        "tickers": {
+          "entities": [
+            {
+              "type": "ticker",
+              "name": "NVDA"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "action": "深入研究：本地部署进入“快且便宜、长思考仍会卡住”阶段，盯循环故障的复现与修复。",
+      "body": "HF likes 6,640→6,890，仍居热榜第 1，下载 133,411→155,467；unsloth GGUF 下载 1,443 万→1,704 万。r/LocalLLaMA 本周讨论中心（二手汇总 AI Signal，12 月 8 日）：实测帖称一台 16GB RTX 5070 Ti 一夜 8 小时 33 分跑出 387 万 tokens、完成 20 个里程碑，中位解码 180.2 tokens/秒；社区同时在争论量化档位（Q4 约 150 tokens/秒、Q6 约 80 tokens/秒）与长思考陷入循环的问题。OpenRouter 12 月 4 日上架。",
+      "i18n": {
+        "en": {
+          "action": "Dig deeper: local deployment has entered a “fast and cheap, but long thinking still gets stuck” phase — watch for reproductions and fixes of the looping failure.",
+          "body": "Hugging Face likes rose from 6,640 to 6,890, still No. 1 on the trending list, with downloads up from 133,411 to 155,467; the unsloth GGUF passed 14.43 million downloads to 17.04 million. r/LocalLLaMA’s discussion this week centers on it (via the AI Signal digest of December 8): one hands-on post reports a 16GB RTX 5070 Ti generating 3.87 million tokens overnight in 8 hours 33 minutes and completing 20 milestones, with median decoding of 180.2 tokens per second; the community is meanwhile debating quantization tiers (Q4 at about 150 tokens/s, Q6 at about 80 tokens/s) and long-thinking loops. OpenRouter listed it on December 4.",
+          "title": "Qwen4-35B-A3B: HF likes pass 6,800, a 16GB GPU generates 3.87M tokens overnight"
+        },
+        "ja": {
+          "action": "深掘りする：ローカル運用は「速くて安いが、長い思考はまだ詰まる」段階に入った。ループ障害の再現と修正を注視する。",
+          "body": "Hugging Faceのlikesは6,640から6,890へ、依然トレンド1位。ダウンロードは133,411から155,467へ。unsloth GGUFのダウンロードは1,443万から1,704万へ。r/LocalLLaMAの今週の議論の中心（二手まとめAI Signal、12月8日）：実測投稿によれば16GBのRTX 5070 Tiが一晩8時間33分で387万トークンを生成し、20のマイルストーンを達成、中央値のデコードは180.2トークン／秒。コミュニティでは量子化の段位（Q4は約150トークン／秒、Q6は約80トークン／秒）と、長い思考がループする問題も議論されている。OpenRouterには12月4日に掲載された。",
+          "title": "Qwen4-35B-A3B：HFのlikesが6,800超、16GB GPUが一晩で387万トークン生成"
+        }
+      },
+      "title": "Qwen4-35B-A3B：HF likes 破 6,800，16GB 显卡一夜跑出 387 万 tokens",
+      "plugins": {
+        "momentum": {
+          "score": 26
+        }
+      }
+    },
+    {
+      "action": "仅记录：等法院是否要求披露训练数据，那才是分水岭。",
+      "body": "Ars Technica 12 月 8 日跟进：诉状指马斯克设计 Grok 实时窃取突发新闻、重构报道。本期无新数字；时报诉 OpenAI 一案仍在曼哈顿法院待审。",
+      "i18n": {
+        "en": {
+          "action": "Just record: wait to see whether the court forces disclosure of training data — that is the watershed.",
+          "body": "Ars Technica followed up on December 8: the complaint alleges Musk designed Grok to steal breaking news in real time and reconstruct stories. No new figures this edition; the Times’ case against OpenAI is still pending in a Manhattan court.",
+          "title": "NYT sues SpaceXSI: Ars reports the complaint says Grok steals breaking news in real time"
+        },
+        "ja": {
+          "action": "記録のみ：裁判所が訓練データの開示を求めるかどうかを待つ。それが分水嶺だ。",
+          "body": "Ars Technicaが12月8日に追った：訴状は、マスクがGrokを速報ニュースのリアルタイム窃取と記事の再構成のために設計したと主張している。今期は新しい数字なし。OpenAIに対するTimesの訴訟は依然マンハッタン地裁で係争中。",
+          "title": "NYTがSpaceXSIを提訴：Arsによれば訴状はGrokが速報をリアルタイムで盗むと主張"
+        }
+      },
+      "title": "纽约时报诉 SpaceXSI：Ars 跟进称诉状指 Grok 实时窃取突发新闻",
+      "plugins": {
+        "momentum": {
+          "score": 32
+        }
+      }
+    },
+    {
+      "action": "立项观察 / 试用：若 1/3 成本属实，编码 agent 的性价比排序要重排。",
+      "body": "GitHub 官方博客 12 月 8 日称 Copilot Fusion 在编码 agent 评测中排第 1，成本约 Claude Opus 5.5 的 1/3（自报，Artificial Analysis 编码 agent 指数 60 分）；Hacker News 96 分/56 评。12 月 7 日晚报时仅为 X 单源观察，现双源确认，升级为关注。",
+      "i18n": {
+        "en": {
+          "action": "Watch as a project idea / try it: if the one-third cost claim holds, the value ranking of coding agents needs reshuffling.",
+          "body": "GitHub’s official blog said on December 8 that Copilot Fusion ranks No. 1 among coding agents at about one-third the cost of Claude Opus 5.5 (self-reported, 60 points on the Artificial Analysis coding-agent index); Hacker News reached 96 points and 56 comments. It was only a single-source X observation in the December 7 evening edition; now confirmed by a second source, it is upgraded to Watch.",
+          "title": "Copilot Fusion: GitHub claims the No. 1 coding agent at one-third of Opus 5.5’s cost"
+        },
+        "ja": {
+          "action": "プロジェクト候補として観察／試す：3分の1のコストが本当なら、コーディングエージェントのコスパ順位は塗り替わる。",
+          "body": "GitHub公式ブログは12月8日、Copilot Fusionがコーディングエージェント評価で1位、コストはClaude Opus 5.5の約3分の1だとした（自社発表、Artificial Analysisのコーディングエージェント指数で60ポイント）。Hacker Newsは96ポイント／56コメント。12月7日夕刊時点ではX単独の観測だったが、第二の情報源で確認できたため「注目」に格上げ。",
+          "title": "Copilot Fusion：GitHubがコーディングエージェント1位、コストはOpus 5.5の約3分の1と主張"
+        }
+      },
+      "title": "Copilot Fusion：GitHub 称编码 agent 排第 1，成本约 Opus 5.5 的 1/3",
+      "plugins": {
+        "momentum": {
+          "score": 26
+        }
+      }
+    },
+    {
+      "action": "深入研究：SSD 换显存若真接近无损，本地大模型推理的硬件门槛会大幅下移。",
+      "body": "MiniMax 开源的 MFlashKV：GitHub 2,017→2,321 stars，3 天，日均 774；M4 的 KV 缓存可卸载到 SSD。r/LocalLLaMA 12 月 7 日帖 2,294 分（二手汇总 AI Signal）：称以 SSD 替代昂贵 GPU 显存做推理、几乎无性能损失，每 GB 便宜 176 倍。12 月 8 日早报时仅为 GitHub 单源观察，现双源确认，升级为关注。",
+      "i18n": {
+        "en": {
+          "action": "Dig deeper: if SSDs really can replace VRAM with almost no loss, the hardware bar for local large-model inference drops sharply.",
+          "body": "MiniMax’s open-source MFlashKV: GitHub stars rose from 2,017 to 2,321 in 3 days, about 774 per day; it lets M4’s KV cache offload to SSD. A December 7 r/LocalLLaMA post scored 2,294 points (via the AI Signal digest): it claims SSDs can replace expensive GPU memory for inference with almost no performance hit, at 176x lower cost per GB. It was only a single-source GitHub observation in the December 8 morning edition; now confirmed by a second source, it is upgraded to Watch.",
+          "title": "MiniMax MFlashKV: KV cache offloads to SSD, 2,321 GitHub stars in 3 days"
+        },
+        "ja": {
+          "action": "深掘りする：SSDがVRAMの代わりになってほぼ無損失なら、ローカル大規模モデル推論のハードルの下がり幅は大きい。",
+          "body": "MiniMaxのオープンソースMFlashKV：GitHubのスターは2,017から2,321へ、3日間で1日平均774。M4のKVキャッシュをSSDにオフロードできる。12月7日のr/LocalLLaMA投稿は2,294ポイント（二手まとめAI Signal）：高価なGPUメモリの代わりにSSDで推論でき、性能低下はほぼなく、1GBあたり176倍安いという。今朝の時点ではGitHub単独の観測だったが、第二の情報源で確認できたため「注目」に格上げ。",
+          "title": "MiniMax MFlashKV：KVキャッシュをSSDへ、3日でGitHubスター2,321"
+        }
+      },
+      "title": "MiniMax MFlashKV：KV 缓存卸到 SSD，GitHub 3 天 2,321 stars",
+      "plugins": {
+        "momentum": {
+          "score": 26
+        }
+      }
+    },
+    {
+      "action": "仅记录：等 HashiCorp 公布影响范围再判断。",
+      "body": "HashiCorp 发布 CI 系统安全更新（HCSEC-2026-64）；Hacker News 720 分/311 评，单源。",
+      "i18n": {
+        "en": {
+          "action": "Just record: wait for HashiCorp to disclose the scope of impact before judging.",
+          "body": "HashiCorp published a security update regarding its CI systems (HCSEC-2026-64); Hacker News reached 720 points and 311 comments, single source.",
+          "title": "HashiCorp CI systems security update: 720 points on Hacker News"
+        },
+        "ja": {
+          "action": "記録のみ：HashiCorpが影響範囲を公表するのを待ってから判断する。",
+          "body": "HashiCorpがCIシステムに関するセキュリティ更新（HCSEC-2026-64）を発表した。Hacker Newsは720ポイント／311コメント、単一情報源。",
+          "title": "HashiCorpのCIシステム更新：Hacker Newsで720ポイント"
+        }
+      },
+      "title": "HashiCorp CI 系统安全更新：HN 720 分",
+      "plugins": {
+        "momentum": {
+          "score": 26
+        }
+      }
+    }
+  ]
+}
