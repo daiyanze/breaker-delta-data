@@ -1,0 +1,278 @@
+{
+  "date": "2026-12-10",
+  "items": [
+    {
+      "action": "写 tweet / 深入研究：10-Q 是否按时提交是今日第一信号，盯众议院闭门听证有无披露。",
+      "body": "英伟达 12 月 4 日向 SEC 提交迟交通知，称内控存在重大缺陷，10-Q 延期 5 天至 12 月 9 日到期；截至本期扫描时（12 月 10 日 06:00 JST，即 12 月 9 日 16:00 美东）尚未确认提交，财会团队仍以当日提交为目标，部分董事希望延后。股东 Rob Jennis 12 月 7 日在特拉华起诉董事会，称 11 月 23 日复职黄仁勋时外部调查尚未完成。黄仁勋今日（12 月 10 日）出席众议院情报委员会闭门听证；路透/Ipsos 民调显示美国人对黄仁勋态度转冷。12 月 17 日 Lutnick 听证不变。",
+      "i18n": {
+        "en": {
+          "action": "Write a tweet / dig deeper: whether the 10-Q lands on time is today's first signal — watch for any disclosures from the closed House hearing.",
+          "body": "Nvidia filed a late-filing notice with the SEC on December 4, citing material weaknesses in internal controls, which pushed its 10-Q deadline to December 9 under a five-day extension; as of this scan (06:00 JST on December 10, 16:00 EST on December 9) the filing had not been confirmed, with the finance team still targeting December 9 while some directors wanted more time. Shareholder Rob Jennis sued the board in Delaware on December 7, arguing it reinstated Huang on November 23 before the outside investigation was complete. Huang testifies today (December 10) in a closed House Intelligence Committee hearing, and a Reuters/Ipsos poll shows Americans have turned cold on him. The Lutnick hearing stays set for December 17.",
+          "title": "Nvidia's 10-Q due today: Huang faces closed House hearing, board sued"
+        },
+        "ja": {
+          "action": "ツイートを書く／深掘りする：10-Qが期限内に提出されるかが本日の最初のシグナルだ。下院の非公開公聴会で何が明らかになるかを注視する。",
+          "body": "Nvidiaは12月4日、内部統制に重大な不備があるとしてSECに遅延提出通知を出し、10-Qの期限は5日間の延長で12月9日となった。本スキャン時点（12月10日06:00 JST、米東部12月9日16:00）では提出は確認されておらず、財務チームは12月9日の提出を目指す一方、一部取締役はさらなる延期を望んでいる。株主Rob Jennisは12月7日、外部調査が終わる前に11月23日に黄仁勲を復職させたとして、デラウェア州で取締役会を提訴した。黄仁勲は本日（12月10日）下院情報委員会の非公開公聴会に出席する。ロイター／イプソスの世論調査では、米国人の黄仁勲への見方は冷めている。Lutnick公聴会は12月17日のまま。",
+          "title": "Nvidiaの10-Qは本日期限：黄仁勲は本日非公開公聴会へ、取締役会は提訴される"
+        }
+      },
+      "is_new": false,
+      "level": "must",
+      "links": [
+        "https://ktbb.com/post/?p=1568028",
+        "https://techfyle.com/nvidia-jensen-huang-fallout-10-q-delay/",
+        "https://www.fool.com/investing/2026/12/09/cnbc-s-jim-cramer-just-issued-a-blistering-rebuke-of-nvidia-ceo-jensen-huang/",
+        "https://valueaddvc.com/blog/jensen-huang-house-intelligence-hearing-december-10-2026-nvidia-lutnick"
+      ],
+      "sources": [
+        "美联社",
+        "TechFyle",
+        "EconoTimes",
+        "路透社",
+        "Platformer",
+        "SemiAnalysis"
+      ],
+      "title": "英伟达 10-Q 今日到期：黄仁勋今日闭门听证，股东起诉董事会",
+      "plugins": {
+        "momentum": {
+          "score": 84
+        },
+        "tickers": {
+          "entities": [
+            {
+              "type": "ticker",
+              "name": "NVDA"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "action": "写 tweet / 深入研究：政策与工程两条线都在加速，盯各家实验室的下一步表态。",
+      "body": "12 月 9 日 Chrome 把配置签名从 P-256 换成混合后量子 ML-DSA + P-256（HN 244 分/80 评）；HN 首页第一是 soghoian.net《The internet needs new locks. Don't let NSA pick them》（340 分/97 评），密歇根大学教授的《Un cri de Cœur chiffré》批评限制 LLM 密码学研究（481 分/190 评）；arXiv 新论文称针对椭圆曲线密码的量子攻击可在多数加密货币的出块时间内完成（HN 112 分/100 评，Lobsters 跟进）。仍无比特币加密已被攻破的公开证据。",
+      "i18n": {
+        "en": {
+          "action": "Write a tweet / dig deeper: policy and engineering are both accelerating — watch what the labs say next.",
+          "body": "On December 9, Chrome switched its config signing from P-256 to hybrid post-quantum ML-DSA plus P-256 (244 points, 80 comments on Hacker News). The top Hacker News post was soghoian.net's “The internet needs new locks. Don't let NSA pick them” (340 points, 97 comments), and a University of Michigan professor's “Un cri de Cœur chiffré” argued against restricting LLM cryptography research (481 points, 190 comments). A new arXiv paper says quantum attacks on elliptic-curve cryptography could fit inside the block times of most cryptocurrencies (112 points, 100 comments on HN, followed on Lobsters). There is still no public evidence that Bitcoin encryption has been broken.",
+          "title": "Post-quantum scare spreads: Chrome switches to hybrid signatures, two HN essays top the front page"
+        },
+        "ja": {
+          "action": "ツイートを書く／深掘りする：政策も技術も加速している。各ラボの次の表明を注視する。",
+          "body": "12月9日、Chromeは設定の署名をP-256からハイブリッドなポスト量子ML-DSA＋P-256に切り替えた（Hacker Newsで244ポイント／80コメント）。Hacker Newsのトップはsoghoian.netの「The internet needs new locks. Don't let NSA pick them」（340ポイント／97コメント）で、ミシガン大学教授の「Un cri de Cœur chiffré」はLLMの暗号研究への制限を批判した（481ポイント／190コメント）。arXivの新論文は、楕円曲線暗号への量子攻撃が大半の暗号資産のブロック生成時間内に収まる可能性があると主張する（HNで112ポイント／100コメント、Lobstersも追った）。ビットコインの暗号が破られたという公開の証拠は依然としてない。",
+          "title": "ポスト量子の波紋が広がる：Chromeがハイブリッド署名へ、HNで2本の檄文がトップに"
+        }
+      },
+      "is_new": false,
+      "level": "must",
+      "links": [
+        "https://soghoian.net/blog/internet-needs-new-locks/",
+        "https://web.eecs.umich.edu/~paulgrub/essay.html",
+        "https://arxiv.org/abs/2612.13694"
+      ],
+      "sources": [
+        "Hacker News",
+        "Lobsters",
+        "arXiv"
+      ],
+      "title": "后量子加密风波扩散：Chrome 切混合签名，HN 两篇檄文登顶",
+      "plugins": {
+        "momentum": {
+          "score": 41
+        }
+      }
+    },
+    {
+      "action": "立项观察：数据中心选址与电价之争正在变成两党议题，盯后续联署与听证。",
+      "body": "共和党参议员 Josh Hawley 12 月 9 日提出《Moratorium on AI Data Centers Act》，要求全美 AI 数据中心新建与升级暂停一年，除非满足五项条件：承担全部水电成本、征地补偿 150% 市价、社区听证、公开全部财政激励、不得要求签 NDA。NBC 首发，TechCrunch、彭博跟进；马萨诸塞大学阿默斯特分校民调显示仅 1/9 美国人支持在社区建数据中心；彭博称法案今年通过无望。",
+      "i18n": {
+        "en": {
+          "action": "Watch as a project idea: the data-center siting and power-price fight is becoming a bipartisan issue — watch for co-sponsors and hearings.",
+          "body": "Republican Senator Josh Hawley introduced the Moratorium on AI Data Centers Act on December 9, seeking a one-year nationwide pause on building or upgrading AI data centers unless five conditions are met: covering all utility costs, paying 150% of market value for land taken by eminent domain, holding community hearings, disclosing all financial incentives, and no non-disclosure agreements. NBC broke the story, with TechCrunch and Bloomberg following; a University of Massachusetts Amherst poll found only 1 in 9 Americans support building data centers in their communities. Bloomberg says the bill is unlikely to pass this year.",
+          "title": "Senator Hawley proposes a one-year pause on AI data center construction"
+        },
+        "ja": {
+          "action": "プロジェクト候補として観察する：データセンターの立地と電気料金をめぐる争いは超党派の議題になりつつある。共同提案者と公聴会を注視する。",
+          "body": "共和党のJosh Hawley上院議員は12月9日、「Moratorium on AI Data Centers Act」を提出した。5つの条件を満たさない限り、全米のAIデータセンターの新設と増設を1年間停止する。条件は、水道・電気代の全額負担、土地収用時に市場価格の150％を補償、住民公聴会の開催、財政優遇の全面開示、秘密保持契約の禁止。NBCが最初に報じ、TechCrunchとBloombergが続いた。マサチューセッツ大学アマースト校の世論調査では、自分の地域にデータセンターを建てることに賛成する米国人は9人に1人だけだった。Bloombergは、法案が今年成立する見込みは薄いとしている。",
+          "title": "Hawley上院議員が提案：AIデータセンター建設を1年間停止"
+        }
+      },
+      "is_new": true,
+      "level": "watch",
+      "links": [
+        "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/",
+        "https://news.bloombergtax.com/ip-law/gop-senator-hawley-presses-for-moratorium-on-ai-data-centers"
+      ],
+      "sources": [
+        "TechCrunch",
+        "NBC News",
+        "彭博"
+      ],
+      "title": "参议员 Hawley 提案：AI 数据中心建设暂停一年",
+      "plugins": {
+        "momentum": {
+          "score": 41
+        }
+      }
+    },
+    {
+      "action": "深入研究：找 AISI 原文看具体测试维度与分数，判断是否值得写 tweet。",
+      "body": "英国 AI 安全研究所（AISI）12 月 9 日发布新网络安全测试结果：月之暗面 Kimi K3.1 Pro 的表现与 Claude Mythos 5 相当。HN 139 分/45 评。",
+      "i18n": {
+        "en": {
+          "action": "Dig deeper: read the AISI post for the exact test dimensions and scores, then judge whether it is worth a tweet.",
+          "body": "The UK AI Security Institute published new cyber-range results on December 9: Moonshot AI's Kimi K3.1 Pro performs comparably to Claude Mythos 5. The Hacker News thread reached 139 points and 45 comments.",
+          "title": "Kimi K3.1 Pro matches Claude Mythos 5 in UK AISI cyber testing"
+        },
+        "ja": {
+          "action": "深掘りする：AISIの原文で具体的な評価軸と点数を確認し、ツイートにする価値があるか判断する。",
+          "body": "英国AI安全研究所（AISI）は12月9日、新しいサイバー演習の結果を発表した。月之暗面のKimi K3.1 ProはClaude Mythos 5と同等の成績だった。Hacker Newsでは139ポイント／45コメント。",
+          "title": "Kimi K3.1 Proが英AISIのサイバー評価でClaude Mythos 5と並ぶ"
+        }
+      },
+      "is_new": true,
+      "level": "watch",
+      "links": [
+        "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges"
+      ],
+      "sources": [
+        "英国 AI 安全研究所",
+        "Hacker News"
+      ],
+      "title": "Kimi K3.1 Pro 在英国 AISI 网络安全测试中与 Claude Mythos 5 相当",
+      "plugins": {
+        "momentum": {
+          "score": 36
+        }
+      }
+    },
+    {
+      "action": "仅记录 / 立项观察：车载 agent 落地的新样本，盯 2027 年实车表现。",
+      "body": "Rivian 12 月 9 日 Autonomy & AI Day 宣布：Claude 接入 Rivian Assistant 处理生产力任务，OpenAI GPT-Live 负责更自然的语音对话，星巴克语音点单按到达时间下单；自研自动驾驶芯片 RAP1 进入量产，神经网络引擎 800 TOPS，第三代计算模组 1,600 INT8 TOPS，已装员工测试车与数据中心 STAR 推理卡，2027 年上客户车。CNBC、The Verge 同日报导。",
+      "i18n": {
+        "en": {
+          "action": "Just record / watch as a project idea: a new sample of agents landing in cars — watch how the 2027 production cars actually perform.",
+          "body": "At its Autonomy & AI Day on December 9, Rivian announced that Claude is joining Rivian Assistant for productivity tasks, OpenAI's GPT-Live will handle more natural voice conversation, and Starbucks voice ordering will place orders timed to arrival. Its in-house autonomous-driving chip RAP1 has entered volume production, with a neural engine rated at 800 TOPS and a third-generation compute module at 1,600 INT8 TOPS; it is already in employee test vehicles and data-center STAR inference cards, with customer cars in 2027. CNBC and The Verge reported it the same day.",
+          "title": "Rivian adds Claude and GPT-Live, puts its own RAP1 chip into production"
+        },
+        "ja": {
+          "action": "記録のみ／プロジェクト候補として観察する：車載エージェントが現実に入る新たな事例だ。2027年の量産車の実際の出来を注視する。",
+          "body": "Rivianは12月9日のAutonomy & AI Dayで、ClaudeをRivian Assistantに組み込み生産性タスクを担わせ、OpenAIのGPT-Liveでより自然な音声会話を実現し、スターバックスの音声注文を到着時刻に合わせて行うと発表した。自社開発の自動運転チップRAP1は量産に入り、ニューラルエンジンは800 TOPS、第3世代コンピュートモジュールは1,600 INT8 TOPS。すでに社員のテスト車とデータセンターのSTAR推論カードに搭載され、顧客への搭載は2027年。CNBCとThe Vergeが同日に報じた。",
+          "title": "RivianがClaudeとGPT-Liveを搭載、自社チップRAP1を量産へ"
+        }
+      },
+      "is_new": true,
+      "level": "watch",
+      "links": [
+        "https://gptonline.ai/rivian-claude-openai-voice-ai-evs/"
+      ],
+      "sources": [
+        "CNBC",
+        "The Verge",
+        "Rivian 官方"
+      ],
+      "title": "Rivian 接入 Claude 与 GPT-Live，自研 RAP1 芯片进入量产",
+      "plugins": {
+        "momentum": {
+          "score": 41
+        }
+      }
+    },
+    {
+      "action": "写 tweet / 深入研究：训练数据版权的另一条战线，盯 1 月 11 日答辩与 Anthropic 回应。",
+      "body": "音乐出版商 12 月 4 日提交第三次修正诉状：Anthropic CEO Dario Amodei 在 11 月 2 日的取证答复中承认，他与联合创始人 Benjamin Mann 讨论过用种子下载盗版书库 LibGen 并批准了这一做法；2021 年 6 月 Mann 下载约 500 万本盗版书，2022 年 7 月又有两名员工从 Z-Library 镜像下载数百万本。出版商据此要求恢复对 Amodei 个人的直接侵权指控，714 部作品、每部最高 15 万美元法定赔偿，诉讼总标的 30 亿美元；此前 Anthropic 已与书作者达成 15 亿美元和解。TorrentFreak、Music Business Worldwide、i10X 同日报导，HN 94 分。法官 11 月 4 日曾驳回针对 Amodei 的直接侵权指控但允许修正，答辩截止 2027 年 1 月 11 日。",
+      "i18n": {
+        "en": {
+          "action": "Write a tweet / dig deeper: another front in the training-data copyright war — watch the January 11 response and Anthropic's reply.",
+          "body": "Music publishers filed a third amended complaint on December 4: in responses to requests for admission on November 2, Anthropic CEO Dario Amodei admitted he discussed obtaining the pirated book library LibGen by torrenting with co-founder Benjamin Mann and approved it; Mann downloaded about 5 million pirated books in June 2021, and two more employees torrented millions more from a Z-Library mirror in July 2022. The publishers want the direct-infringement claim against Amodei personally restored — 714 works at up to $150,000 each in statutory damages, in a $3 billion suit; Anthropic already settled with book authors for $1.5 billion. TorrentFreak, Music Business Worldwide and i10X reported it the same day; Hacker News reached 94 points. The judge dismissed the direct claim against Amodei on November 4 but allowed amendment; the response is due January 11, 2027.",
+          "title": "Anthropic CEO admits approving pirated LibGen torrenting; publishers seek $3B"
+        },
+        "ja": {
+          "action": "ツイートを書く／深掘りする：学習データ著作権をめぐるもう一つの戦線だ。1月11日の答弁とAnthropicの対応を注視する。",
+          "body": "音楽出版社は12月4日、第3次修正訴状を提出した。AnthropicのCEO、Dario Amodeiは11月2日の取証回答で、共同創業者Benjamin Mannと海賊版書籍ライブラリLibGenをトレントで取得することについて話し合い、承認したと認めた。Mannは2021年6月に約500万冊の海賊版書籍をダウンロードし、2022年7月にはさらに2人の従業員がZ-Libraryのミラーから数百万冊をトレントで取得した。出版社はAmodei個人に対する直接侵害の訴えの復活を求めている。714作品、1作品あたり最大15万ドルの法定損害賠償で、訴訟総額は30億ドル。Anthropicはすでに書籍著者らと15億ドルで和解している。TorrentFreak、Music Business Worldwide、i10Xが同日に報じ、Hacker Newsは94ポイント。裁判官は11月4日にAmodeiへの直接侵害の訴えを退けたが修正を認めた。答弁期限は2027年1月11日。",
+          "title": "Anthropic CEOが海賊版LibGenのトレント取得を承認と認める、出版社は30億ドル請求"
+        }
+      },
+      "is_new": true,
+      "level": "watch",
+      "links": [
+        "https://torrentfreak.com/anthropic-ceo-admitted-approving-libgen-torrenting-music-publishers-say/",
+        "https://www.musicbusinessworldwide.com/umpg-concord-and-abkco-file-third-amended-complaint-in-3b-lawsuit-against-anthropic-and-its-ceo/"
+      ],
+      "sources": [
+        "TorrentFreak",
+        "Music Business Worldwide",
+        "i10X",
+        "Hacker News"
+      ],
+      "title": "Anthropic CEO 承认批准 LibGen 盗版下载，音乐出版商索赔 30 亿美元",
+      "plugins": {
+        "momentum": {
+          "score": 92
+        }
+      }
+    },
+    {
+      "action": "仅记录 / 自查：用 Terraform 的读者应暂缓自动升级，等 HashiCorp 确认凭据轮换完成。",
+      "body": "HashiCorp 12 月 9 日 16:13 UTC 更新安全公告 HCSEC-2026-64：确认 HCP Terraform 环境遭未授权访问，已暂停该服务并展开调查；自托管 Vault、Terraform 等产品不受影响，迄今未发现已发布版本被篡改，签名密钥未发现被盗。事件起于 12 月 5 日：两个被劫持的机器人账号向 12 个仓库推送窃取机密的 GitHub Actions 工作流。HN 231 分/60 评，StepSecurity 还原攻击时间线。",
+      "i18n": {
+        "en": {
+          "action": "Just record / check yourself: Terraform users should pause automatic upgrades until HashiCorp confirms the credential rotation is complete.",
+          "body": "HashiCorp updated security bulletin HCSEC-2026-64 at 16:13 UTC on December 9: it has identified unauthorized access within the HCP Terraform environment and has suspended the service while investigating; self-hosted Vault, Terraform and other products are not affected, and so far there is no evidence that published releases were tampered with, nor that the signing key was stolen. The incident began on December 5, when two hijacked bot accounts pushed secret-stealing GitHub Actions workflows to 12 repositories. Hacker News reached 231 points and 60 comments, and StepSecurity reconstructed the attack timeline.",
+          "title": "HashiCorp confirms unauthorized access to HCP Terraform, suspends the service"
+        },
+        "ja": {
+          "action": "記録のみ／自己点検する：Terraformの利用者は、HashiCorpが認証情報のローテーション完了を確認するまで自動アップグレードを止めること。",
+          "body": "HashiCorpは12月9日16時13分（UTC）にセキュリティ情報HCSEC-2026-64を更新し、HCP Terraform環境への不正アクセスを確認、調査のためサービスを停止したと発表した。セルフホストのVaultやTerraformなどは影響を受けず、これまでのところ公開済みリリースの改ざんや署名鍵の盗難は確認されていない。事件は12月5日に始まった。乗っ取られた2つのボットアカウントが、秘密を盗むGitHub Actionsワークフローを12のリポジトリに送り込んだ。Hacker Newsは231ポイント／60コメントで、StepSecurityが攻撃の時系列を再構成した。",
+          "title": "HashiCorpがHCP Terraformへの不正アクセスを確認、サービスを停止"
+        }
+      },
+      "is_new": false,
+      "level": "watch",
+      "links": [
+        "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844",
+        "https://www.stepsecurity.io/blog/hashicorp-ci-bot-compromise-timeline"
+      ],
+      "sources": [
+        "HashiCorp",
+        "Hacker News",
+        "StepSecurity"
+      ],
+      "title": "HashiCorp 确认 HCP Terraform 遭未授权访问，服务已暂停",
+      "plugins": {
+        "momentum": {
+          "score": 41
+        }
+      }
+    },
+    {
+      "action": "仅记录。",
+      "body": "开源推理引擎 Magnitude 登 GitHub 日榜第 1：把模型专家层分摊到 GPU 显存、内存与 NVMe SSD 上跑，号称可在日常 Mac 与 PC 上运行大模型，Apache 2.0，目前 14,607 stars、1,233 forks；仓库创建于 2026 年 6 月 12 日，属老仓库回热。与 MiniMax MFlashKV 的 SSD 卸载思路同频。单源，待观察。",
+      "i18n": {
+        "en": {
+          "action": "Just record.",
+          "body": "Open-source inference engine Magnitude topped GitHub's daily trending list: it spreads a model's expert layers across GPU VRAM, system RAM and NVMe SSD so large models can run on everyday Macs and PCs, under Apache 2.0, now at 14,607 stars and 1,233 forks. The repository was created on June 12, 2026, so this is an older repo heating up again. It echoes MiniMax MFlashKV's SSD-offload idea. Single source; watch it.",
+          "title": "magnitudedev/magnitude: local inference engine across GPU, RAM and SSD tops GitHub daily trending"
+        },
+        "ja": {
+          "action": "記録のみ。",
+          "body": "オープンソースの推論エンジンMagnitudeがGitHubの日次トレンド1位になった。モデルのエキスパート層をGPU VRAM、システムRAM、NVMe SSDに分散させ、日常のMacやPCで大規模モデルを動かす。Apache 2.0で、現在14,607スター、1,233フォーク。リポジトリは2026年6月12日作成で、古いリポジトリの再加熱だ。MiniMax MFlashKVのSSDオフロードの発想と同調している。単一情報源。様子を見る。",
+          "title": "magnitudedev/magnitude：GPU・RAM・SSDにまたがるローカル推論エンジンがGitHub日次1位に"
+        }
+      },
+      "is_new": true,
+      "level": "echo",
+      "links": [
+        "https://github.com/magnitudedev/magnitude"
+      ],
+      "sources": [
+        "GitHub Trending"
+      ],
+      "title": "magnitudedev/magnitude：跨 GPU/RAM/SSD 的本地推理引擎登 GitHub 日榜第 1",
+      "plugins": {
+        "momentum": {
+          "score": 31
+        }
+      }
+    }
+  ]
+}

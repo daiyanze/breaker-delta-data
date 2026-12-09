@@ -22,21 +22,9 @@
           "items": [
             {
               "label": {
-                "zh": "#1 Anthropic IPO",
-                "en": "#1 Anthropic IPO",
-                "ja": "#1 Anthropic IPO"
-              },
-              "format": {
-                "zh": "动量 100 · 浪高 244",
-                "en": "Momentum 100 · heat 244",
-                "ja": "勢い 100 · 浪高 244"
-              }
-            },
-            {
-              "label": {
-                "zh": "#2 后量子加密：恐慌降温，比特币反弹破 $48,000；NSA 管制细节再发酵",
-                "en": "#2 后量子加密：恐慌降温，比特币反弹破 $48,000；NSA 管制细节再发酵",
-                "ja": "#2 后量子加密：恐慌降温，比特币反弹破 $48,000；NSA 管制细节再发酵"
+                "zh": "#1 后量子加密：恐慌降温，比特币反弹破 $48,000；NSA 管制细节再发酵",
+                "en": "#1 后量子加密：恐慌降温，比特币反弹破 $48,000；NSA 管制细节再发酵",
+                "ja": "#1 后量子加密：恐慌降温，比特币反弹破 $48,000；NSA 管制细节再发酵"
               },
               "format": {
                 "zh": "动量 93 · 浪高 204",
@@ -46,9 +34,33 @@
             },
             {
               "label": {
-                "zh": "#3 llm.asm：裸机汇编跑 Qwen4-35B，Reddit 与 YouTube 跟进，6,348 stars",
-                "en": "#3 llm.asm：裸机汇编跑 Qwen4-35B，Reddit 与 YouTube 跟进，6,348 stars",
-                "ja": "#3 llm.asm：裸机汇编跑 Qwen4-35B，Reddit 与 YouTube 跟进，6,348 stars"
+                "zh": "#2 Anthropic IPO",
+                "en": "#2 Anthropic IPO",
+                "ja": "#2 Anthropic IPO"
+              },
+              "format": {
+                "zh": "动量 92 · 浪高 151",
+                "en": "Momentum 92 · heat 151",
+                "ja": "勢い 92 · 浪高 151"
+              }
+            },
+            {
+              "label": {
+                "zh": "#3 黄仁勋 / Nvidia 风波",
+                "en": "#3 黄仁勋 / Nvidia 风波",
+                "ja": "#3 黄仁勋 / Nvidia 风波"
+              },
+              "format": {
+                "zh": "动量 84 · 浪高 212",
+                "en": "Momentum 84 · heat 212",
+                "ja": "勢い 84 · 浪高 212"
+              }
+            },
+            {
+              "label": {
+                "zh": "#4 llm.asm：裸机汇编跑 Qwen4-35B，Reddit 与 YouTube 跟进，6,348 stars",
+                "en": "#4 llm.asm：裸机汇编跑 Qwen4-35B，Reddit 与 YouTube 跟进，6,348 stars",
+                "ja": "#4 llm.asm：裸机汇编跑 Qwen4-35B，Reddit 与 YouTube 跟进，6,348 stars"
               },
               "format": {
                 "zh": "动量 84 · 浪高 131",
@@ -58,26 +70,14 @@
             },
             {
               "label": {
-                "zh": "#4 Claude「暗中破坏」指控出新证据：独立研究称无破坏，API 拒绝计费条款被翻出",
-                "en": "#4 Claude「暗中破坏」指控出新证据：独立研究称无破坏，API 拒绝计费条款被翻出",
-                "ja": "#4 Claude「暗中破坏」指控出新证据：独立研究称无破坏，API 拒绝计费条款被翻出"
+                "zh": "#5 Claude「暗中破坏」指控出新证据：独立研究称无破坏，API 拒绝计费条款被翻出",
+                "en": "#5 Claude「暗中破坏」指控出新证据：独立研究称无破坏，API 拒绝计费条款被翻出",
+                "ja": "#5 Claude「暗中破坏」指控出新证据：独立研究称无破坏，API 拒绝计费条款被翻出"
               },
               "format": {
                 "zh": "动量 76 · 浪高 164",
                 "en": "Momentum 76 · heat 164",
                 "ja": "勢い 76 · 浪高 164"
-              }
-            },
-            {
-              "label": {
-                "zh": "#5 黄仁勋 / Nvidia 风波",
-                "en": "#5 黄仁勋 / Nvidia 风波",
-                "ja": "#5 黄仁勋 / Nvidia 风波"
-              },
-              "format": {
-                "zh": "动量 69 · 浪高 168",
-                "en": "Momentum 69 · heat 168",
-                "ja": "勢い 69 · 浪高 168"
               }
             },
             {
@@ -279,21 +279,9 @@
           "items": [
             {
               "label": {
-                "zh": "#1 Anthropic IPO",
-                "en": "#1 Anthropic IPO",
-                "ja": "#1 Anthropic IPO"
-              },
-              "format": {
-                "zh": "动量 100 · 浪高 244",
-                "en": "Momentum 100 · heat 244",
-                "ja": "勢い 100 · 浪高 244"
-              }
-            },
-            {
-              "label": {
-                "zh": "#2 后量子加密：恐慌降温，比特币反弹破 $48,000；NSA 管制细节再发酵",
-                "en": "#2 后量子加密：恐慌降温，比特币反弹破 $48,000；NSA 管制细节再发酵",
-                "ja": "#2 后量子加密：恐慌降温，比特币反弹破 $48,000；NSA 管制细节再发酵"
+                "zh": "#1 后量子加密：恐慌降温，比特币反弹破 $48,000；NSA 管制细节再发酵",
+                "en": "#1 后量子加密：恐慌降温，比特币反弹破 $48,000；NSA 管制细节再发酵",
+                "ja": "#1 后量子加密：恐慌降温，比特币反弹破 $48,000；NSA 管制细节再发酵"
               },
               "format": {
                 "zh": "动量 93 · 浪高 204",
@@ -303,9 +291,33 @@
             },
             {
               "label": {
-                "zh": "#3 llm.asm：裸机汇编跑 Qwen4-35B，Reddit 与 YouTube 跟进，6,348 stars",
-                "en": "#3 llm.asm：裸机汇编跑 Qwen4-35B，Reddit 与 YouTube 跟进，6,348 stars",
-                "ja": "#3 llm.asm：裸机汇编跑 Qwen4-35B，Reddit 与 YouTube 跟进，6,348 stars"
+                "zh": "#2 Anthropic IPO",
+                "en": "#2 Anthropic IPO",
+                "ja": "#2 Anthropic IPO"
+              },
+              "format": {
+                "zh": "动量 92 · 浪高 151",
+                "en": "Momentum 92 · heat 151",
+                "ja": "勢い 92 · 浪高 151"
+              }
+            },
+            {
+              "label": {
+                "zh": "#3 黄仁勋 / Nvidia 风波",
+                "en": "#3 黄仁勋 / Nvidia 风波",
+                "ja": "#3 黄仁勋 / Nvidia 风波"
+              },
+              "format": {
+                "zh": "动量 84 · 浪高 212",
+                "en": "Momentum 84 · heat 212",
+                "ja": "勢い 84 · 浪高 212"
+              }
+            },
+            {
+              "label": {
+                "zh": "#4 llm.asm：裸机汇编跑 Qwen4-35B，Reddit 与 YouTube 跟进，6,348 stars",
+                "en": "#4 llm.asm：裸机汇编跑 Qwen4-35B，Reddit 与 YouTube 跟进，6,348 stars",
+                "ja": "#4 llm.asm：裸机汇编跑 Qwen4-35B，Reddit 与 YouTube 跟进，6,348 stars"
               },
               "format": {
                 "zh": "动量 84 · 浪高 131",
@@ -315,26 +327,14 @@
             },
             {
               "label": {
-                "zh": "#4 Claude「暗中破坏」指控出新证据：独立研究称无破坏，API 拒绝计费条款被翻出",
-                "en": "#4 Claude「暗中破坏」指控出新证据：独立研究称无破坏，API 拒绝计费条款被翻出",
-                "ja": "#4 Claude「暗中破坏」指控出新证据：独立研究称无破坏，API 拒绝计费条款被翻出"
+                "zh": "#5 Claude「暗中破坏」指控出新证据：独立研究称无破坏，API 拒绝计费条款被翻出",
+                "en": "#5 Claude「暗中破坏」指控出新证据：独立研究称无破坏，API 拒绝计费条款被翻出",
+                "ja": "#5 Claude「暗中破坏」指控出新证据：独立研究称无破坏，API 拒绝计费条款被翻出"
               },
               "format": {
                 "zh": "动量 76 · 浪高 164",
                 "en": "Momentum 76 · heat 164",
                 "ja": "勢い 76 · 浪高 164"
-              }
-            },
-            {
-              "label": {
-                "zh": "#5 黄仁勋 / Nvidia 风波",
-                "en": "#5 黄仁勋 / Nvidia 风波",
-                "ja": "#5 黄仁勋 / Nvidia 风波"
-              },
-              "format": {
-                "zh": "动量 69 · 浪高 168",
-                "en": "Momentum 69 · heat 168",
-                "ja": "勢い 69 · 浪高 168"
               }
             },
             {
@@ -536,21 +536,9 @@
           "items": [
             {
               "label": {
-                "zh": "#1 Anthropic IPO",
-                "en": "#1 Anthropic IPO",
-                "ja": "#1 Anthropic IPO"
-              },
-              "format": {
-                "zh": "动量 100 · 浪高 244",
-                "en": "Momentum 100 · heat 244",
-                "ja": "勢い 100 · 浪高 244"
-              }
-            },
-            {
-              "label": {
-                "zh": "#2 后量子加密：恐慌降温，比特币反弹破 $48,000；NSA 管制细节再发酵",
-                "en": "#2 后量子加密：恐慌降温，比特币反弹破 $48,000；NSA 管制细节再发酵",
-                "ja": "#2 后量子加密：恐慌降温，比特币反弹破 $48,000；NSA 管制细节再发酵"
+                "zh": "#1 后量子加密：恐慌降温，比特币反弹破 $48,000；NSA 管制细节再发酵",
+                "en": "#1 后量子加密：恐慌降温，比特币反弹破 $48,000；NSA 管制细节再发酵",
+                "ja": "#1 后量子加密：恐慌降温，比特币反弹破 $48,000；NSA 管制细节再发酵"
               },
               "format": {
                 "zh": "动量 93 · 浪高 204",
@@ -560,9 +548,33 @@
             },
             {
               "label": {
-                "zh": "#3 llm.asm：裸机汇编跑 Qwen4-35B，Reddit 与 YouTube 跟进，6,348 stars",
-                "en": "#3 llm.asm：裸机汇编跑 Qwen4-35B，Reddit 与 YouTube 跟进，6,348 stars",
-                "ja": "#3 llm.asm：裸机汇编跑 Qwen4-35B，Reddit 与 YouTube 跟进，6,348 stars"
+                "zh": "#2 Anthropic IPO",
+                "en": "#2 Anthropic IPO",
+                "ja": "#2 Anthropic IPO"
+              },
+              "format": {
+                "zh": "动量 92 · 浪高 151",
+                "en": "Momentum 92 · heat 151",
+                "ja": "勢い 92 · 浪高 151"
+              }
+            },
+            {
+              "label": {
+                "zh": "#3 黄仁勋 / Nvidia 风波",
+                "en": "#3 黄仁勋 / Nvidia 风波",
+                "ja": "#3 黄仁勋 / Nvidia 风波"
+              },
+              "format": {
+                "zh": "动量 84 · 浪高 212",
+                "en": "Momentum 84 · heat 212",
+                "ja": "勢い 84 · 浪高 212"
+              }
+            },
+            {
+              "label": {
+                "zh": "#4 llm.asm：裸机汇编跑 Qwen4-35B，Reddit 与 YouTube 跟进，6,348 stars",
+                "en": "#4 llm.asm：裸机汇编跑 Qwen4-35B，Reddit 与 YouTube 跟进，6,348 stars",
+                "ja": "#4 llm.asm：裸机汇编跑 Qwen4-35B，Reddit 与 YouTube 跟进，6,348 stars"
               },
               "format": {
                 "zh": "动量 84 · 浪高 131",
@@ -572,26 +584,14 @@
             },
             {
               "label": {
-                "zh": "#4 Claude「暗中破坏」指控出新证据：独立研究称无破坏，API 拒绝计费条款被翻出",
-                "en": "#4 Claude「暗中破坏」指控出新证据：独立研究称无破坏，API 拒绝计费条款被翻出",
-                "ja": "#4 Claude「暗中破坏」指控出新证据：独立研究称无破坏，API 拒绝计费条款被翻出"
+                "zh": "#5 Claude「暗中破坏」指控出新证据：独立研究称无破坏，API 拒绝计费条款被翻出",
+                "en": "#5 Claude「暗中破坏」指控出新证据：独立研究称无破坏，API 拒绝计费条款被翻出",
+                "ja": "#5 Claude「暗中破坏」指控出新证据：独立研究称无破坏，API 拒绝计费条款被翻出"
               },
               "format": {
                 "zh": "动量 76 · 浪高 164",
                 "en": "Momentum 76 · heat 164",
                 "ja": "勢い 76 · 浪高 164"
-              }
-            },
-            {
-              "label": {
-                "zh": "#5 黄仁勋 / Nvidia 风波",
-                "en": "#5 黄仁勋 / Nvidia 风波",
-                "ja": "#5 黄仁勋 / Nvidia 风波"
-              },
-              "format": {
-                "zh": "动量 69 · 浪高 168",
-                "en": "Momentum 69 · heat 168",
-                "ja": "勢い 69 · 浪高 168"
               }
             },
             {

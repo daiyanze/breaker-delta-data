@@ -1812,14 +1812,20 @@
     {
       "name": "moonshotai/Kimi-K3.1-Pro",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-11-18",
+      "last_seen": "2026-12-09",
       "sources": [
-        "Hugging Face"
+        "Hugging Face",
+        "英国 AI 安全研究所",
+        "Hacker News"
       ],
       "history": [
         {
           "date": "2026-11-18",
           "grade": "echo"
+        },
+        {
+          "date": "2026-12-09",
+          "grade": "watch"
         }
       ],
       "review": {
@@ -3277,7 +3283,11 @@
         "NBC News",
         "路透社",
         "华盛顿邮报",
-        "美联社"
+        "美联社",
+        "TechFyle",
+        "EconoTimes",
+        "Platformer",
+        "SemiAnalysis"
       ],
       "history": [
         {
@@ -3358,6 +3368,10 @@
         },
         {
           "date": "2026-12-08",
+          "grade": "must"
+        },
+        {
+          "date": "2026-12-09",
           "grade": "must"
         },
         {
@@ -5149,7 +5163,8 @@
         "NBC News",
         "微软官方博客",
         "BBC",
-        "纽约时报"
+        "纽约时报",
+        "arXiv"
       ],
       "history": [
         {
@@ -5206,6 +5221,10 @@
         },
         {
           "date": "2026-12-08",
+          "grade": "must"
+        },
+        {
+          "date": "2026-12-09",
           "grade": "must"
         },
         {
@@ -7256,7 +7275,9 @@
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-09",
       "sources": [
-        "Hacker News"
+        "Hacker News",
+        "HashiCorp",
+        "StepSecurity"
       ],
       "history": [
         {
@@ -7266,6 +7287,10 @@
         {
           "date": "2026-12-09",
           "grade": "echo"
+        },
+        {
+          "date": "2026-12-09",
+          "grade": "watch"
         }
       ],
       "review": {
@@ -7392,6 +7417,93 @@
         {
           "date": "2026-12-09",
           "grade": "watch"
+        }
+      ],
+      "review": {
+        "due": null,
+        "result": null,
+        "checked_on": null,
+        "_first_seen": "2026-12-09"
+      }
+    },
+    {
+      "name": "Hawley 数据中心暂停法案",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "sources": [
+        "TechCrunch",
+        "NBC News",
+        "彭博"
+      ],
+      "history": [
+        {
+          "date": "2026-12-09",
+          "grade": "watch"
+        }
+      ],
+      "review": {
+        "due": null,
+        "result": null,
+        "checked_on": null,
+        "_first_seen": "2026-12-09"
+      }
+    },
+    {
+      "name": "Rivian 接入 Claude + GPT-Live",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "sources": [
+        "CNBC",
+        "The Verge",
+        "Rivian 官方"
+      ],
+      "history": [
+        {
+          "date": "2026-12-09",
+          "grade": "watch"
+        }
+      ],
+      "review": {
+        "due": null,
+        "result": null,
+        "checked_on": null,
+        "_first_seen": "2026-12-09"
+      }
+    },
+    {
+      "name": "Anthropic CEO 承认批准 LibGen 盗版下载",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "sources": [
+        "TorrentFreak",
+        "Music Business Worldwide",
+        "i10X",
+        "Hacker News"
+      ],
+      "history": [
+        {
+          "date": "2026-12-09",
+          "grade": "watch"
+        }
+      ],
+      "review": {
+        "due": null,
+        "result": null,
+        "checked_on": null,
+        "_first_seen": "2026-12-09"
+      }
+    },
+    {
+      "name": "magnitudedev/magnitude",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "sources": [
+        "GitHub Trending"
+      ],
+      "history": [
+        {
+          "date": "2026-12-09",
+          "grade": "echo"
         }
       ],
       "review": {
