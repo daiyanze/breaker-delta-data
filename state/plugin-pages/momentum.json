@@ -22,9 +22,21 @@
           "items": [
             {
               "label": {
-                "zh": "#1 后量子加密：恐慌降温，比特币反弹破 $48,000；NSA 管制细节再发酵",
-                "en": "#1 后量子加密：恐慌降温，比特币反弹破 $48,000；NSA 管制细节再发酵",
-                "ja": "#1 后量子加密：恐慌降温，比特币反弹破 $48,000；NSA 管制细节再发酵"
+                "zh": "#1 Anthropic IPO",
+                "en": "#1 Anthropic IPO",
+                "ja": "#1 Anthropic IPO"
+              },
+              "format": {
+                "zh": "动量 100 · 浪高 244",
+                "en": "Momentum 100 · heat 244",
+                "ja": "勢い 100 · 浪高 244"
+              }
+            },
+            {
+              "label": {
+                "zh": "#2 后量子加密：恐慌降温，比特币反弹破 $48,000；NSA 管制细节再发酵",
+                "en": "#2 后量子加密：恐慌降温，比特币反弹破 $48,000；NSA 管制细节再发酵",
+                "ja": "#2 后量子加密：恐慌降温，比特币反弹破 $48,000；NSA 管制细节再发酵"
               },
               "format": {
                 "zh": "动量 93 · 浪高 204",
@@ -34,9 +46,9 @@
             },
             {
               "label": {
-                "zh": "#2 llm.asm：裸机汇编跑 Qwen4-35B，Reddit 与 YouTube 跟进，6,348 stars",
-                "en": "#2 llm.asm：裸机汇编跑 Qwen4-35B，Reddit 与 YouTube 跟进，6,348 stars",
-                "ja": "#2 llm.asm：裸机汇编跑 Qwen4-35B，Reddit 与 YouTube 跟进，6,348 stars"
+                "zh": "#3 llm.asm：裸机汇编跑 Qwen4-35B，Reddit 与 YouTube 跟进，6,348 stars",
+                "en": "#3 llm.asm：裸机汇编跑 Qwen4-35B，Reddit 与 YouTube 跟进，6,348 stars",
+                "ja": "#3 llm.asm：裸机汇编跑 Qwen4-35B，Reddit 与 YouTube 跟进，6,348 stars"
               },
               "format": {
                 "zh": "动量 84 · 浪高 131",
@@ -46,9 +58,9 @@
             },
             {
               "label": {
-                "zh": "#3 Claude「暗中破坏」指控出新证据：独立研究称无破坏，API 拒绝计费条款被翻出",
-                "en": "#3 Claude「暗中破坏」指控出新证据：独立研究称无破坏，API 拒绝计费条款被翻出",
-                "ja": "#3 Claude「暗中破坏」指控出新证据：独立研究称无破坏，API 拒绝计费条款被翻出"
+                "zh": "#4 Claude「暗中破坏」指控出新证据：独立研究称无破坏，API 拒绝计费条款被翻出",
+                "en": "#4 Claude「暗中破坏」指控出新证据：独立研究称无破坏，API 拒绝计费条款被翻出",
+                "ja": "#4 Claude「暗中破坏」指控出新证据：独立研究称无破坏，API 拒绝计费条款被翻出"
               },
               "format": {
                 "zh": "动量 76 · 浪高 164",
@@ -58,9 +70,21 @@
             },
             {
               "label": {
-                "zh": "#4 forma：1.2MB 纯 Rust 无头 Blender，一天 6,223 stars",
-                "en": "#4 forma：1.2MB 纯 Rust 无头 Blender，一天 6,223 stars",
-                "ja": "#4 forma：1.2MB 纯 Rust 无头 Blender，一天 6,223 stars"
+                "zh": "#5 黄仁勋 / Nvidia 风波",
+                "en": "#5 黄仁勋 / Nvidia 风波",
+                "ja": "#5 黄仁勋 / Nvidia 风波"
+              },
+              "format": {
+                "zh": "动量 69 · 浪高 168",
+                "en": "Momentum 69 · heat 168",
+                "ja": "勢い 69 · 浪高 168"
+              }
+            },
+            {
+              "label": {
+                "zh": "#6 forma：1.2MB 纯 Rust 无头 Blender，一天 6,223 stars",
+                "en": "#6 forma：1.2MB 纯 Rust 无头 Blender，一天 6,223 stars",
+                "ja": "#6 forma：1.2MB 纯 Rust 无头 Blender，一天 6,223 stars"
               },
               "format": {
                 "zh": "动量 67 · 浪高 144",
@@ -70,9 +94,9 @@
             },
             {
               "label": {
-                "zh": "#5 GPT-6 Astra 主导标准模型格点证明：50 年难题出现新解法",
-                "en": "#5 GPT-6 Astra 主导标准模型格点证明：50 年难题出现新解法",
-                "ja": "#5 GPT-6 Astra 主导标准模型格点证明：50 年难题出现新解法"
+                "zh": "#7 GPT-6 Astra 主导标准模型格点证明：50 年难题出现新解法",
+                "en": "#7 GPT-6 Astra 主导标准模型格点证明：50 年难题出现新解法",
+                "ja": "#7 GPT-6 Astra 主导标准模型格点证明：50 年难题出现新解法"
               },
               "format": {
                 "zh": "动量 66 · 浪高 126",
@@ -82,38 +106,14 @@
             },
             {
               "label": {
-                "zh": "#6 黎曼猜想证明声称：无新决定性进展，降为关注",
-                "en": "#6 黎曼猜想证明声称：无新决定性进展，降为关注",
-                "ja": "#6 黎曼猜想证明声称：无新决定性进展，降为关注"
+                "zh": "#8 黎曼猜想证明声称：无新决定性进展，降为关注",
+                "en": "#8 黎曼猜想证明声称：无新决定性进展，降为关注",
+                "ja": "#8 黎曼猜想证明声称：无新决定性进展，降为关注"
               },
               "format": {
                 "zh": "动量 63 · 浪高 134",
                 "en": "Momentum 63 · heat 134",
                 "ja": "勢い 63 · 浪高 134"
-              }
-            },
-            {
-              "label": {
-                "zh": "#7 Anthropic IPO",
-                "en": "#7 Anthropic IPO",
-                "ja": "#7 Anthropic IPO"
-              },
-              "format": {
-                "zh": "动量 60 · 浪高 10",
-                "en": "Momentum 60 · heat 10",
-                "ja": "勢い 60 · 浪高 10"
-              }
-            },
-            {
-              "label": {
-                "zh": "#8 黄仁勋 / Nvidia 风波",
-                "en": "#8 黄仁勋 / Nvidia 风波",
-                "ja": "#8 黄仁勋 / Nvidia 风波"
-              },
-              "format": {
-                "zh": "动量 60 · 浪高 10",
-                "en": "Momentum 60 · heat 10",
-                "ja": "勢い 60 · 浪高 10"
               }
             },
             {
@@ -279,9 +279,21 @@
           "items": [
             {
               "label": {
-                "zh": "#1 后量子加密：恐慌降温，比特币反弹破 $48,000；NSA 管制细节再发酵",
-                "en": "#1 后量子加密：恐慌降温，比特币反弹破 $48,000；NSA 管制细节再发酵",
-                "ja": "#1 后量子加密：恐慌降温，比特币反弹破 $48,000；NSA 管制细节再发酵"
+                "zh": "#1 Anthropic IPO",
+                "en": "#1 Anthropic IPO",
+                "ja": "#1 Anthropic IPO"
+              },
+              "format": {
+                "zh": "动量 100 · 浪高 244",
+                "en": "Momentum 100 · heat 244",
+                "ja": "勢い 100 · 浪高 244"
+              }
+            },
+            {
+              "label": {
+                "zh": "#2 后量子加密：恐慌降温，比特币反弹破 $48,000；NSA 管制细节再发酵",
+                "en": "#2 后量子加密：恐慌降温，比特币反弹破 $48,000；NSA 管制细节再发酵",
+                "ja": "#2 后量子加密：恐慌降温，比特币反弹破 $48,000；NSA 管制细节再发酵"
               },
               "format": {
                 "zh": "动量 93 · 浪高 204",
@@ -291,9 +303,9 @@
             },
             {
               "label": {
-                "zh": "#2 llm.asm：裸机汇编跑 Qwen4-35B，Reddit 与 YouTube 跟进，6,348 stars",
-                "en": "#2 llm.asm：裸机汇编跑 Qwen4-35B，Reddit 与 YouTube 跟进，6,348 stars",
-                "ja": "#2 llm.asm：裸机汇编跑 Qwen4-35B，Reddit 与 YouTube 跟进，6,348 stars"
+                "zh": "#3 llm.asm：裸机汇编跑 Qwen4-35B，Reddit 与 YouTube 跟进，6,348 stars",
+                "en": "#3 llm.asm：裸机汇编跑 Qwen4-35B，Reddit 与 YouTube 跟进，6,348 stars",
+                "ja": "#3 llm.asm：裸机汇编跑 Qwen4-35B，Reddit 与 YouTube 跟进，6,348 stars"
               },
               "format": {
                 "zh": "动量 84 · 浪高 131",
@@ -303,9 +315,9 @@
             },
             {
               "label": {
-                "zh": "#3 Claude「暗中破坏」指控出新证据：独立研究称无破坏，API 拒绝计费条款被翻出",
-                "en": "#3 Claude「暗中破坏」指控出新证据：独立研究称无破坏，API 拒绝计费条款被翻出",
-                "ja": "#3 Claude「暗中破坏」指控出新证据：独立研究称无破坏，API 拒绝计费条款被翻出"
+                "zh": "#4 Claude「暗中破坏」指控出新证据：独立研究称无破坏，API 拒绝计费条款被翻出",
+                "en": "#4 Claude「暗中破坏」指控出新证据：独立研究称无破坏，API 拒绝计费条款被翻出",
+                "ja": "#4 Claude「暗中破坏」指控出新证据：独立研究称无破坏，API 拒绝计费条款被翻出"
               },
               "format": {
                 "zh": "动量 76 · 浪高 164",
@@ -315,9 +327,21 @@
             },
             {
               "label": {
-                "zh": "#4 forma：1.2MB 纯 Rust 无头 Blender，一天 6,223 stars",
-                "en": "#4 forma：1.2MB 纯 Rust 无头 Blender，一天 6,223 stars",
-                "ja": "#4 forma：1.2MB 纯 Rust 无头 Blender，一天 6,223 stars"
+                "zh": "#5 黄仁勋 / Nvidia 风波",
+                "en": "#5 黄仁勋 / Nvidia 风波",
+                "ja": "#5 黄仁勋 / Nvidia 风波"
+              },
+              "format": {
+                "zh": "动量 69 · 浪高 168",
+                "en": "Momentum 69 · heat 168",
+                "ja": "勢い 69 · 浪高 168"
+              }
+            },
+            {
+              "label": {
+                "zh": "#6 forma：1.2MB 纯 Rust 无头 Blender，一天 6,223 stars",
+                "en": "#6 forma：1.2MB 纯 Rust 无头 Blender，一天 6,223 stars",
+                "ja": "#6 forma：1.2MB 纯 Rust 无头 Blender，一天 6,223 stars"
               },
               "format": {
                 "zh": "动量 67 · 浪高 144",
@@ -327,9 +351,9 @@
             },
             {
               "label": {
-                "zh": "#5 GPT-6 Astra 主导标准模型格点证明：50 年难题出现新解法",
-                "en": "#5 GPT-6 Astra 主导标准模型格点证明：50 年难题出现新解法",
-                "ja": "#5 GPT-6 Astra 主导标准模型格点证明：50 年难题出现新解法"
+                "zh": "#7 GPT-6 Astra 主导标准模型格点证明：50 年难题出现新解法",
+                "en": "#7 GPT-6 Astra 主导标准模型格点证明：50 年难题出现新解法",
+                "ja": "#7 GPT-6 Astra 主导标准模型格点证明：50 年难题出现新解法"
               },
               "format": {
                 "zh": "动量 66 · 浪高 126",
@@ -339,38 +363,14 @@
             },
             {
               "label": {
-                "zh": "#6 黎曼猜想证明声称：无新决定性进展，降为关注",
-                "en": "#6 黎曼猜想证明声称：无新决定性进展，降为关注",
-                "ja": "#6 黎曼猜想证明声称：无新决定性进展，降为关注"
+                "zh": "#8 黎曼猜想证明声称：无新决定性进展，降为关注",
+                "en": "#8 黎曼猜想证明声称：无新决定性进展，降为关注",
+                "ja": "#8 黎曼猜想证明声称：无新决定性进展，降为关注"
               },
               "format": {
                 "zh": "动量 63 · 浪高 134",
                 "en": "Momentum 63 · heat 134",
                 "ja": "勢い 63 · 浪高 134"
-              }
-            },
-            {
-              "label": {
-                "zh": "#7 Anthropic IPO",
-                "en": "#7 Anthropic IPO",
-                "ja": "#7 Anthropic IPO"
-              },
-              "format": {
-                "zh": "动量 60 · 浪高 10",
-                "en": "Momentum 60 · heat 10",
-                "ja": "勢い 60 · 浪高 10"
-              }
-            },
-            {
-              "label": {
-                "zh": "#8 黄仁勋 / Nvidia 风波",
-                "en": "#8 黄仁勋 / Nvidia 风波",
-                "ja": "#8 黄仁勋 / Nvidia 风波"
-              },
-              "format": {
-                "zh": "动量 60 · 浪高 10",
-                "en": "Momentum 60 · heat 10",
-                "ja": "勢い 60 · 浪高 10"
               }
             },
             {
@@ -536,9 +536,21 @@
           "items": [
             {
               "label": {
-                "zh": "#1 后量子加密：恐慌降温，比特币反弹破 $48,000；NSA 管制细节再发酵",
-                "en": "#1 后量子加密：恐慌降温，比特币反弹破 $48,000；NSA 管制细节再发酵",
-                "ja": "#1 后量子加密：恐慌降温，比特币反弹破 $48,000；NSA 管制细节再发酵"
+                "zh": "#1 Anthropic IPO",
+                "en": "#1 Anthropic IPO",
+                "ja": "#1 Anthropic IPO"
+              },
+              "format": {
+                "zh": "动量 100 · 浪高 244",
+                "en": "Momentum 100 · heat 244",
+                "ja": "勢い 100 · 浪高 244"
+              }
+            },
+            {
+              "label": {
+                "zh": "#2 后量子加密：恐慌降温，比特币反弹破 $48,000；NSA 管制细节再发酵",
+                "en": "#2 后量子加密：恐慌降温，比特币反弹破 $48,000；NSA 管制细节再发酵",
+                "ja": "#2 后量子加密：恐慌降温，比特币反弹破 $48,000；NSA 管制细节再发酵"
               },
               "format": {
                 "zh": "动量 93 · 浪高 204",
@@ -548,9 +560,9 @@
             },
             {
               "label": {
-                "zh": "#2 llm.asm：裸机汇编跑 Qwen4-35B，Reddit 与 YouTube 跟进，6,348 stars",
-                "en": "#2 llm.asm：裸机汇编跑 Qwen4-35B，Reddit 与 YouTube 跟进，6,348 stars",
-                "ja": "#2 llm.asm：裸机汇编跑 Qwen4-35B，Reddit 与 YouTube 跟进，6,348 stars"
+                "zh": "#3 llm.asm：裸机汇编跑 Qwen4-35B，Reddit 与 YouTube 跟进，6,348 stars",
+                "en": "#3 llm.asm：裸机汇编跑 Qwen4-35B，Reddit 与 YouTube 跟进，6,348 stars",
+                "ja": "#3 llm.asm：裸机汇编跑 Qwen4-35B，Reddit 与 YouTube 跟进，6,348 stars"
               },
               "format": {
                 "zh": "动量 84 · 浪高 131",
@@ -560,9 +572,9 @@
             },
             {
               "label": {
-                "zh": "#3 Claude「暗中破坏」指控出新证据：独立研究称无破坏，API 拒绝计费条款被翻出",
-                "en": "#3 Claude「暗中破坏」指控出新证据：独立研究称无破坏，API 拒绝计费条款被翻出",
-                "ja": "#3 Claude「暗中破坏」指控出新证据：独立研究称无破坏，API 拒绝计费条款被翻出"
+                "zh": "#4 Claude「暗中破坏」指控出新证据：独立研究称无破坏，API 拒绝计费条款被翻出",
+                "en": "#4 Claude「暗中破坏」指控出新证据：独立研究称无破坏，API 拒绝计费条款被翻出",
+                "ja": "#4 Claude「暗中破坏」指控出新证据：独立研究称无破坏，API 拒绝计费条款被翻出"
               },
               "format": {
                 "zh": "动量 76 · 浪高 164",
@@ -572,9 +584,21 @@
             },
             {
               "label": {
-                "zh": "#4 forma：1.2MB 纯 Rust 无头 Blender，一天 6,223 stars",
-                "en": "#4 forma：1.2MB 纯 Rust 无头 Blender，一天 6,223 stars",
-                "ja": "#4 forma：1.2MB 纯 Rust 无头 Blender，一天 6,223 stars"
+                "zh": "#5 黄仁勋 / Nvidia 风波",
+                "en": "#5 黄仁勋 / Nvidia 风波",
+                "ja": "#5 黄仁勋 / Nvidia 风波"
+              },
+              "format": {
+                "zh": "动量 69 · 浪高 168",
+                "en": "Momentum 69 · heat 168",
+                "ja": "勢い 69 · 浪高 168"
+              }
+            },
+            {
+              "label": {
+                "zh": "#6 forma：1.2MB 纯 Rust 无头 Blender，一天 6,223 stars",
+                "en": "#6 forma：1.2MB 纯 Rust 无头 Blender，一天 6,223 stars",
+                "ja": "#6 forma：1.2MB 纯 Rust 无头 Blender，一天 6,223 stars"
               },
               "format": {
                 "zh": "动量 67 · 浪高 144",
@@ -584,9 +608,9 @@
             },
             {
               "label": {
-                "zh": "#5 GPT-6 Astra 主导标准模型格点证明：50 年难题出现新解法",
-                "en": "#5 GPT-6 Astra 主导标准模型格点证明：50 年难题出现新解法",
-                "ja": "#5 GPT-6 Astra 主导标准模型格点证明：50 年难题出现新解法"
+                "zh": "#7 GPT-6 Astra 主导标准模型格点证明：50 年难题出现新解法",
+                "en": "#7 GPT-6 Astra 主导标准模型格点证明：50 年难题出现新解法",
+                "ja": "#7 GPT-6 Astra 主导标准模型格点证明：50 年难题出现新解法"
               },
               "format": {
                 "zh": "动量 66 · 浪高 126",
@@ -596,38 +620,14 @@
             },
             {
               "label": {
-                "zh": "#6 黎曼猜想证明声称：无新决定性进展，降为关注",
-                "en": "#6 黎曼猜想证明声称：无新决定性进展，降为关注",
-                "ja": "#6 黎曼猜想证明声称：无新决定性进展，降为关注"
+                "zh": "#8 黎曼猜想证明声称：无新决定性进展，降为关注",
+                "en": "#8 黎曼猜想证明声称：无新决定性进展，降为关注",
+                "ja": "#8 黎曼猜想证明声称：无新决定性进展，降为关注"
               },
               "format": {
                 "zh": "动量 63 · 浪高 134",
                 "en": "Momentum 63 · heat 134",
                 "ja": "勢い 63 · 浪高 134"
-              }
-            },
-            {
-              "label": {
-                "zh": "#7 Anthropic IPO",
-                "en": "#7 Anthropic IPO",
-                "ja": "#7 Anthropic IPO"
-              },
-              "format": {
-                "zh": "动量 60 · 浪高 10",
-                "en": "Momentum 60 · heat 10",
-                "ja": "勢い 60 · 浪高 10"
-              }
-            },
-            {
-              "label": {
-                "zh": "#8 黄仁勋 / Nvidia 风波",
-                "en": "#8 黄仁勋 / Nvidia 风波",
-                "ja": "#8 黄仁勋 / Nvidia 风波"
-              },
-              "format": {
-                "zh": "动量 60 · 浪高 10",
-                "en": "Momentum 60 · heat 10",
-                "ja": "勢い 60 · 浪高 10"
               }
             },
             {

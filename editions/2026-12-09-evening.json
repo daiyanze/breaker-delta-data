@@ -1,0 +1,318 @@
+{
+  "date": "2026-12-09",
+  "items": [
+    {
+      "action": "写 tweet / 试用：图层式编辑是今年图像模型最大的可用性跳变，值得亲自上手对比 Photoshop 的日常修图流程。",
+      "body": "Google 12 月 8 日发布的 Nano Banana 3 晚间继续发酵：Hacker News 帖子从早报 605 分/310 评涨到 1,035 分/497 评，仍居首页；Google 博客 12 月 8 日宣布已接入 Search，可直接在搜索里生成与编辑图片；The Verge、Ars Technica、The Decoder 同日跟进评测，指向一致：图层式编辑瞄准 Photoshop。OpenRouter API 定价 $0.0336/1K 图，与 2.1 同价。",
+      "i18n": {
+        "en": {
+          "action": "Write a tweet / try it: layer-based editing is the biggest usability jump for image models this year — worth testing hands-on against everyday Photoshop retouching.",
+          "body": "Nano Banana 3, released by Google on December 8, kept fermenting into the evening: the Hacker News thread rose from 605 points and 310 comments in the morning edition to 1,035 points and 497 comments, still on the front page; Google's blog announced on December 8 that it is now in Search, so images can be generated and edited right inside search; The Verge, Ars Technica and The Decoder followed the same day with reviews pointing the same way — layer-based editing takes aim at Photoshop. OpenRouter's API price is $0.0336 per 1K images, the same as version 2.1.",
+          "title": "Nano Banana 3 keeps climbing: Hacker News 605 to 1,035 points, now inside Google Search"
+        },
+        "ja": {
+          "action": "ツイートを書く／試す：レイヤー編集は今年の画像モデルで最大の使い勝手の跳躍だ。Photoshopでの日常のレタッチと実際に比べる価値がある。",
+          "body": "Googleが12月8日に発表したNano Banana 3は夕方も盛り上がりが続いている。Hacker Newsは朝刊の605ポイント／310コメントから1,035ポイント／497コメントへ、依然トップページに掲載。Googleのブログは12月8日、Searchへの統合を発表し、検索の中で直接画像を生成・編集できるようになった。The Verge、Ars Technica、The Decoderも同日にレビューを出し、指摘は一致している。レイヤー編集でPhotoshopを狙う。OpenRouterのAPI価格は1K画像あたり0.0336ドルで、2.1と同じ。",
+          "title": "Nano Banana 3はさらに上昇：Hacker Newsが605から1,035ポイントへ、Google検索にも搭載"
+        }
+      },
+      "is_new": false,
+      "level": "must",
+      "links": [
+        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+        "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+        "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator"
+      ],
+      "sources": [
+        "Google 官方博客",
+        "Hacker News",
+        "The Verge",
+        "Ars Technica",
+        "The Decoder"
+      ],
+      "title": "Nano Banana 3 热度继续冲高：HN 605→1,035 分，进 Google Search",
+      "plugins": {
+        "momentum": {
+          "score": 51
+        },
+        "tickers": {
+          "entities": [
+            {
+              "type": "ticker",
+              "name": "GOOGL"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "action": "写 tweet / 深入研究：政策收紧的速度比技术本身更快，盯 Claude 的执行细节与各家实验室的下一步表态。",
+      "body": "Anthropic 12 月 8 日更新使用政策，禁止用 Claude 开发破解广泛使用加密的新方法，防护已在 Opus 5.5、Fable 5.2、Mythos 5.2 上线，Anthropic 称预计影响不到 0.006% 的 Opus 会话；路透、CNBC、BBC、卫报同日报导。微软同日发官方博客《AI safety can't wait》，总裁 Brad Smith 称 AI 已“超出人类控制”，呼吁紧急立法；BBC、卫报、纽约时报 12 月 9 日跟进。《纽约时报》披露：涉事弱点是椭圆曲线密码的一个较弱变体，Anthropic 10 月发现、OpenAI 11 月复现。仍无比特币加密已被攻破的公开证据。",
+      "i18n": {
+        "en": {
+          "action": "Write a tweet / dig deeper: policy is tightening faster than the technology itself — watch how Claude enforces this and what the other labs say next.",
+          "body": "Anthropic updated its usage policy on December 8 to ban using Claude to develop new methods for breaking widely used encryption; the safeguards are live on Opus 5.5, Fable 5.2 and Mythos 5.2, and Anthropic says they are expected to affect under 0.006% of Opus sessions; Reuters, CNBC, BBC and The Guardian reported it the same day. Microsoft published an official blog post the same day, “AI safety can't wait,” with president Brad Smith saying AI has slipped “beyond our control” and calling for urgent legislation; BBC, The Guardian and The New York Times followed on December 9. The New York Times disclosed that the weakness involves a weaker variant of elliptic-curve cryptography, found by Anthropic in October and replicated by OpenAI in November. There is still no public evidence that Bitcoin encryption has been broken.",
+          "title": "Post-quantum escalation: Anthropic bans Claude from breaking encryption, Microsoft calls for laws"
+        },
+        "ja": {
+          "action": "ツイートを書く／深掘りする：政策の引き締めは技術そのものより速い。Claudeの運用実態と各ラボの次の表明を注視する。",
+          "body": "Anthropicは12月8日、利用規約を更新し、広く使われている暗号を破る新しい手法の開発にClaudeを使うことを禁止した。防御策はOpus 5.5、Fable 5.2、Mythos 5.2で稼働しており、AnthropicによればOpusのセッションの0.006％未満にしか影響しない見込み。ロイター、CNBC、BBC、ガーディアンが同日に報じた。Microsoftも同日、公式ブログ「AI safety can't wait」を公開し、Brad Smith社長はAIが「人間の制御を超えた」と述べて緊急の法整備を求めた。BBC、ガーディアン、ニューヨーク・タイムズが12月9日に続いた。ニューヨーク・タイムズによれば、問題の弱点は楕円曲線暗号の脆弱な変種で、Anthropicが10月に発見し、OpenAIが11月に再現した。ビットコインの暗号が破られたという公開の証拠は依然としてない。",
+          "title": "ポスト量子の緊張がさらに高まる：AnthropicがClaudeによる暗号解読を禁止、Microsoftは法整備を要求"
+        }
+      },
+      "is_new": false,
+      "level": "must",
+      "links": [
+        "https://www.reuters.com/legal/litigation/anthropic-bars-claude-use-new-methods-break-encryption-2026-12-08/",
+        "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
+        "https://claude.com/changelog/cyber-safeguards-cryptanalysis"
+      ],
+      "sources": [
+        "Anthropic",
+        "Reuters",
+        "微软官方博客",
+        "BBC",
+        "The Guardian",
+        "The Verge",
+        "TechCrunch",
+        "纽约时报"
+      ],
+      "title": "后量子加密再升级：Anthropic 禁 Claude 破解加密，微软呼吁立法",
+      "plugins": {
+        "momentum": {
+          "score": 100
+        },
+        "tickers": {
+          "entities": [
+            {
+              "type": "ticker",
+              "name": "MSFT"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "action": "写 tweet / 深入研究：芯片管制叙事出现新裂缝——盯今日 10-Q 与 12 月 17 日听证。",
+      "body": "美司法部 12 月 8 日解封的补充起诉书继续发酵：路透、华盛顿邮报、美联社 12 月 9 日跟进，邵淑伟、廖益贤（超微联合创始人）、张瑞昌被控合谋向中国转移含英伟达技术的服务器，涉案约 25 亿美元设备（含 B200/H200），为 Megaspeed 及其客户服务；三项罪名，每人最高 30 年；Liaw 已被捕，另两人在逃；英伟达与超微均未被起诉。下一节点就是今天：英伟达补交 10-Q 到期，12 月 17 日 Lutnick 听证。",
+      "i18n": {
+        "en": {
+          "action": "Write a tweet / dig deeper: a new crack in the chip-control narrative — watch today's 10-Q filing and the December 17 hearing.",
+          "body": "The superseding indictment unsealed by the U.S. Department of Justice on December 8 kept fermenting: Reuters, The Washington Post and the Associated Press followed on December 9. Shuwei Shao, Yih-Shyan Liaw (Supermicro co-founder) and Ruei-Tsang Chang are charged with conspiring to divert servers containing Nvidia technology to China, involving about $2.5 billion of equipment (including B200/H200 GPUs), for Megaspeed and its customers; three counts, up to 30 years each. Liaw has been arrested; the other two remain fugitives. Neither Nvidia nor Supermicro was charged. The next node is today: Nvidia's late 10-Q filing is due, and the Lutnick hearing follows on December 17.",
+          "title": "Megaspeed case keeps fermenting: Reuters and the Post follow up, Nvidia's 10-Q due today"
+        },
+        "ja": {
+          "action": "ツイートを書く／深掘りする：チップ規制の物語に新たな亀裂——本日の10-Q提出と12月17日の公聴会を注視する。",
+          "body": "米司法省が12月8日に公開した追加起訴状はさらに広がりを見せている。ロイター、ワシントン・ポスト、AP通信が12月9日に続いた。邵淑偉、廖益賢（Supermicro共同創業者）、張瑞昌の3人が、Nvidia技術を含むサーバーを中国へ不正に移転した共謀で起訴された。涉案額は約25億ドル（B200/H200を含む）で、Megaspeedとその顧客のためのものとされる。3つの罪状で、各人最大30年。Liawは逮捕され、残る2人は逃亡中。NvidiaもSupermicroも起訴されていない。次の節目は本日。Nvidiaの遅延していた10-Qの提出期限で、12月17日にはLutnick公聴会が控える。",
+          "title": "Megaspeed事件はさらに拡大：ロイターとワシントン・ポストが追い、Nvidiaの10-Qは本日期限"
+        }
+      },
+      "is_new": false,
+      "level": "must",
+      "links": [
+        "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj"
+      ],
+      "sources": [
+        "路透社",
+        "华盛顿邮报",
+        "美联社",
+        "The Verge",
+        "The Guardian"
+      ],
+      "title": "Megaspeed 倒卖案继续发酵：路透、华邮跟进，英伟达 10-Q 今日到期",
+      "plugins": {
+        "momentum": {
+          "score": 69
+        },
+        "tickers": {
+          "entities": [
+            {
+              "type": "ticker",
+              "name": "NVDA"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "action": "立项观察 / 试用：Canva 把 agent 做成全平台入口，盯它对独立设计师与小电商卖家工作流的影响。",
+      "body": "Canva 12 月 8 日发布新 AI agent Cora，可横跨整个 Canva 平台做设计，接替旧助手；The Verge 与 TechCrunch 同日报导，Product Hunt 当日上架。科技媒体组内两家计 1 源，另加 Product Hunt，双源确认——早报时还只是组内单源观察，现升级为关注。",
+      "i18n": {
+        "en": {
+          "action": "Watch as a project idea / try it: Canva is turning the agent into a platform-wide entry point — watch what it does to independent designers' and small e-commerce sellers' workflows.",
+          "body": "Canva released a new AI agent, Cora, on December 8, able to design across the whole Canva platform and replacing the old assistant; The Verge and TechCrunch reported it the same day, and Product Hunt listed it the same day. The two tech-media outlets count as one source, plus Product Hunt — two sources confirmed, upgraded to Watch from a single-source observation in the morning edition.",
+          "title": "Canva Cora: a platform-wide AI agent, confirmed by two sources"
+        },
+        "ja": {
+          "action": "プロジェクト候補として観察／試す：Canvaはエージェントをプラットフォーム全体の入口にしようとしている。個人デザイナーや小規模EC事業者の仕事の流れにどう影響するかを見る。",
+          "body": "Canvaは12月8日、新しいAIエージェントCoraを発表した。Canvaプラットフォーム全体でデザインでき、旧アシスタントに代わるもの。The VergeとTechCrunchが同日に報じ、Product Huntにも当日掲載された。テックメディア2社はグループ内で1情報源と数え、Product Huntを加えて2情報源で確認できた。朝刊ではグループ内の単独観測だったが、「注目」に格上げされた。",
+          "title": "Canva Cora：プラットフォーム全体のAIエージェント、2情報源で確認"
+        }
+      },
+      "is_new": true,
+      "level": "watch",
+      "links": [
+        "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch",
+        "https://www.producthunt.com/products/canva"
+      ],
+      "sources": [
+        "The Verge",
+        "TechCrunch",
+        "Product Hunt"
+      ],
+      "title": "Canva Cora：全平台 AI agent 上线，The Verge + Product Hunt 双源确认",
+      "plugins": {
+        "momentum": {
+          "score": 41
+        }
+      }
+    },
+    {
+      "action": "写 tweet / 深入研究：AI 已成中美竞争的中心战场，盯各家公司是否回应、以及情报分享的边界会不会扩大。",
+      "body": "《华盛顿邮报》12 月 8 日披露：CIA 已开始向美国顶级 AI 公司分享有关中国 AI 进展的最高密级情报与分析，对象包括 OpenAI、Anthropic、Google、Meta 与 xAI；CIA 为此新设内部单位，国会已获通知。彭博、Fox News 12 月 9 日跟进。报导称此举打破了数十年来不向私营企业分享情报以谋取商业优势的政策；华邮称无法独立确认还有哪些公司参与、分享到何种程度。",
+      "i18n": {
+        "en": {
+          "action": "Write a tweet / dig deeper: AI is now at the center of the U.S.–China contest — watch whether the companies respond and whether the intelligence-sharing widens.",
+          "body": "The Washington Post disclosed on December 8 that the CIA has begun sharing top-secret intelligence and analysis on China's AI advances with leading American AI companies, including OpenAI, Anthropic, Google, Meta and xAI; the CIA created a new internal unit for this, and Congress has been notified. Bloomberg and Fox News followed on December 9. The report says the move breaks a decades-old policy against sharing intelligence with private companies for commercial advantage; the Post says it could not independently confirm which other companies are involved or how much detail is shared.",
+          "title": "CIA shares top-secret China AI intelligence with top AI firms: a major policy shift"
+        },
+        "ja": {
+          "action": "ツイートを書く／深掘りする：AIは米中競争の中心になった。各社が応じるか、情報共有の範囲が広がるかを注視する。",
+          "body": "ワシントン・ポストは12月8日、CIAが中国のAIの進展に関する最高機密の情報と分析を、米国の主要AI企業に共有し始めたと報じた。対象はOpenAI、Anthropic、Google、Meta、xAI。CIAはそのために新たな内部組織を設け、議会にも通知済みという。BloombergとFox Newsが12月9日に続いた。この動きは、民間企業に商業上の優位のための情報を共有しないという数十年来の政策を破るものだと報じられている。ワシントン・ポストは、他にどの企業が関与しているか、どこまで詳細に共有されているかは独自に確認できていないとしている。",
+          "title": "CIAが最高機密の中国AI情報を主要AI企業に共有：大きな政策転換"
+        }
+      },
+      "is_new": true,
+      "level": "watch",
+      "links": [
+        "https://www.washingtonpost.com/national-security/2026/12/08/cia-is-sharing-secret-economic-intelligence-with-top-ai-companies-officials-say/",
+        "https://foxnews.com/politics/cia-sharing-top-secret-china-intel-american-ai-giants-major-policy-shift"
+      ],
+      "sources": [
+        "华盛顿邮报",
+        "彭博",
+        "Fox News"
+      ],
+      "title": "CIA 向顶级 AI 公司分享涉华秘密情报：华邮披露，政策大转向",
+      "plugins": {
+        "momentum": {
+          "score": 41
+        },
+        "tickers": {
+          "entities": [
+            {
+              "type": "ticker",
+              "name": "GOOGL"
+            },
+            {
+              "type": "ticker",
+              "name": "META"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "action": "深入研究：真实世界地图是机器人落地的关键拼图，盯 1 月扩大推广后的实际客户。",
+      "body": "宝可梦 Go 开发商 Niantic 分拆出的 Niantic Spatial 12 月 8 日发布世界模型 Vega：把照片、无人机影像与传感器数据转成精确的 3D“神经地图”，MIT Technology Review 报导称比公司旧系统快约 25 倍，照片定位平均误差 17 厘米；旧金山全城地图一个周末建成；Flexion 机器人试点中，用 Vega 数据训练的导航模型成功率 98%，高于合成数据的 94%。Hacker News 392 分/93 评。早期 API 已开放，2027 年 1 月扩大推广。",
+      "i18n": {
+        "en": {
+          "action": "Dig deeper: real-world maps are a key piece for robots landing in the real world — watch the actual customers after the wider rollout in January.",
+          "body": "Niantic Spatial, spun out of Pokémon Go maker Niantic, released the world model Vega on December 8: it turns photos, drone footage and sensor data into precise 3D “neural maps.” MIT Technology Review reports it is about 25 times faster than the company's previous system, locating a photo to within 17 centimeters on average; a map of all of San Francisco was built over a weekend. In a Flexion robotics pilot, a navigation model trained on Vega data succeeded 98% of the time, versus 94% with synthetic data. Hacker News reached 392 points and 93 comments. An early-access API is open, with a wider rollout in January 2027.",
+          "title": "Niantic Vega: photos become 3D neural maps, about 25x faster than before"
+        },
+        "ja": {
+          "action": "深掘りする：現実世界の地図はロボットが現場で使われるための重要なピースだ。1月の拡大展開後の実際の顧客を注視する。",
+          "body": "ポケモンGOの開発元Nianticから分社したNiantic Spatialは12月8日、ワールドモデルVegaを発表した。写真、ドローン映像、センサーデータを精密な3D「ニューラルマップ」に変換する。MIT Technology Reviewによれば、旧システムより約25倍速く、写真の位置特定は平均17センチの誤差。サンフランシスコ全域の地図を週末に作り上げた。Flexionのロボット実証では、Vegaのデータで訓練したナビゲーションモデルは98％成功し、合成データの94％を上回った。Hacker Newsは392ポイント／93コメント。早期アクセスAPIは公開済みで、2027年1月に拡大展開される。",
+          "title": "Niantic Vega：写真が3Dニューラルマップに、従来より約25倍高速"
+        }
+      },
+      "is_new": true,
+      "level": "watch",
+      "links": [
+        "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world",
+        "https://www.nianticspatial.com/blog/vega"
+      ],
+      "sources": [
+        "MIT Technology Review",
+        "Hacker News"
+      ],
+      "title": "Niantic Vega：照片转 3D 神经地图，比旧系统快 25 倍",
+      "plugins": {
+        "momentum": {
+          "score": 36
+        }
+      }
+    },
+    {
+      "action": "试用：免费期只到 12 月 15 日，agent 里小任务执行的成本值得实测对比 Haiku 5.5。",
+      "body": "Meta 12 月 8 日发布最小模型 Muse Ember 的 1.1 版：1M 上下文，面向 agent 里的重复执行任务（工具调用、子任务、文件解析）；OpenRouter 当日上架免费版。Meta 官方定价：12 月 15 日前免费，之后每百万 tokens 输入 $0.07、输出 $0.35，比 1.0 降 30%。Artificial Analysis 智力指数 41 分，Terminal-Bench 4.1-AA 54.0 分；但幻觉率据 Artificial Analysis 数据（经 i10X 转述）从 1.0 的 17.4% 升至 24.2%。",
+      "i18n": {
+        "en": {
+          "action": "Try it: the free window only runs to December 15 — worth measuring the cost of small execution tasks inside agents against Haiku 5.5.",
+          "body": "Meta released version 1.1 of Muse Ember, its smallest model, on December 8: a 1M-token context window, aimed at repetitive execution work inside agents (tool calls, subtasks, file parsing); OpenRouter listed a free version the same day. Meta's official pricing: free through December 15, then $0.07 per million input tokens and $0.35 per million output tokens, 30% below version 1.0. Artificial Analysis gives it 41 on the Intelligence Index and 54.0 on Terminal-Bench 4.1-AA; but its hallucination rate rose from 17.4% for 1.0 to 24.2%, per Artificial Analysis data as reported by i10X.",
+          "title": "Meta Muse Ember 1.1: free until December 15, priced 30% below 1.0"
+        },
+        "ja": {
+          "action": "試す：無料期間は12月15日まで。エージェント内の小さな実行タスクのコストをHaiku 5.5と実測で比べる価値がある。",
+          "body": "Metaは12月8日、最小モデルMuse Emberの1.1版を発表した。100万トークンのコンテキストで、エージェント内の反復的な実行タスク（ツール呼び出し、サブタスク、ファイル解析）を担う。OpenRouterは同日に無料版を掲載した。Metaの公式価格は12月15日まで無料、その後は100万トークンあたり入力0.07ドル、出力0.35ドルで、1.0より30％安い。Artificial Analysisの知能指数は41、Terminal-Bench 4.1-AAは54.0。ただ幻覚率は、Artificial Analysisのデータ（i10X経由の報道）によれば、1.0の17.4％から24.2％に上昇した。",
+          "title": "Meta Muse Ember 1.1：12月15日まで無料、1.0より30％安い"
+        }
+      },
+      "is_new": true,
+      "level": "watch",
+      "links": [
+        "https://openrouter.ai/meta/muse-ember-1.1:free",
+        "https://mlq.ai/news/metas-muse-ember-11-cuts-api-pricing-30-and-tops-claude-haiku-55-and-gpt-6-luna-on-agent-benchmarks/"
+      ],
+      "sources": [
+        "OpenRouter",
+        "Meta 官方博客"
+      ],
+      "title": "Meta Muse Ember 1.1 发布：免费到 12 月 15 日，定价比 1.0 降 30%",
+      "plugins": {
+        "momentum": {
+          "score": 36
+        },
+        "tickers": {
+          "entities": [
+            {
+              "type": "ticker",
+              "name": "META"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "action": "仅记录：等融资细节与产品进展再判断。",
+      "body": "TechCrunch 12 月 8 日（经其 Bluesky 官方账号）称机器人初创 Mecka 完成 1.26 亿美元融资，估值 14 亿美元，距上一轮仅 2 个月。单源，待更多细节。",
+      "i18n": {
+        "en": {
+          "action": "Just record: wait for financing details and product progress before judging.",
+          "body": "TechCrunch said on December 8 (via its official Bluesky account) that robotics startup Mecka raised $126 million at a $1.4 billion valuation, just 2 months after its last round. Single source; more detail needed.",
+          "title": "Robotics startup Mecka raises $126M at a $1.4B valuation"
+        },
+        "ja": {
+          "action": "記録のみ：資金調達の詳細と製品の進展を待ってから判断する。",
+          "body": "TechCrunchは12月8日（公式Blueskyアカウント経由）、ロボットスタートアップMeckaが1億2,600万ドルを調達し、評価額14億ドルになったと報じた。前回からわずか2か月。単一情報源。さらなる詳細を待つ。",
+          "title": "ロボットスタートアップMecka、14億ドル評価で1億2,600万ドル調達"
+        }
+      },
+      "is_new": true,
+      "level": "echo",
+      "links": [
+        "https://bsky.app/profile/techcrunch.com/post/3n46x2zkpkh2k"
+      ],
+      "sources": [
+        "Bluesky"
+      ],
+      "title": "机器人初创 Mecka 融资 1.26 亿美元，估值 14 亿美元",
+      "plugins": {
+        "momentum": {
+          "score": 31
+        }
+      }
+    }
+  ]
+}

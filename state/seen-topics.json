@@ -3232,7 +3232,7 @@
     {
       "name": "黄仁勋复职",
       "first_seen": "2026-11-24",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-09",
       "sources": [
         "Hacker News",
         "CNBC",
@@ -3274,7 +3274,10 @@
         "The New Republic",
         "France 24",
         "美国司法部",
-        "NBC News"
+        "NBC News",
+        "路透社",
+        "华盛顿邮报",
+        "美联社"
       ],
       "history": [
         {
@@ -3355,6 +3358,10 @@
         },
         {
           "date": "2026-12-08",
+          "grade": "must"
+        },
+        {
+          "date": "2026-12-09",
           "grade": "must"
         }
       ],
@@ -4760,7 +4767,7 @@
     {
       "name": "llm.asm",
       "first_seen": "2026-11-28",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-09",
       "sources": [
         "GitHub",
         "Reddit",
@@ -4781,6 +4788,10 @@
         },
         {
           "date": "2026-12-06",
+          "grade": "watch"
+        },
+        {
+          "date": "2026-12-09",
           "grade": "watch"
         }
       ],
@@ -5105,7 +5116,7 @@
     {
       "name": "Anthropic 暂停前沿模型发布 + 后量子加密公告将至",
       "first_seen": "2026-11-30",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-09",
       "sources": [
         "Reuters",
         "Anthropic 官方博客",
@@ -5135,7 +5146,10 @@
         "Axios",
         "The Guardian",
         "The Wall Street Journal",
-        "NBC News"
+        "NBC News",
+        "微软官方博客",
+        "BBC",
+        "纽约时报"
       ],
       "history": [
         {
@@ -5192,6 +5206,10 @@
         },
         {
           "date": "2026-12-08",
+          "grade": "must"
+        },
+        {
+          "date": "2026-12-09",
           "grade": "must"
         }
       ],
@@ -5426,7 +5444,7 @@
     {
       "name": "Amazon Ergo",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-09",
       "sources": [
         "Hacker News",
         "Hugging Face",
@@ -5473,6 +5491,10 @@
         },
         {
           "date": "2026-12-06",
+          "grade": "watch"
+        },
+        {
+          "date": "2026-12-09",
           "grade": "watch"
         }
       ],
@@ -5654,7 +5676,7 @@
     {
       "name": "百度 Unlimited-SVG",
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-09",
       "sources": [
         "GitHub",
         "Hugging Face",
@@ -5683,6 +5705,10 @@
         },
         {
           "date": "2026-12-05",
+          "grade": "watch"
+        },
+        {
+          "date": "2026-12-09",
           "grade": "watch"
         }
       ],
@@ -5913,7 +5939,7 @@
     {
       "name": "nvdriver 开源 Rust NVIDIA 驱动",
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-09",
       "sources": [
         "GitHub",
         "Hacker News",
@@ -5934,6 +5960,10 @@
         },
         {
           "date": "2026-12-05",
+          "grade": "must"
+        },
+        {
+          "date": "2026-12-09",
           "grade": "must"
         }
       ],
@@ -6242,7 +6272,7 @@
     {
       "name": "Qwen4-35B-A3B",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-09",
       "sources": [
         "Hugging Face",
         "Hacker News",
@@ -6294,6 +6324,10 @@
         },
         {
           "date": "2026-12-08",
+          "grade": "must"
+        },
+        {
+          "date": "2026-12-09",
           "grade": "must"
         }
       ],
@@ -6354,9 +6388,10 @@
     {
       "name": "WSM",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-09",
       "sources": [
-        "GitHub"
+        "GitHub",
+        "Hacker News"
       ],
       "history": [
         {
@@ -6369,6 +6404,10 @@
         },
         {
           "date": "2026-12-05",
+          "grade": "echo"
+        },
+        {
+          "date": "2026-12-09",
           "grade": "echo"
         }
       ],
@@ -6611,7 +6650,7 @@
     {
       "name": "OpenAI mcpfs",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-09",
       "sources": [
         "GitHub",
         "Hacker News",
@@ -6621,6 +6660,10 @@
       "history": [
         {
           "date": "2026-12-05",
+          "grade": "watch"
+        },
+        {
+          "date": "2026-12-09",
           "grade": "watch"
         }
       ],
@@ -6765,7 +6808,7 @@
     {
       "name": "MedGemma 2",
       "first_seen": "2026-12-06",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-09",
       "sources": [
         "Google Research",
         "Hugging Face",
@@ -6774,6 +6817,10 @@
       "history": [
         {
           "date": "2026-12-06",
+          "grade": "watch"
+        },
+        {
+          "date": "2026-12-09",
           "grade": "watch"
         }
       ],
@@ -6787,7 +6834,7 @@
     {
       "name": "larp",
       "first_seen": "2026-12-06",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-09",
       "sources": [
         "GitHub"
       ],
@@ -6798,6 +6845,10 @@
         },
         {
           "date": "2026-12-07",
+          "grade": "watch"
+        },
+        {
+          "date": "2026-12-09",
           "grade": "watch"
         }
       ],
@@ -6982,13 +7033,17 @@
     {
       "name": "Game-Anything",
       "first_seen": "2026-12-07",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-09",
       "sources": [
         "GitHub"
       ],
       "history": [
         {
           "date": "2026-12-07",
+          "grade": "echo"
+        },
+        {
+          "date": "2026-12-09",
           "grade": "echo"
         }
       ],
@@ -7002,7 +7057,7 @@
     {
       "name": "纽约时报起诉 SpaceXSI（Grok 版权）",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-09",
       "sources": [
         "Reuters",
         "The New York Times",
@@ -7017,6 +7072,10 @@
         },
         {
           "date": "2026-12-08",
+          "grade": "must"
+        },
+        {
+          "date": "2026-12-09",
           "grade": "must"
         }
       ],
@@ -7115,17 +7174,23 @@
     {
       "name": "Nano Banana 3",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-09",
       "sources": [
         "Google 官方博客",
         "Hacker News",
         "TechCrunch",
         "The Verge",
-        "OpenRouter"
+        "OpenRouter",
+        "Ars Technica",
+        "The Decoder"
       ],
       "history": [
         {
           "date": "2026-12-08",
+          "grade": "must"
+        },
+        {
+          "date": "2026-12-09",
           "grade": "must"
         }
       ],
@@ -7139,7 +7204,7 @@
     {
       "name": "Copilot Fusion",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-09",
       "sources": [
         "GitHub 官方博客",
         "Hacker News"
@@ -7147,6 +7212,10 @@
       "history": [
         {
           "date": "2026-12-08",
+          "grade": "watch"
+        },
+        {
+          "date": "2026-12-09",
           "grade": "watch"
         }
       ],
@@ -7160,7 +7229,7 @@
     {
       "name": "MiniMax MFlashKV",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-09",
       "sources": [
         "GitHub",
         "Reddit"
@@ -7168,6 +7237,10 @@
       "history": [
         {
           "date": "2026-12-08",
+          "grade": "watch"
+        },
+        {
+          "date": "2026-12-09",
           "grade": "watch"
         }
       ],
@@ -7181,13 +7254,17 @@
     {
       "name": "HashiCorp CI 安全更新",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-09",
       "sources": [
         "Hacker News"
       ],
       "history": [
         {
           "date": "2026-12-08",
+          "grade": "echo"
+        },
+        {
+          "date": "2026-12-09",
           "grade": "echo"
         }
       ],
@@ -7196,6 +7273,132 @@
         "result": null,
         "checked_on": null,
         "_first_seen": "2026-12-08"
+      }
+    },
+    {
+      "name": "Canva Cora",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "sources": [
+        "The Verge",
+        "TechCrunch",
+        "Product Hunt"
+      ],
+      "history": [
+        {
+          "date": "2026-12-09",
+          "grade": "watch"
+        }
+      ],
+      "review": {
+        "due": null,
+        "result": null,
+        "checked_on": null,
+        "_first_seen": "2026-12-09"
+      }
+    },
+    {
+      "name": "CIA 向顶级 AI 公司分享涉华秘密情报",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "sources": [
+        "华盛顿邮报",
+        "彭博",
+        "Fox News"
+      ],
+      "history": [
+        {
+          "date": "2026-12-09",
+          "grade": "watch"
+        }
+      ],
+      "review": {
+        "due": null,
+        "result": null,
+        "checked_on": null,
+        "_first_seen": "2026-12-09"
+      }
+    },
+    {
+      "name": "Niantic Spatial Vega",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "sources": [
+        "MIT Technology Review",
+        "Hacker News"
+      ],
+      "history": [
+        {
+          "date": "2026-12-09",
+          "grade": "watch"
+        }
+      ],
+      "review": {
+        "due": null,
+        "result": null,
+        "checked_on": null,
+        "_first_seen": "2026-12-09"
+      }
+    },
+    {
+      "name": "Meta Muse Ember 1.1",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "sources": [
+        "OpenRouter",
+        "Meta 官方博客"
+      ],
+      "history": [
+        {
+          "date": "2026-12-09",
+          "grade": "watch"
+        }
+      ],
+      "review": {
+        "due": null,
+        "result": null,
+        "checked_on": null,
+        "_first_seen": "2026-12-09"
+      }
+    },
+    {
+      "name": "Mecka 融资 1.26 亿美元",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "sources": [
+        "Bluesky"
+      ],
+      "history": [
+        {
+          "date": "2026-12-09",
+          "grade": "echo"
+        }
+      ],
+      "review": {
+        "due": null,
+        "result": null,
+        "checked_on": null,
+        "_first_seen": "2026-12-09"
+      }
+    },
+    {
+      "name": "sculta（原 forma）",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "sources": [
+        "GitHub"
+      ],
+      "history": [
+        {
+          "date": "2026-12-09",
+          "grade": "watch"
+        }
+      ],
+      "review": {
+        "due": null,
+        "result": null,
+        "checked_on": null,
+        "_first_seen": "2026-12-09"
       }
     }
   ]
