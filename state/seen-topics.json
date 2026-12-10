@@ -7625,6 +7625,10 @@
         {
           "date": "2026-12-10",
           "grade": "watch"
+        },
+        {
+          "date": "2026-12-10",
+          "grade": "watch"
         }
       ],
       "review": {
@@ -7686,6 +7690,156 @@
         {
           "date": "2026-12-10",
           "grade": "watch"
+        }
+      ],
+      "review": {
+        "due": null,
+        "result": null,
+        "checked_on": null,
+        "_first_seen": "2026-12-10"
+      }
+    },
+    {
+      "name": "Claude Duet 正式上线",
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "sources": [
+        "The Decoder",
+        "9to5Mac",
+        "XDA Developers"
+      ],
+      "history": [
+        {
+          "date": "2026-12-10",
+          "grade": "must"
+        }
+      ],
+      "review": {
+        "due": null,
+        "result": null,
+        "checked_on": null,
+        "_first_seen": "2026-12-10"
+      }
+    },
+    {
+      "name": "GitHub Sponsors 手续费写反",
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "sources": [
+        "Hacker News",
+        "DEV.to"
+      ],
+      "history": [
+        {
+          "date": "2026-12-10",
+          "grade": "must"
+        }
+      ],
+      "review": {
+        "due": null,
+        "result": null,
+        "checked_on": null,
+        "_first_seen": "2026-12-10"
+      }
+    },
+    {
+      "name": "Cloudflare 1.1.1.1 撤出比利时",
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "sources": [
+        "Cloudflare 官方博客",
+        "Hacker News"
+      ],
+      "history": [
+        {
+          "date": "2026-12-10",
+          "grade": "must"
+        }
+      ],
+      "review": {
+        "due": null,
+        "result": null,
+        "checked_on": null,
+        "_first_seen": "2026-12-10"
+      }
+    },
+    {
+      "name": "Gemini Transcribe 1 / Live 1",
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "sources": [
+        "Google 官方博客",
+        "The Verge",
+        "The Decoder",
+        "Hacker News"
+      ],
+      "history": [
+        {
+          "date": "2026-12-10",
+          "grade": "watch"
+        }
+      ],
+      "review": {
+        "due": null,
+        "result": null,
+        "checked_on": null,
+        "_first_seen": "2026-12-10"
+      }
+    },
+    {
+      "name": "DeepSeek 上海 IPO $250B",
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "sources": [
+        "路透社",
+        "Hacker News"
+      ],
+      "history": [
+        {
+          "date": "2026-12-10",
+          "grade": "watch"
+        }
+      ],
+      "review": {
+        "due": null,
+        "result": null,
+        "checked_on": null,
+        "_first_seen": "2026-12-10"
+      }
+    },
+    {
+      "name": "Qwen-SVG",
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "sources": [
+        "Hacker News",
+        "GitHub",
+        "Hugging Face"
+      ],
+      "history": [
+        {
+          "date": "2026-12-10",
+          "grade": "watch"
+        }
+      ],
+      "review": {
+        "due": null,
+        "result": null,
+        "checked_on": null,
+        "_first_seen": "2026-12-10"
+      }
+    },
+    {
+      "name": "丹麦 Theta 社交网络",
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "sources": [
+        "Hacker News"
+      ],
+      "history": [
+        {
+          "date": "2026-12-10",
+          "grade": "echo"
         }
       ],
       "review": {

@@ -1,0 +1,288 @@
+{
+  "date": "2026-12-11",
+  "items": [
+    {
+      "level": "must",
+      "is_new": false,
+      "title": "Claude Duet 正式上线：取消候补名单，153 个国家 Pro/Max/Ultra/Team 可用",
+      "body": "Anthropic 12 月 10 日宣布 Claude Duet 走出研究预览、取消候补名单，面向 153 个国家的 Pro、Max、Ultra 与 Team 订阅用户开放（EEA、英国、瑞士暂不在内），iOS、Android、Mac 与网页四端可用，默认跑 Claude Opus 5.5、自带云端浏览器。9to5Mac 引 Anthropic 说法：Duet 现在能自己完成更多步骤再交回成品，请示批准的次数减少约三分之一；Team 组织若管理员不操作，12 月 17 日将自动开启。这是 11 月 14 日单源回波（Claude Duet agent）的兑现升级：主动型工作 agent 从预览变成付费用户默认可达。",
+      "action": "写 tweet / 深入研究：与 Meta Muse、OpenAI dots 的主动 agent 形态对比，盯 12 月 17 日 Team 自动开启后的反馈。",
+      "sources": [
+        "The Decoder",
+        "9to5Mac",
+        "XDA Developers"
+      ],
+      "links": [
+        "https://the-decoder.com/anthropic-officially-launches-claude-duet-in-more-than-150-countries-without-a-waitlist/",
+        "https://9to5mac.com/2026/12/10/claude-duet-drops-waitlist-expands-to-more-than-150-countries/",
+        "https://www.xda-developers.com/you-no-longer-have-to-wait-for-claude-duet-as-anthropic-expands-access/"
+      ],
+      "i18n": {
+        "en": {
+          "title": "Claude Duet officially launches: waitlist dropped, available to Pro/Max/Ultra/Team in 153 countries",
+          "body": "Anthropic announced on December 10 that Claude Duet is out of research preview with no waitlist, open to Pro, Max, Ultra and Team subscribers in 153 countries (the EEA, UK and Switzerland excluded for now), on iOS, Android, Mac and the web, running on Claude Opus 5.5 by default with its own cloud browser. 9to5Mac cites Anthropic saying Duet now completes more steps itself before returning finished work and asks for approval about a third less often; Team organizations will have it switched on automatically on December 17 unless an admin acts. This is the November 14 single-source echo (Claude Duet agent) coming due: the proactive work agent goes from preview to default-reachable for paying users.",
+          "action": "Write a tweet / dig deeper: compare its proactive-agent shape with Meta Muse and OpenAI dots, and watch feedback after the December 17 Team auto-enable."
+        },
+        "ja": {
+          "title": "Claude Duetが正式リリース：ウェイティングリスト廃止、153か国でPro/Max/Ultra/Teamが利用可能に",
+          "body": "Anthropicは12月10日、Claude Duetが研究プレビューを終了しウェイティングリストを廃止したと発表した。153か国（EEA、英国、スイスは当面対象外）のPro、Max、Ultra、Team加入者がiOS、Android、Mac、ウェブで利用でき、デフォルトはClaude Opus 5.5で自前のクラウドブラウザを持つ。9to5Macによれば、Duetは完成品を返す前により多くの手順を自ら完了し、承認を求める回数は約3分の1減った。Team組織は管理者が操作しなければ12月17日に自動で有効化される。これは11月14日の単一ソースの回波（Claude Duet agent）の実現であり、能動型ワークエージェントがプレビューから有料ユーザーの標準到達範囲になった。",
+          "action": "ツイートを書く／深掘りする：Meta MuseやOpenAI dotsの能動型エージェント形態と比較し、12月17日のTeam自動有効化後の反応を注視する。"
+        }
+      },
+      "plugins": {
+        "momentum": {
+          "score": 41
+        },
+        "tickers": {
+          "entities": [
+            {
+              "type": "ticker",
+              "name": "META"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "level": "must",
+      "is_new": true,
+      "title": "🆕 GitHub Sponsors 把捐款和手续费写反：$1,000 捐款只付了 $60，HN 2,695 分登顶",
+      "body": "OpenFreeMap 作者 12 月 10 日发文称 GitHub 从未付清其一次性赞助：组织捐款本应收 6% 手续费，实际却把 6% 付给项目、把捐款本体记成 GitHub 的手续费——12 月 7 日一笔 $1,000 组织捐款，捐款人被收 $1,060，项目只收到 $60；个人捐款手续费为 0%，于是项目收到 $0 且在交易导出中整笔消失。作者统计约 $5,400 一次性赞助被扣下，问题至少自 2024 年 9 月首笔一次性赞助起存在，月付赞助则正常。HN 该帖 2,695 分/730 评居首页第 1，dev.to 已有多篇复核与自查方法；GitHub 截至发稿未公布事故报告，是否影响全部账号未确认。",
+      "action": "写 tweet / 立项观察：提醒收 Sponsors 的独立开发者对账一次性捐款；盯 GitHub 官方回应与退款范围。",
+      "sources": [
+        "Hacker News",
+        "OpenFreeMap 作者博客",
+        "DEV.to"
+      ],
+      "links": [
+        "https://hyperknot.com/blog/github-sponsors-fee-bug/",
+        "https://dev.to/frankchu/986-kept-github-sponsors-swapped-fee-and-donation-1knk"
+      ],
+      "i18n": {
+        "en": {
+          "title": "🆕 GitHub Sponsors swapped donations and fees: a $1,000 donation paid out $60, HN top at 2,695 points",
+          "body": "The OpenFreeMap creator wrote on December 10 that GitHub has never paid out the project's one-time sponsorships: organization donations should carry a 6% fee, but GitHub instead paid the project 6% and booked the donation itself as its fee — on a December 7 organization donation of $1,000, the donor was charged $1,060 and the project received $60; personal donations carry a 0% fee, so the project received $0 and the gifts vanish from the transaction export entirely. The creator counts about $5,400 in one-time sponsorships kept, with the bug present since the first one-time sponsorship in September 2024, while monthly sponsorships settle normally. The HN post sits at #1 with 2,695 points and 730 comments, and DEV.to already has multiple verification and self-audit write-ups; GitHub had published no incident report as of writing, and whether all accounts are affected is unconfirmed.",
+          "action": "Write a tweet / track as a project signal: warn indie developers taking Sponsors to reconcile one-time donations; watch GitHub's official response and refund scope."
+        },
+        "ja": {
+          "title": "🆕 GitHub Sponsorsが寄付と手数料を取り違え：1,000ドルの寄付で支払われたのは60ドル、HN 2,695点で首位",
+          "body": "OpenFreeMapの作者は12月10日、GitHubが同プロジェクトの単発スポンサーシップを一度も正しく支払っていないと書いた。組織からの寄付は本来6％の手数料のはずが、実際はプロジェクトに6％が支払われ、寄付本体がGitHubの手数料として計上された。12月7日の1,000ドルの組織寄付では寄付者に1,060ドルが請求され、プロジェクトは60ドルしか受け取らなかった。個人寄付は手数料0％のためプロジェクトの受取は0ドルとなり、取引エクスポートから丸ごと消える。作者の集計では約5,400ドルの単発スポンサーシップが差し引かれ、問題は少なくとも2024年9月の最初の単発スポンサーシップから存在し、月額スポンサーシップは正常だという。HN投稿は2,695点／730コメントで首位、DEV.toには検証と自己監査の記事が複数出ている。GitHubは執筆時点で事故報告を出しておらず、全アカウントに影響するかは未確認。",
+          "action": "ツイートを書く／立項観察：Sponsorsを受け取る個人開発者に単発寄付の照合を促し、GitHubの公式回答と返金範囲を注視する。"
+        }
+      },
+      "plugins": {
+        "momentum": {
+          "score": 41
+        }
+      }
+    },
+    {
+      "level": "must",
+      "is_new": true,
+      "title": "🆕 Cloudflare 被迫把 1.1.1.1 撤出比利时：法院盗版屏蔽令带 €100,000/天罚金，HN 972 分",
+      "body": "Cloudflare 12 月 10 日宣布，2027 年 1 月 2 日起其公共 DNS 解析器 1.1.1.1 将不再回答地理定位在比利时的 IP 查询、直接返回 DNS 错误。起因是布鲁塞尔法语商事法院应体育版权方 DAZN 与 The 12th Player 申请下达的屏蔽令，要求 Cloudflare、Google、Cisco 在公共解析器层屏蔽盗版站点，违规罚金 €100,000/天（多家报道称上限 €2,000 万/家、仅 DAZN 比赛日计）；Cloudflare 已上诉，但罚金在上诉审理前就开始累计。WARP 与 Zero Trust 不受影响。HN 该帖 972 分/595 评居首页第 2；这是继 OpenDNS、Quad9 后又一家公共解析器因欧洲体育盗版诉讼退出一国市场。",
+      "action": "写 tweet / 仅记录：DNS 中立基础设施被版权执法逐国击退的样本，盯 Cisco/Google 在比利时的动作。",
+      "sources": [
+        "Cloudflare 官方博客",
+        "Hacker News",
+        "DEV.to"
+      ],
+      "links": [
+        "https://blog.cloudflare.com/1111-withdrawal-from-belgium/"
+      ],
+      "i18n": {
+        "en": {
+          "title": "🆕 Cloudflare forced to withdraw 1.1.1.1 from Belgium: court piracy-blocking order carries €100,000/day fines, 972 HN points",
+          "body": "Cloudflare announced on December 10 that from January 2, 2027 its public DNS resolver 1.1.1.1 will stop answering queries from IP addresses geolocated to Belgium and return DNS errors instead. The cause is a blocking order from the French-speaking Commercial Court of Brussels, obtained by sports rightsholders DAZN and The 12th Player, requiring Cloudflare, Google and Cisco to block piracy sites at the public-resolver layer, with penalties of €100,000 per day (multiple reports put the cap at €20 million per company, counted only on DAZN match days); Cloudflare has appealed, but fines start accruing before the appeal can be heard. WARP and Zero Trust are unaffected. The HN post is #2 with 972 points and 595 comments; this is another public resolver pushed out of a European market by sports-piracy litigation, after OpenDNS and Quad9.",
+          "action": "Write a tweet / just record: a case of neutral DNS infrastructure being pushed back country by country by copyright enforcement; watch Cisco's and Google's moves in Belgium."
+        },
+        "ja": {
+          "title": "🆕 Cloudflare、1.1.1.1をベルギーから撤退へ：海賊版ブロック命令に1日100,000ユーロの罰金、HN 972点",
+          "body": "Cloudflareは12月10日、2027年1月2日から公共DNSリゾルバ1.1.1.1がベルギーに位置するIPからのクエリに回答せず、DNSエラーを返すと発表した。原因は、スポーツ権利者DAZNとThe 12th Playerの申立てによるブリュッセル仏語商事裁判所のブロック命令で、Cloudflare、Google、Ciscoに公共リゾルバ層での海賊版サイト遮断を求め、違反罰金は1日100,000ユーロ（複数報道では上限は1社2,000万ユーロ、DAZNの試合日のみ計算）。Cloudflareは控訴したが、罰金は控訴審理前に発生し始める。WARPとZero Trustは影響を受けない。HN投稿は972点／595コメントで2位。OpenDNS、Quad9に続き、欧州のスポーツ海賊版訴訟で公共リゾルバが一国市場から押し出される事例だ。",
+          "action": "ツイートを書く／記録のみ：著作権執行が中立的なDNSインフラを国ごとに後退させる事例として記録し、ベルギーでのCiscoとGoogleの動きを注視する。"
+        }
+      },
+      "plugins": {
+        "momentum": {
+          "score": 41
+        },
+        "tickers": {
+          "entities": [
+            {
+              "type": "ticker",
+              "name": "GOOGL"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "level": "watch",
+      "is_new": true,
+      "title": "🆕 Gemini Transcribe 1 / Live 1 发布：词错误率 2.2%，约 $0.19/小时",
+      "body": "Google 12 月 10 日发布两款语音转写模型 Gemini Transcribe 1（录音批处理）与 Gemini Transcribe Live 1（实时流式），替代 Gemini 3.5 Transcribe 系列。据 The Decoder 引 Artificial Analysis：批处理版词错误率从 2.6% 降到 2.18%，约 $3.20/1,000 分钟、比前代便宜 36%；流式版最终稿词错误率从 4.00% 降到 2.58%，$6.40/1,000 分钟、便宜 29%。官方称批处理版支持 93 种语言、单次最长 8 小时、最多区分 8 位说话人，已进 Gemini 应用与 API。HN 281 分/171 评；同日 HF 上 Cohere Transcribe 2.0（747 likes）与 Tether TranscribePsy2 也在热榜，转写赛道同日多点开花。",
+      "action": "深入研究 / 立项观察：$0.19/小时的转写成本对内容工具与客服录音场景的定价含义。",
+      "sources": [
+        "Google 官方博客",
+        "The Verge",
+        "The Decoder",
+        "Hacker News"
+      ],
+      "links": [
+        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+        "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
+        "https://the-decoder.com/google-releases-gemini-transcribe-1-and-gemini-transcribe-live-1-with-lower-prices-and-fewer-errors/"
+      ],
+      "i18n": {
+        "en": {
+          "title": "🆕 Gemini Transcribe 1 / Live 1 released: 2.2% word error rate at about $0.19/hour",
+          "body": "Google released two speech-to-text models on December 10, Gemini Transcribe 1 for recorded audio and Gemini Transcribe Live 1 for real-time streaming, replacing the Gemini 3.5 Transcribe line. Per The Decoder citing Artificial Analysis: the batch model's word error rate falls from 2.6% to 2.18% at about $3.20 per 1,000 minutes, 36% cheaper than its predecessor; the streaming model's final-transcript error rate falls from 4.00% to 2.58% at $6.40 per 1,000 minutes, 29% cheaper. Google says the batch model covers 93 languages, up to 8 hours in one call, and up to 8 speakers, and is live in the Gemini app and API. HN gave it 281 points and 171 comments; the same day Cohere Transcribe 2.0 (747 likes) and Tether's TranscribePsy2 also sat on Hugging Face trending — transcription bloomed at several points at once.",
+          "action": "Dig deeper / track as a project signal: what $0.19/hour transcription costs mean for content tools and support-call recording pricing."
+        },
+        "ja": {
+          "title": "🆕 Gemini Transcribe 1 / Live 1を発表：単語誤り率2.2％、約0.19ドル／時間",
+          "body": "Googleは12月10日、録音バッチ処理向けGemini Transcribe 1とリアルタイムストリーミング向けGemini Transcribe Live 1の2つの音声文字起こしモデルを発表し、Gemini 3.5 Transcribe系列を置き換えた。The DecoderがArtificial Analysisを引くところでは、バッチ版の単語誤り率は2.6％から2.18％に下がり、価格は約3.20ドル／1,000分で前世代より36％安い。ストリーミング版の最終稿誤り率は4.00％から2.58％に下がり、6.40ドル／1,000分で29％安い。Googleによればバッチ版は93言語、1回最大8時間、最大8人の話者を区別でき、GeminiアプリとAPIで提供中。HNは281点／171コメント。同日、Hugging FaceトレンドにはCohere Transcribe 2.0（747 likes）とTetherのTranscribePsy2も並び、文字起こし分野が同日に複数点で開花した。",
+          "action": "深掘りする／立項観察：0.19ドル／時間の文字起こしコストがコンテンツツールやサポート通話録音の価格設定に与える意味を考える。"
+        }
+      },
+      "plugins": {
+        "momentum": {
+          "score": 46
+        },
+        "tickers": {
+          "entities": [
+            {
+              "type": "ticker",
+              "name": "GOOGL"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "level": "watch",
+      "is_new": true,
+      "title": "🆕 DeepSeek 拟上海 IPO 估值 $2,500 亿：路透称 2 月 6 日前递表、2027 年年中登陆科创板",
+      "body": "路透 12 月 10 日引两位知情人士称，DeepSeek 寻求约 $2,500 亿 IPO 估值，计划 2027 年 2 月 6 日（农历新年）前递交上海上市文件，预计走快速审核、2027 年年中在科创板上市；估值与时间表均未敲定。参照系：其 10 月完成超 1,000 亿元融资后估值超 6,000 亿元（约 $900 亿），目标估值约为其 2.8 倍。报道同时指出美国芯片出口限制与反蒸馏打压正威胁中国 AI 开发。HN 该帖 236 分/124 评；DeepSeek 未回应置评请求。",
+      "action": "仅记录 / 写 tweet：与 Anthropic IPO 并列观察的中国前沿实验室资本化节点，盯 2 月递表是否兑现。",
+      "sources": [
+        "路透社",
+        "Hacker News"
+      ],
+      "links": [
+        "https://www.cnbctv18.com/business/companies/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-artificial-intelligence-ai-nvidia-chips-lunar-new-year-20052202.htm"
+      ],
+      "i18n": {
+        "en": {
+          "title": "🆕 DeepSeek eyes $250 billion Shanghai IPO valuation: Reuters says filing by February 6, STAR Market debut mid-2027",
+          "body": "Reuters reported on December 10, citing two people with knowledge of the matter, that DeepSeek is seeking an IPO valuation of around $250 billion and aims to file documents for a Shanghai listing by February 6, 2027 (Lunar New Year), expecting a faster regulatory review and a STAR Market debut around the middle of 2027; neither valuation nor timetable is finalised. For reference, after raising over 100 billion yuan in a round that concluded in October it was valued at over 600 billion yuan (about $90 billion), so the target is roughly 2.8 times that. The report also notes US chip export restrictions and the crackdown on distillation threatening Chinese AI development. The HN post drew 236 points and 124 comments; DeepSeek did not respond to a request for comment.",
+          "action": "Just record / write a tweet: a capitalisation milestone for a Chinese frontier lab to watch alongside the Anthropic IPO; watch whether the February filing happens."
+        },
+        "ja": {
+          "title": "🆕 DeepSeek、上海IPOで2,500億ドル評価を検討：ロイターによれば2月6日までに申請、2027年半ばに科創板上場",
+          "body": "ロイターは12月10日、事情に詳しい2人の話として、DeepSeekが約2,500億ドルのIPO評価額を求め、2027年2月6日（旧正月）までに上海上場の書類を提出し、迅速な審査を経て2027年半ばに科創板へ上場する計画だと報じた。評価額も日程も未確定。参考として、10月に完了した1,000億元超の資金調達後は6,000億元超（約900億ドル）の評価で、目標はその約2.8倍。報道は米国のチップ輸出規制と蒸留への取り締まりが中国のAI開発を脅かしている点も指摘する。HN投稿は236点／124コメント。DeepSeekはコメント要請に応じていない。",
+          "action": "記録のみ／ツイートを書く：Anthropic IPOと並べて観察する中国のフロンティアラボ資本化の節目として、2月の申請が実現するか注視する。"
+        }
+      },
+      "plugins": {
+        "momentum": {
+          "score": 36
+        }
+      }
+    },
+    {
+      "level": "watch",
+      "is_new": true,
+      "title": "🆕 Qwen-SVG：把图像、视频、文字、音频全写成 SVG 代码，HN 542 分",
+      "body": "阿里 Qwen 团队 12 月 10 日发布 Qwen-SVG，主张用一份扩展 SVG 代码文档统一生成视觉、语言与音频，而非各走潜在空间：图像用 path 与渐变、视频用 animateTransform/CSS 关键帧、文字用 text 元素、音频用自定义 cosine 元素存量化余弦系数并由浏览器 JavaScript 解码。仓库示例称 107 行代码可重建 73,168 个普通话音频采样。HN 542 分/78 评。保留意见：仓库只有 README、技术报告与示例，没有权重、API 或与像素生成模型的 benchmark 对比。同期 HF 热榜有百度 Unlimited-SVG（3,060 likes），SVG 作为生成表示同日双响。",
+      "action": "深入研究：代码即多模态表示对可编辑生成内容的含义；等权重或 API 再评估可用性。",
+      "sources": [
+        "Hacker News",
+        "GitHub",
+        "Hugging Face"
+      ],
+      "links": [
+        "https://github.com/QwenLM/Qwen-SVG",
+        "https://huggingface.co/baidu/Unlimited-SVG"
+      ],
+      "i18n": {
+        "en": {
+          "title": "🆕 Qwen-SVG: images, video, text and audio all written as SVG code, 542 HN points",
+          "body": "Alibaba's Qwen team released Qwen-SVG on December 10, proposing one extended SVG code document to generate vision, language and audio instead of separate latent spaces: images as paths and gradients, video via animateTransform/CSS keyframes, text as text elements, and audio as a custom cosine element holding quantized cosine coefficients decoded by JavaScript in the browser. A repository example reconstructs 73,168 Mandarin audio samples from 107 lines of code. HN gave it 542 points and 78 comments. Caveat: the repository holds only a README, technical report and samples — no weights, API, or benchmark comparison against pixel-based generators. Baidu's Unlimited-SVG (3,060 likes) sat on Hugging Face trending at the same time, so SVG as a generative representation sounded twice in one day.",
+          "action": "Dig deeper: what code-as-multimodal-representation means for editable generated content; wait for weights or an API before judging usability."
+        },
+        "ja": {
+          "title": "🆕 Qwen-SVG：画像・動画・文字・音声をすべてSVGコードで書く、HN 542点",
+          "body": "AlibabaのQwenチームは12月10日、Qwen-SVGを発表した。別々の潜在空間ではなく、1つの拡張SVGコード文書で視覚・言語・音声を生成する提案だ。画像はpathとグラデーション、動画はanimateTransform/CSSキーフレーム、文字はtext要素、音声は量子化コサイン係数を保持するカスタムcosine要素でブラウザのJavaScriptが復号する。リポジトリの例では107行のコードから73,168個の普通話音声サンプルを再構成する。HNは542点／78コメント。留保点として、リポジトリにはREADME、技術レポート、サンプルのみで、重み、API、ピクセル生成モデルとのベンチマーク比較はない。同時期にHugging Faceトレンドには百度のUnlimited-SVG（3,060 likes）も並び、生成表現としてのSVGが同日に二度鳴った。",
+          "action": "深掘りする：コードをマルチモーダル表現とすることが編集可能な生成コンテンツに与える意味を考え、重みやAPIが出るまで実用性評価を待つ。"
+        }
+      },
+      "plugins": {
+        "momentum": {
+          "score": 41
+        }
+      }
+    },
+    {
+      "level": "watch",
+      "is_new": false,
+      "title": "tiann/iDroid 续涨：在安卓上把 iOS 27 当 App 跑，HN 203→494 分、stars 2,841→4,516",
+      "body": "昨晚入选的 tiann/iDroid 继续发酵：GitHub stars 从晚报时 2,841 涨到 4,516（仓库仅 1 天龄、日均 4,516），HN 帖从 203 分/71 评涨到 494 分/169 评，居首页前列。项目主张在安卓上把 iOS 27 作为 App 运行，仓库介绍仍只有一句话，实现原理与兼容范围依然待核实——热度跑在可验证性前面。",
+      "action": "仅记录：等实现细节或第三方实测再判断是真兼容层还是演示工程。",
+      "sources": [
+        "GitHub",
+        "Hacker News"
+      ],
+      "links": [
+        "https://github.com/tiann/iDroid"
+      ],
+      "i18n": {
+        "en": {
+          "title": "tiann/iDroid keeps climbing: running iOS 27 as an app on Android, HN 203→494 points, stars 2,841→4,516",
+          "body": "Last night's pick tiann/iDroid kept fermenting: GitHub stars rose from 2,841 at the evening edition to 4,516 (the repository is 1 day old, 4,516 stars per day), and the HN post climbed from 203 points/71 comments to 494 points/169 comments near the top of the front page. The project claims to run iOS 27 as an app on Android, but the repository description is still one sentence and the implementation and compatibility scope remain unverified — heat is running ahead of verifiability.",
+          "action": "Just record: wait for implementation details or third-party testing before judging whether this is a real compatibility layer or a demo."
+        },
+        "ja": {
+          "title": "tiann/iDroidが続伸：Android上でiOS 27をアプリとして実行、HN 203→494点、stars 2,841→4,516",
+          "body": "昨夜選出したtiann/iDroidの発酵が続く。GitHub starsは夕刊時点の2,841から4,516へ増え（リポジトリは1日齢、日平均4,516）、HN投稿は203点／71コメントから494点／169コメントへ上昇しフロントページ上位にある。プロジェクトはAndroid上でiOS 27をアプリとして実行すると主張するが、リポジトリ説明は依然一文のみで、実装原理と互換範囲は未検証のまま——熱が検証可能性の先を行っている。",
+          "action": "記録のみ：実装詳細や第三者の実測を待って、本物の互換レイヤーかデモかを判断する。"
+        }
+      },
+      "plugins": {
+        "momentum": {
+          "score": 36
+        }
+      }
+    },
+    {
+      "level": "echo",
+      "is_new": true,
+      "title": "🆕 丹麦非营利社交网络 Theta 两天破两年目标：8.6 万→9.8 万用户，HN 806 分",
+      "body": "丹麦合作社 Os & Data 运营的非营利 Facebook 替代品 Theta（与昨晚的权重训练模型 Theta 同名无关）12 月 6 日开放测试，12 月 8 日上午已有 86,000 用户、12 月 9 日达 98,000，远超其 2028 年底 50,000 用户目标；八家丹麦基金会出资，前两年预算超 2,500 万丹麦克朗（约 €330 万）。数字为运营方自报、未经独立审计，无活跃用户数据。HN 806 分/356 评，单源回波，但属社会观察向强信号。",
+      "action": "仅记录：盯正式发布后留存与群组迁移，不被注册数带节奏。",
+      "sources": [
+        "Hacker News"
+      ],
+      "links": [
+        "https://maccus.fr/en/theta-danish-social-network/"
+      ],
+      "i18n": {
+        "en": {
+          "title": "🆕 Danish nonprofit social network Theta passes its two-year goal in two days: 86,000→98,000 users, 806 HN points",
+          "body": "Theta, a nonprofit Facebook alternative run by Danish cooperative Os & Data (unrelated to last night's weight-training model of the same name), opened its beta on December 6 and had 86,000 users by the morning of December 8 and 98,000 by December 9, far past its goal of 50,000 users by the end of 2028; eight Danish foundations fund it, with a first-two-years budget over 25 million Danish kroner (about €3.3 million). The counts are operator-reported, not independently audited, with no active-user figures. HN gave it 806 points and 356 comments — a single-source echo, but a strong social-observation signal.",
+          "action": "Just record: watch retention and group migration after the official launch rather than chasing signup counts."
+        },
+        "ja": {
+          "title": "🆕 デンマークの非営利SNS Thetaが2日で2年目標を突破：8.6万→9.8万ユーザー、HN 806点",
+          "body": "デンマークの協同組合Os & Dataが運営する非営利Facebook代替Theta（昨夜の重み学習モデルThetaとは同名で無関係）は12月6日にベータを開始し、12月8日朝には86,000ユーザー、12月9日には98,000に達し、2028年末までに50,000ユーザーという目標を大きく超えた。8つのデンマーク財団が出資し、最初の2年間の予算は2,500万デンマーククローネ超（約330万ユーロ）。数字は運営者の自己申告で独立監査はなく、アクティブユーザー数は未公表。HNは806点／356コメント。単一ソースの回波だが、社会観察としては強いシグナルだ。",
+          "action": "記録のみ：登録数に振り回されず、正式リリース後の定着とグループ移行を注視する。"
+        }
+      },
+      "plugins": {
+        "momentum": {
+          "score": 31
+        }
+      }
+    }
+  ]
+}
