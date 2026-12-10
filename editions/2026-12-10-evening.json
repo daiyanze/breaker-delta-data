@@ -1,0 +1,310 @@
+{
+  "date": "2026-12-10",
+  "items": [
+    {
+      "action": "写 tweet / 深入研究：10-Q 已交是第一信号，盯今晚美国时间 14:00（JST 12 月 11 日 04:00）众议院闭门听证有无披露。",
+      "body": "英伟达 12 月 9 日提交了延期的 10-Q，早报时“尚未确认提交”的悬念落地：营收 1,158 亿美元与 11 月公布一致；黄仁勋年薪砍到 $1 直至 2028 财年末，无现金激励、2027 年 3 月薪酬周期无新股权，另没收约 $1.89 亿未归属股权；风险因素从 6 页扩到 14 页，SEC、司法部、商务部与多州正调查 Megaspeed 相关事宜与出口管制合规，文件警告出口管制问题可能带来“重大罚款”、金额尚无法估计；Ars 12 月 9 日披露了解密封短信，显示 Alice Huang 在芯片走私中的角色。股价盘后涨 2%，自 10 月 NYT 报道以来已跌约 39%。",
+      "i18n": {
+        "en": {
+          "action": "Write a tweet / dig deeper: the filed 10-Q is the first signal — watch for any disclosures from tonight's closed House hearing at 2pm ET (04:00 JST on December 11).",
+          "body": "Nvidia filed its delayed 10-Q on December 9, settling the morning edition's open question of whether it had been submitted: revenue of $115.8 billion, unchanged from the November release; Huang's salary cut to $1 through the end of fiscal 2028, with no cash incentives and no new equity in the March 2027 compensation cycle, plus about $189 million in unvested equity forfeited; risk factors expanded from 6 to 14 pages, with the SEC, the Justice Department, the Commerce Department and multiple states investigating Megaspeed-related matters and export-control compliance, and the filing warning of potentially “material fines” over export controls, in an amount not yet estimable; Ars Technica reported on December 9 on unsealed texts showing Alice Huang's role in chip smuggling. Shares rose 2% after hours, but have fallen about 39% since the New York Times report in October.",
+          "title": "Nvidia finally files its 10-Q: Huang's pay cut to $1, $189M in equity forfeited"
+        },
+        "ja": {
+          "action": "ツイートを書く／深掘りする：10-Qの提出は最初のシグナルだ。今夜の米東部14時（12月11日04:00 JST）の下院非公開公聴会で何が明らかになるかを注視する。",
+          "body": "Nvidiaは12月9日、延期されていた10-Qを提出し、朝刊時点で「提出未確認」だった懸念は解消した。売上高は1,158億ドルで11月発表と一致。黄仁勲の年俸は2028年度末まで1ドルに削減され、現金インセンティブはなく、2027年3月の報酬サイクルでの新規株式付与もなく、さらに約1億8,900万ドルの未確定株式を没収された。リスク要因は6ページから14ページに拡大し、SEC、司法省、商務省と複数の州がMegaspeed関連と輸出管理コンプライアンスを調査中。提出書類は輸出管理問題で「重大な罰金」の可能性を警告し、金額はまだ見積もれないとしている。Ars Technicaは12月9日、開封されたテキストメッセージがチップ密輸におけるAlice Huangの役割を示していると報じた。株価は時間外で2％上昇したが、10月のNYT報道以来約39％下落している。",
+          "title": "Nvidiaがついに10-Qを提出：黄仁勲の年俸は1ドルに、1億8,900万ドルの株式を没収"
+        }
+      },
+      "is_new": false,
+      "level": "must",
+      "links": [
+        "https://www.reuters.com/technology/nvidia-ceo-huangs-salary-cut-1-year-2026-12-09/",
+        "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
+        "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
+        "https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/"
+      ],
+      "sources": [
+        "路透社",
+        "华尔街日报",
+        "TechCrunch",
+        "Ars Technica"
+      ],
+      "title": "英伟达 10-Q 终于提交：黄仁勋年薪砍到 $1，没收 $1.89 亿未归属股权",
+      "plugins": {
+        "momentum": {
+          "score": 70
+        },
+        "tickers": {
+          "entities": [
+            {
+              "type": "ticker",
+              "name": "NVDA"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "action": "写 tweet / 深入研究：政策与工程两条线都在加速，盯各家实验室的下一步表态与比特币社区的回应。",
+      "body": "NSA 12 月 9 日（周三）发紧急警告，要求国家安全系统加速迁移后量子密码，称拖延可能暴露敏感数据；Cloudflare、亚马逊、Anthropic、苹果、谷歌、微软、OpenAI、甲骨文八家发表联合声明支持政府指引。Cloudflare CEO Matthew Prince 在 X 上称破解比特币加密“甚至不需要量子计算机”，币圈集体玩梗造谣 Cloudflare 被黑，Cloudflare 股价盘前跌 5.7%（最低 $354.50，9:42 ET 跌 4.41%）；HN 上 soghoian 的檄文从早报 340 分涨到 1,034 分/405 评。仍无比特币加密已被攻破的公开证据。",
+      "i18n": {
+        "en": {
+          "action": "Write a tweet / dig deeper: policy and engineering are both accelerating — watch what the labs say next and how the Bitcoin community responds.",
+          "body": "The NSA issued an urgent warning on Wednesday, December 9, urging national security systems to accelerate their migration to post-quantum cryptography, warning that delays could expose sensitive data; eight companies — Cloudflare, Amazon, Anthropic, Apple, Google, Microsoft, OpenAI and Oracle — issued a joint statement backing the government guidance. Cloudflare CEO Matthew Prince wrote on X that breaking Bitcoin's encryption would not “even require a quantum computer,” and the crypto community responded with a wave of joke posts spreading false rumors of a Cloudflare breach; Cloudflare shares fell 5.7% in premarket trading (touching $354.50 at the low, down 4.41% at 9:42 a.m. ET). On Hacker News, soghoian's essay rose from 340 points in the morning edition to 1,034 points and 405 comments. There is still no public evidence that Bitcoin encryption has been broken.",
+          "title": "Post-quantum escalates again: NSA urgent warning, eight giants' joint statement, Prince ignites a crypto war on X"
+        },
+        "ja": {
+          "action": "ツイートを書く／深掘りする：政策も技術も加速している。各ラボの次の表明とビットコインコミュニティの反応を注視する。",
+          "body": "NSAは12月9日（水）、国家安全保障システムにポスト量子暗号への移行加速を求める緊急警告を出し、遅れれば機密データがさらされる恐れがあるとした。Cloudflare、Amazon、Anthropic、Apple、Google、Microsoft、OpenAI、Oracleの8社は政府指針を支持する共同声明を発表した。CloudflareのCEO、Matthew PrinceはXで、ビットコインの暗号を破るのに「量子コンピュータすら必要ない」と書き、暗号資産コミュニティはCloudflareがハッキングされたというデマをジョークで拡散。Cloudflare株は寄り付き前で5.7％下落した（最安値354.50ドル、米東部9時42分時点で4.41％安）。Hacker Newsではsoghoianの檄文が朝刊の340ポイントから1,034ポイント／405コメントに伸びた。ビットコインの暗号が破られたという公開の証拠は依然としてない。",
+          "title": "ポスト量子が再び加速：NSAの緊急警告、8社の共同声明、PrinceがXで暗号資産戦争に火をつける"
+        }
+      },
+      "is_new": false,
+      "level": "must",
+      "links": [
+        "https://www.theverge.com/ai-artificial-intelligence/1052977/the-transition-to-post-quantum-cryptography-is-urgent-but-confusing",
+        "https://www.theverge.com/tech/1052926/matthew-prince-x-crypto-vs-cloudflare",
+        "https://gizmodo.com/bitcoiners-go-to-war-with-cloudflare-after-ceos-vagueposting-around-crypto-weaknesses-2000850833",
+        "https://soghoian.net/blog/internet-needs-new-locks/"
+      ],
+      "sources": [
+        "NSA",
+        "The Verge",
+        "Hacker News",
+        "Gizmodo",
+        "Decrypt"
+      ],
+      "title": "后量子再升级：NSA 发紧急警告，八巨头联合声明，Prince 在 X 点燃币圈大战",
+      "plugins": {
+        "momentum": {
+          "score": 51
+        },
+        "tickers": {
+          "entities": [
+            {
+              "type": "ticker",
+              "name": "MSFT"
+            },
+            {
+              "type": "ticker",
+              "name": "GOOGL"
+            },
+            {
+              "type": "ticker",
+              "name": "AMZN"
+            },
+            {
+              "type": "ticker",
+              "name": "ORCL"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "action": "写 tweet / 深入研究：训练数据版权的另一条战线，盯 1 月 11 日答辩与 Anthropic 回应。",
+      "body": "音乐出版商 12 月 4 日提交第三次修正诉状：Anthropic CEO Dario Amodei 在 11 月 2 日的取证答复中承认，他与联合创始人 Benjamin Mann 讨论过用种子下载盗版书库 LibGen 并批准了这一做法；2021 年 6 月 Mann 下载约 500 万本盗版书，2022 年 7 月又有两名员工从 Z-Library 镜像下载数百万本。出版商据此要求恢复对 Amodei 个人的直接侵权指控，714 部作品、每部最高 15 万美元法定赔偿，诉讼总标的 30 亿美元；此前 Anthropic 已与书作者达成 15 亿美元和解。HN 从早报 94 分涨到 925 分/508 评，并登上 X 趋势；答辩截止 2027 年 1 月 11 日。",
+      "i18n": {
+        "en": {
+          "action": "Write a tweet / dig deeper: another front in the training-data copyright war — watch the January 11 response and Anthropic's reply.",
+          "body": "Music publishers filed a third amended complaint on December 4: in responses to requests for admission on November 2, Anthropic CEO Dario Amodei admitted he discussed obtaining the pirated book library LibGen by torrenting with co-founder Benjamin Mann and approved it; Mann downloaded about 5 million pirated books in June 2021, and two more employees torrented millions more from a Z-Library mirror in July 2022. The publishers want the direct-infringement claim against Amodei personally restored — 714 works at up to $150,000 each in statutory damages, in a $3 billion suit; Anthropic already settled with book authors for $1.5 billion. Hacker News rose from 94 points in the morning edition to 925 points and 508 comments, and the story trended on X; the response is due January 11, 2027.",
+          "title": "Anthropic CEO admits approving pirated LibGen torrenting; publishers seek $3B"
+        },
+        "ja": {
+          "action": "ツイートを書く／深掘りする：学習データ著作権をめぐるもう一つの戦線だ。1月11日の答弁とAnthropicの対応を注視する。",
+          "body": "音楽出版社は12月4日、第3次修正訴状を提出した。AnthropicのCEO、Dario Amodeiは11月2日の取証回答で、共同創業者Benjamin Mannと海賊版書籍ライブラリLibGenをトレントで取得することについて話し合い、承認したと認めた。Mannは2021年6月に約500万冊の海賊版書籍をダウンロードし、2022年7月にはさらに2人の従業員がZ-Libraryのミラーから数百万冊をトレントで取得した。出版社はAmodei個人に対する直接侵害の訴えの復活を求めている。714作品、1作品あたり最大15万ドルの法定損害賠償で、訴訟総額は30億ドル。Anthropicはすでに書籍著者らと15億ドルで和解している。Hacker Newsは朝刊の94ポイントから925ポイント／508コメントに伸び、Xのトレンドにも入った。答弁期限は2027年1月11日。",
+          "title": "Anthropic CEOが海賊版LibGenのトレント取得を承認と認める、出版社は30億ドル請求"
+        }
+      },
+      "is_new": false,
+      "level": "must",
+      "links": [
+        "https://torrentfreak.com/anthropic-ceo-admitted-approving-libgen-torrenting-music-publishers-say/",
+        "https://www.musicbusinessworldwide.com/umpg-concord-and-abkco-file-third-amended-complaint-in-3b-lawsuit-against-anthropic-and-its-ceo/",
+        "https://news.ycombinator.com/item?id=50826766"
+      ],
+      "sources": [
+        "TorrentFreak",
+        "Music Business Worldwide",
+        "i10X",
+        "Hacker News",
+        "X"
+      ],
+      "title": "Anthropic CEO 承认批准 LibGen 盗版下载，音乐出版商索赔 30 亿美元",
+      "plugins": {
+        "momentum": {
+          "score": 100
+        }
+      }
+    },
+    {
+      "action": "深入研究：读 108 页草案原文，看本地模型与开源权重到底受多大影响。",
+      "body": "众议员 Sara Jacobs、Celeste Maloy、Don Beyer 12 月 2 日公布 108 页《SAFE AI Act》讨论稿：训练算力超 10^26 次运算且过去一年训练花费 1 亿美元以上的开发者，须提前 30 天向新设的联邦 AI 标准与创新中心（CAISI）报备训练计划，接受常驻评估团队检查，事故 72 小时内上报，整改不到位可暂停最长 90 天；开发者还须对模型造成的可预见伤害承担严格责任。HN 315 分/197 评，r/LocalLLaMA 321 评热议，批评者称其将终结开源权重模型。",
+      "i18n": {
+        "en": {
+          "action": "Dig deeper: read the 108-page draft to see how much local models and open weights would actually be affected.",
+          "body": "Representatives Sara Jacobs, Celeste Maloy and Don Beyer released a 108-page discussion draft of the SAFE AI Act on December 2: developers who have trained a model above 10^26 operations and spent $100 million on training in the past year must notify the new federal Center for AI Standards and Innovation (CAISI) 30 days before a training run, face resident examination teams, report incidents within 72 hours, and can be halted for up to 90 days if mitigations fall short; developers would also face strict liability for foreseeable injuries their models cause. Hacker News reached 315 points and 197 comments, and r/LocalLLaMA debated it in 321 comments, with critics saying it would effectively end open-weight models.",
+          "title": "Bipartisan House draft SAFE AI Act: frontier training runs need 30 days' notice"
+        },
+        "ja": {
+          "action": "深掘りする：108ページの草案原文を読み、ローカルモデルとオープンウェイトが実際にどれほど影響を受けるか確認する。",
+          "body": "Sara Jacobs、Celeste Maloy、Don Beyerの3議員は12月2日、108ページの「SAFE AI Act」討論草案を公表した。学習計算量が10の26乗回を超え、過去1年の学習費用が1億ドル以上の開発者は、新設の連邦AI標準・イノベーションセンター（CAISI）に学習開始の30日前までに届け出て、常駐の評価チームによる検査を受け、事故を72時間以内に報告しなければならず、対策が不十分なら最長90日間停止される。開発者はモデルが引き起こす予見可能な損害について厳格責任も負う。Hacker Newsは315ポイント／197コメント、r/LocalLLaMAでは321コメントの議論となり、批判者はオープンウェイトモデルが実質的に終わると主張している。",
+          "title": "超党派の下院草案「SAFE AI Act」：最先端モデルの学習は30日前の届け出が必要に"
+        }
+      },
+      "is_new": true,
+      "level": "watch",
+      "links": [
+        "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
+        "https://www.nextgov.com/artificial-intelligence/2026/12/bipartisan-house-proposal-looks-create-frontier-ai-safety-requirements/417586/"
+      ],
+      "sources": [
+        "Hacker News",
+        "r/LocalLLaMA",
+        "Nextgov"
+      ],
+      "title": "众议院两党草案《SAFE AI Act》：前沿模型训练要提前 30 天报备",
+      "plugins": {
+        "momentum": {
+          "score": 41
+        }
+      }
+    },
+    {
+      "action": "仅记录 / 自查：用自建 Exchange 的读者应检查 M2 缓解是否已应用，等微软出正式补丁。",
+      "body": "微软 12 月 6 日披露 Exchange Server 网页版邮箱（OWA）零日漏洞 CVE-2026-145693，CVSS 9.3：特制邮件在收件人打开时可在其网页邮箱会话中执行任意 JavaScript，读取或冒名发送邮件；已确认在野利用，至今无补丁，只有 5 月的旧缓解措施可临时顶上。CISA 12 月 7 日将其列入 KEV，修复期限就是今天 12 月 10 日；Exchange Online 不受影响，2016/2019 版已停止支持、永久无补丁。同日 HN 还有 .NET 框架未授权 RCE（228 分）、思科邮件网关未授权 root RCE（171 分）、Fortinet FortiManager 认证绕过 CVSS 9.6（159 分）。",
+      "i18n": {
+        "en": {
+          "action": "Just record / check yourself: anyone running on-premises Exchange should verify the M2 mitigation is applied, and wait for Microsoft's permanent patch.",
+          "body": "Microsoft disclosed a zero-day in Exchange Server's Outlook on the web (OWA) on December 6, CVE-2026-145693, CVSS 9.3: a crafted email can run arbitrary JavaScript in the recipient's webmail session when opened, letting an attacker read mail or send mail as the victim; exploitation in the wild is confirmed and there is still no patch, only a mitigation first deployed in May. CISA added it to the Known Exploited Vulnerabilities catalog on December 7, with a remediation deadline of today, December 10; Exchange Online is not affected, and Exchange 2016/2019 are out of support and will never be patched. Hacker News also carried three more actively exploited flaws the same day: an unauthenticated .NET Framework RCE (228 points), an unauthenticated root RCE in Cisco's email gateway (171 points), and a Fortinet FortiManager auth bypass at CVSS 9.6 (159 points).",
+          "title": "Microsoft Exchange OWA zero-day CVE-2026-145693: exploited in the wild, still no patch"
+        },
+        "ja": {
+          "action": "記録のみ／自己点検する：オンプレミスのExchangeを使う読者はM2の緩和策が適用済みか確認し、Microsoftの正式パッチを待つこと。",
+          "body": "Microsoftは12月6日、Exchange ServerのOutlook on the web（OWA）のゼロデイ脆弱性CVE-2026-145693（CVSS 9.3）を公表した。細工されたメールを開くと受信者のウェブメールセッション内で任意のJavaScriptが実行され、メールを読まれたり、被害者になりすまして送信されたりする。実利用が確認されており、正式パッチはまだなく、5月に初めて展開された緩和策しかない。CISAは12月7日に既知の悪用脆弱性カタログに追加し、対応期限は本日12月10日。Exchange Onlineは影響を受けず、Exchange 2016／2019はサポート終了で永久にパッチは出ない。同日Hacker Newsにはさらに3件の実利用中の脆弱性が並んだ。.NET Frameworkの未認証RCE（228ポイント）、シスコのメールゲートウェイの未認証root RCE（171ポイント）、Fortinet FortiManagerの認証バイパス（CVSS 9.6、159ポイント）だ。",
+          "title": "Microsoft Exchange OWAのゼロデイCVE-2026-145693：実利用中、パッチはまだなし"
+        }
+      },
+      "is_new": true,
+      "level": "watch",
+      "links": [
+        "http://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
+        "https://dev.to/slabb/microsoft-confirmed-exploitation-of-an-exchange-owa-zero-day-with-no-patch-the-audit-you-run-bid"
+      ],
+      "sources": [
+        "The Hacker News",
+        "BBC",
+        "DEV.to"
+      ],
+      "title": "微软 Exchange OWA 零日 CVE-2026-145693：在野利用，至今无补丁",
+      "plugins": {
+        "momentum": {
+          "score": 41
+        },
+        "tickers": {
+          "entities": [
+            {
+              "type": "ticker",
+              "name": "MSFT"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "action": "仅记录：等实测视频与兼容清单，判断是真能用还是演示性质。",
+      "body": "tiann/iDroid 首日拿下 2,841 stars（本期 novel 新名字），HN 203 分/71 评：在安卓手机上把 iOS 27 当 App 跑起来。仓库介绍只有一句话“Open an app. You're in iOS.”，具体实现与兼容范围待核实。",
+      "i18n": {
+        "en": {
+          "action": "Just record: wait for hands-on videos and a compatibility list to judge whether it really works or is only a demo.",
+          "body": "tiann/iDroid picked up 2,841 stars on its first day (a novel name this edition) and reached 203 points and 71 comments on Hacker News: it runs iOS 27 as an app on an Android phone. The repository description is a single line — “Open an app. You're in iOS.” — and the implementation details and compatibility range still need verification.",
+          "title": "tiann/iDroid: run iOS 27 as an app on Android"
+        },
+        "ja": {
+          "action": "記録のみ：実機動画と対応一覧を待ち、本当に使えるのかデモ止まりなのか見極める。",
+          "body": "tiann/iDroidは初日で2,841スター（今期のnovelな新顔）を獲得し、Hacker Newsで203ポイント／71コメントに達した。Androidスマホ上でiOS 27をアプリとして動かす。リポジトリの説明は「Open an app. You're in iOS.」の一文だけで、実装の詳細と対応範囲はまだ未確認だ。",
+          "title": "tiann/iDroid：Android上でiOS 27をアプリとして動かす"
+        }
+      },
+      "is_new": true,
+      "level": "watch",
+      "links": [
+        "https://github.com/tiann/iDroid",
+        "https://news.ycombinator.com/item?id=50833569"
+      ],
+      "sources": [
+        "GitHub",
+        "Hacker News"
+      ],
+      "title": "tiann/iDroid：在安卓上把 iOS 27 当 App 跑",
+      "plugins": {
+        "momentum": {
+          "score": 36
+        }
+      }
+    },
+    {
+      "action": "仅记录 / 深入研究：找论文或技术说明，看权重空间训练到底能学到什么。",
+      "body": "Theta 提出把神经网络权重本身当作训练数据：基础模型直接在权重空间里训练，而不是在文本上训练。HN 从早报 401 分涨到 540 分/177 评，Hugging Face 上架 theta-3B（265 likes，0 下载）。方法新颖，但 3B 规模与实际效果待验证。",
+      "i18n": {
+        "en": {
+          "action": "Just record / dig deeper: find the paper or technical write-up to see what weight-space training can actually learn.",
+          "body": "Theta proposes using neural network weights themselves as training data: a foundation model trained directly in weight space rather than on text. Hacker News rose from 401 points in the morning edition to 540 points and 177 comments, and theta-3B appeared on Hugging Face (265 likes, 0 downloads). The method is novel, but its 3B scale and real-world performance still need verification.",
+          "title": "Theta: a foundation model trained directly on neural network weights"
+        },
+        "ja": {
+          "action": "記録のみ／深掘りする：論文や技術解説を探し、重み空間での学習が実際に何を学べるのか確認する。",
+          "body": "Thetaは、ニューラルネットワークの重みそのものを学習データにする提案だ。基盤モデルをテキストではなく重み空間で直接学習させる。Hacker Newsは朝刊の401ポイントから540ポイント／177コメントに伸び、Hugging Faceにはtheta-3Bが登場した（265 likes、0ダウンロード）。手法は新しいが、3Bという規模と実際の性能はまだ検証が必要だ。",
+          "title": "Theta：ニューラルネットワークの重みで直接学習する基盤モデル"
+        }
+      },
+      "is_new": true,
+      "level": "watch",
+      "links": [
+        "https://weightspacelabs.ai/theta/",
+        "https://news.ycombinator.com/item?id=50823377"
+      ],
+      "sources": [
+        "Hacker News",
+        "Hugging Face"
+      ],
+      "title": "Theta：直接在神经网络权重上训练的基础模型",
+      "plugins": {
+        "momentum": {
+          "score": 36
+        }
+      }
+    },
+    {
+      "action": "仅记录。",
+      "body": "The Register 12 月 8 日称，欧洲对美国科技的警惕正推高 LibreOffice 的下载量与捐赠；HN 548 分/208 评。单源，待观察。",
+      "i18n": {
+        "en": {
+          "action": "Just record.",
+          "body": "The Register reported on December 8 that wariness of US tech in Europe is pushing up LibreOffice downloads and donations; Hacker News reached 548 points and 208 comments. Single source; watch it.",
+          "title": "LibreOffice downloads and donations surge as Europe grows wary of US tech"
+        },
+        "ja": {
+          "action": "記録のみ。",
+          "body": "The Registerは12月8日、米国テックへの警戒感から欧州でLibreOfficeのダウンロードと寄付が増えていると報じた。Hacker Newsは548ポイント／208コメント。単一情報源。様子を見る。",
+          "title": "LibreOfficeのダウンロードと寄付が急増：欧州の米国テックへの警戒感を背景に"
+        }
+      },
+      "is_new": true,
+      "level": "echo",
+      "links": [
+        "https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394"
+      ],
+      "sources": [
+        "Hacker News"
+      ],
+      "title": "LibreOffice 下载与捐赠激增：欧洲对美国科技生戒心",
+      "plugins": {
+        "momentum": {
+          "score": 31
+        }
+      }
+    }
+  ]
+}

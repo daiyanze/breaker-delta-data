@@ -69,7 +69,7 @@
     {
       "name": "Anthropic IPO",
       "first_seen": "2026-11-11",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-10",
       "sources": [
         "Reddit",
         "Google News",
@@ -169,6 +169,10 @@
         },
         {
           "date": "2026-12-05",
+          "grade": "watch"
+        },
+        {
+          "date": "2026-12-10",
           "grade": "watch"
         }
       ],
@@ -1812,7 +1816,7 @@
     {
       "name": "moonshotai/Kimi-K3.1-Pro",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "sources": [
         "Hugging Face",
         "英国 AI 安全研究所",
@@ -1825,6 +1829,10 @@
         },
         {
           "date": "2026-12-09",
+          "grade": "watch"
+        },
+        {
+          "date": "2026-12-10",
           "grade": "watch"
         }
       ],
@@ -3238,7 +3246,7 @@
     {
       "name": "黄仁勋复职",
       "first_seen": "2026-11-24",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "sources": [
         "Hacker News",
         "CNBC",
@@ -3287,7 +3295,8 @@
         "TechFyle",
         "EconoTimes",
         "Platformer",
-        "SemiAnalysis"
+        "SemiAnalysis",
+        "华尔街日报"
       ],
       "history": [
         {
@@ -3376,6 +3385,10 @@
         },
         {
           "date": "2026-12-09",
+          "grade": "must"
+        },
+        {
+          "date": "2026-12-10",
           "grade": "must"
         }
       ],
@@ -5130,7 +5143,7 @@
     {
       "name": "Anthropic 暂停前沿模型发布 + 后量子加密公告将至",
       "first_seen": "2026-11-30",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "sources": [
         "Reuters",
         "Anthropic 官方博客",
@@ -5164,7 +5177,8 @@
         "微软官方博客",
         "BBC",
         "纽约时报",
-        "arXiv"
+        "arXiv",
+        "Gizmodo"
       ],
       "history": [
         {
@@ -5229,6 +5243,10 @@
         },
         {
           "date": "2026-12-09",
+          "grade": "must"
+        },
+        {
+          "date": "2026-12-10",
           "grade": "must"
         }
       ],
@@ -6291,7 +6309,7 @@
     {
       "name": "Qwen4-35B-A3B",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "sources": [
         "Hugging Face",
         "Hacker News",
@@ -6347,6 +6365,10 @@
         },
         {
           "date": "2026-12-09",
+          "grade": "must"
+        },
+        {
+          "date": "2026-12-10",
           "grade": "must"
         }
       ],
@@ -6853,7 +6875,7 @@
     {
       "name": "larp",
       "first_seen": "2026-12-06",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "sources": [
         "GitHub"
       ],
@@ -6868,6 +6890,10 @@
         },
         {
           "date": "2026-12-09",
+          "grade": "watch"
+        },
+        {
+          "date": "2026-12-10",
           "grade": "watch"
         }
       ],
@@ -7193,7 +7219,7 @@
     {
       "name": "Nano Banana 3",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "sources": [
         "Google 官方博客",
         "Hacker News",
@@ -7211,6 +7237,10 @@
         {
           "date": "2026-12-09",
           "grade": "must"
+        },
+        {
+          "date": "2026-12-10",
+          "grade": "watch"
         }
       ],
       "review": {
@@ -7248,7 +7278,7 @@
     {
       "name": "MiniMax MFlashKV",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "sources": [
         "GitHub",
         "Reddit"
@@ -7260,6 +7290,10 @@
         },
         {
           "date": "2026-12-09",
+          "grade": "watch"
+        },
+        {
+          "date": "2026-12-10",
           "grade": "watch"
         }
       ],
@@ -7273,7 +7307,7 @@
     {
       "name": "HashiCorp CI 安全更新",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "sources": [
         "Hacker News",
         "HashiCorp",
@@ -7290,6 +7324,10 @@
         },
         {
           "date": "2026-12-09",
+          "grade": "watch"
+        },
+        {
+          "date": "2026-12-10",
           "grade": "watch"
         }
       ],
@@ -7429,7 +7467,7 @@
     {
       "name": "Hawley 数据中心暂停法案",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "sources": [
         "TechCrunch",
         "NBC News",
@@ -7438,6 +7476,10 @@
       "history": [
         {
           "date": "2026-12-09",
+          "grade": "watch"
+        },
+        {
+          "date": "2026-12-10",
           "grade": "watch"
         }
       ],
@@ -7451,7 +7493,7 @@
     {
       "name": "Rivian 接入 Claude + GPT-Live",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "sources": [
         "CNBC",
         "The Verge",
@@ -7460,6 +7502,10 @@
       "history": [
         {
           "date": "2026-12-09",
+          "grade": "watch"
+        },
+        {
+          "date": "2026-12-10",
           "grade": "watch"
         }
       ],
@@ -7473,17 +7519,22 @@
     {
       "name": "Anthropic CEO 承认批准 LibGen 盗版下载",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "sources": [
         "TorrentFreak",
         "Music Business Worldwide",
         "i10X",
-        "Hacker News"
+        "Hacker News",
+        "X"
       ],
       "history": [
         {
           "date": "2026-12-09",
           "grade": "watch"
+        },
+        {
+          "date": "2026-12-10",
+          "grade": "must"
         }
       ],
       "review": {
@@ -7496,13 +7547,18 @@
     {
       "name": "magnitudedev/magnitude",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "sources": [
-        "GitHub Trending"
+        "GitHub Trending",
+        "GitHub"
       ],
       "history": [
         {
           "date": "2026-12-09",
+          "grade": "echo"
+        },
+        {
+          "date": "2026-12-10",
           "grade": "echo"
         }
       ],
@@ -7511,6 +7567,132 @@
         "result": null,
         "checked_on": null,
         "_first_seen": "2026-12-09"
+      }
+    },
+    {
+      "name": "SAFE AI Act 众议院草案",
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "sources": [
+        "Hacker News",
+        "r/LocalLLaMA",
+        "Nextgov"
+      ],
+      "history": [
+        {
+          "date": "2026-12-10",
+          "grade": "watch"
+        }
+      ],
+      "review": {
+        "due": null,
+        "result": null,
+        "checked_on": null,
+        "_first_seen": "2026-12-10"
+      }
+    },
+    {
+      "name": "Exchange OWA 零日 CVE-2026-145693",
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "sources": [
+        "The Hacker News",
+        "BBC",
+        "DEV.to"
+      ],
+      "history": [
+        {
+          "date": "2026-12-10",
+          "grade": "watch"
+        }
+      ],
+      "review": {
+        "due": null,
+        "result": null,
+        "checked_on": null,
+        "_first_seen": "2026-12-10"
+      }
+    },
+    {
+      "name": "tiann/iDroid",
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "sources": [
+        "GitHub",
+        "Hacker News"
+      ],
+      "history": [
+        {
+          "date": "2026-12-10",
+          "grade": "watch"
+        }
+      ],
+      "review": {
+        "due": null,
+        "result": null,
+        "checked_on": null,
+        "_first_seen": "2026-12-10"
+      }
+    },
+    {
+      "name": "Theta",
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "sources": [
+        "Hacker News",
+        "Hugging Face"
+      ],
+      "history": [
+        {
+          "date": "2026-12-10",
+          "grade": "watch"
+        }
+      ],
+      "review": {
+        "due": null,
+        "result": null,
+        "checked_on": null,
+        "_first_seen": "2026-12-10"
+      }
+    },
+    {
+      "name": "LibreOffice 下载与捐赠激增",
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "sources": [
+        "Hacker News"
+      ],
+      "history": [
+        {
+          "date": "2026-12-10",
+          "grade": "echo"
+        }
+      ],
+      "review": {
+        "due": null,
+        "result": null,
+        "checked_on": null,
+        "_first_seen": "2026-12-10"
+      }
+    },
+    {
+      "name": "sculta",
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "sources": [
+        "GitHub"
+      ],
+      "history": [
+        {
+          "date": "2026-12-10",
+          "grade": "watch"
+        }
+      ],
+      "review": {
+        "due": null,
+        "result": null,
+        "checked_on": null,
+        "_first_seen": "2026-12-10"
       }
     }
   ]
